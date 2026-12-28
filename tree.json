@@ -472,12 +472,18 @@
         "sources": [
           "100",
           "src-101",
-          "JewAge-102"
+          "JewAge-102",
+          "GraveZ-batis"
         ],
         "status": "documented",
-        "name": "בתיה ברומברג",
-        "life": "unknown",
-        "summary": "בת הרב ישראל דב הכהן מחיפה. נישאה בירושלים ב־1 בספטמבר 1955 לרב אברהם יצחק ברומברג בנישואיו השניים. אחרי מותו פעלה עם חבריו להוצאת כתביו לאור.\n\nענף: ברומברג, קנטור, פינקלשטיין וחרי"
+        "name": "הרבנית בתיה ברומברג לבית הכהן",
+        "life": "deceased",
+        "summary": "בת הרב ר׳ ישראל דב הכהן מחיפה. נישאה בירושלים ב־1 בספטמבר 1955 לרב אברהם יצחק ברומברג בנישואיו השניים. הייתה מורה ומחנכת כל ימי חייה, ועזרה לבעלה בכתיבת ספריו, בעריכתם ובהדפסתם בחייו וגם לאחר פטירתו. נפטרה בירושלים ביום ה׳, ד׳ באב תשמ״ג (14 ביולי 1983), ונקברה בסנהדריה. על מצבתה: ״פ״נ / הרבנית / בתיה ברומברג / בת הרב / ר׳ ישראל דב הכהן ז״ל / אלמנת הרב / ר׳ אברהם יצחק ברומברג ז״ל / היתה מורה ומחנכת / במשך כל ימי חייה / ועזרה הרבה לבעלה הרב ז״ל / בכתיבת ספריו ועריכתם והדפסתם / בחייו וגם לאחר פטירתו / נפטרה בירושלים / יום ה׳ ד׳ באב תשמ״ג / תנצב״ה״.\n\nקבורה: בית העלמין סנהדריה, ירושלים — גוש כא, חלקה כא, שורה ט, מקום 4\n\nענף: ברומברג, קנטור, פינקלשטיין וחרי",
+        "aliases": [
+          "בתיה ברומברג",
+          "הרבנית בתיה ברומברג"
+        ],
+        "died": "14 ביולי 1983 (ד׳ באב תשמ״ג)"
       },
       {
         "id": "bej",
@@ -1733,17 +1739,19 @@
         "published": true,
         "status": "documented",
         "sources": [
-          "src-jwa-bavly"
+          "src-jwa-bavly",
+          "GraveZ-emmabav"
         ],
-        "name": "אמה (חיה לאה) בבלי",
+        "name": "אמה (חיה לאה) זק־בבלי",
         "aliases": [
+          "אמה בבלי",
           "חיה לאה בבלי",
-          "אמה בבלי"
+          "אמה זק־בבלי"
         ],
-        "born": "1893",
-        "died": "1980",
+        "born": "26 בדצמבר 1893 (י״ז בטבת תרנ״ד)",
+        "died": "21 באוגוסט 1980 (ט׳ באלול תש״מ)",
         "life": "deceased",
-        "summary": "בתם של נתן ולינה־לאה בבלי, אחותה של ד״ר שרה בבלי. עמדה בראש בית הספר לטיפול בילדים של ויצ״ו."
+        "summary": "בתם של נתן וחיה לאה (לינה־לאה) בבלי, אחותה של ד״ר שרה בבלי. עמדה בראש בית הספר לטיפול בילדים של ויצ״ו. נולדה ב־26 בדצמבר 1893 (י״ז בטבת תרנ״ד) ונפטרה ב־21 באוגוסט 1980 (ט׳ באלול תש״מ); נקברה בהר המנוחות. על מצבתה: ״פ״נ / יקירתנו / אמה זק-בבלי / בת נתן ז״ל / נולדה י״ז טבת תרנ״ד / נפטרה ט׳ אלול תש״מ / תנצב״ה״.\n\nקבורה: הר המנוחות, ירושלים — גוש מב, חלקה ד, שורה ב, מקום 30"
       },
       {
         "id": "enf",
@@ -4494,17 +4502,20 @@
         "status": "documented",
         "sources": [
           "src-jwa-bavly",
-          "src-wiki-sarabav"
+          "src-wiki-sarabav",
+          "src-cod-linabav"
         ],
-        "name": "לינה־לאה בבלי לבית מאירסון",
+        "name": "חיה לאה (לינה־לאה) בבלי לבית מאירסון",
         "aliases": [
+          "לינה־לאה בבלי",
           "לאה בבלי",
-          "לינה מאירסון"
+          "לינה מאירסון",
+          "חיה לאה בבלי"
         ],
-        "born": "7 במאי 1863",
-        "died": "14 במאי 1942",
+        "born": "7 במאי 1863 (י״ח באייר תרכ״ג)",
+        "died": "14 בספטמבר 1942 (ג׳ בתשרי תש״ג)",
         "life": "deceased",
-        "summary": "אמה של ד״ר שרה בבלי ושל אדל, אמה (חיה לאה), אליעזר ויצחק. נולדה ב־7 במאי 1863 בסואוואלקי. נישאה ב־1891 לנתן בבלי; המשפחה עלתה לארץ ב־1927. נפטרה בירושלים ב־14 במאי 1942."
+        "summary": "בת ר׳ זלמן יהודא מאירסון ואמה של ד״ר שרה בבלי ושל אדל, אמה (חיה לאה), אליעזר ויצחק. נולדה ב־7 במאי 1863 (י״ח באייר תרכ״ג) בסובאלקי. נישאה ב־1891 לנתן בבלי; המשפחה עלתה לארץ ב־1927. נפטרה בירושלים ב־14 בספטמבר 1942 (ג׳ בתשרי תש״ג) ונקברה בהר הזיתים, גוש קדושים, חלקה א, שורה 5, קבר 16 — לצד בעלה בקבר 15. על מצבתה: ״פ״נ / חיה לאה בבלי / בת ר׳ זלמן יהודא מאירסון / אשת ר׳ נתן בבלי ז״ל / נולדה בסובלקי י״ח אייר תרכ״ג / נפטרה בירושלים ג׳ תשרי תש״ג / תנצב״ה״."
       },
       {
         "id": "lior",
@@ -5318,13 +5329,14 @@
         "status": "documented",
         "sources": [
           "src-jwa-bavly",
-          "src-wiki-sarabav"
+          "src-wiki-sarabav",
+          "src-cod-natbav"
         ],
         "name": "נתן בבלי",
         "born": "1 באוגוסט 1856",
-        "died": "1 בדצמבר 1934",
+        "died": "8 בדצמבר 1934 (ב׳ בטבת תרצ״ה)",
         "life": "deceased",
-        "summary": "אביה של ד״ר שרה בבלי ושל אדל, אמה (חיה לאה), אליעזר ויצחק. נולד ב־1 באוגוסט 1856 בביאליסטוק. נישא ב־1891 ללינה־לאה מאירסון; המשפחה עלתה לארץ ב־1927. נפטר בירושלים ב־1 בדצמבר 1934."
+        "summary": "בנם של אליעזר בבלי ואביה של ד״ר שרה בבלי ושל אדל, אמה (חיה לאה), אליעזר ויצחק. נולד ב־1 באוגוסט 1856 בביאליסטוק. נישא ב־1891 לחיה לאה (לינה־לאה) מאירסון; המשפחה עלתה לארץ ב־1927. נפטר בירושלים ב־8 בדצמבר 1934 (ב׳ בטבת תרצ״ה) ונקבר בהר הזיתים, גוש קדושים, חלקה א, שורה 5, קבר 15 — לצד אשתו בקבר 16."
       },
       {
         "id": "nechama",
@@ -7133,6 +7145,7 @@
         "sources": [
           "GraveZ-toiba",
           "src-tidhar-zeligaryeh",
+          "src-igra-zelig",
           "1"
         ],
         "name": "טובה (טויבה) רבינוביץ לבית לוי",
@@ -7143,7 +7156,7 @@
         "born": "1876 בערך",
         "died": "11 באפריל 1945 (כ״ח בניסן תש״ה)",
         "life": "deceased",
-        "summary": "אמו של מתתיהו רבינוביץ ואשת זליג אריה. בת ר׳ חיים לוי, ילידת ירושלים (~1875–1876). על המצבה הכפולה בטרומפלדור: ״טובה רבינוביץ בת ר׳ חיים … לוי, ילידת ירושלים… נפטרה כ״ח ניסן תש״ה בת ס״ט שנה לחייה״.\n\nקבורה: בית העלמין טרומפלדור, תל אביב — אזור ב, שורה טו, חלקה 43"
+        "summary": "אמו של מתתיהו רבינוביץ ואשת זליג אריה. בת ר׳ חיים לוי, ילידת ירושלים (~1875–1876). במפקד תל אביב 1922 נרשמה כטובה, אשת זליג רבינוביץ, בשכונת אוהל משה. על המצבה הכפולה בטרומפלדור: ״טובה רבינוביץ בת ר׳ חיים … לוי, ילידת ירושלים, אשה יראת ה׳ וצנועה, אם מסורה גדלה וחנכה ילדיה לאהבת העם והארץ… נפטרה כ״ח ניסן תש״ה בת ס״ט שנה לחייה״. נפטרה ב־10–11 באפריל 1945.\n\nקבורה: בית העלמין טרומפלדור, תל אביב — אזור ב, שורה טו, חלקה 43"
       },
       {
         "id": "tom",
@@ -7825,13 +7838,14 @@
         "sources": [
           "src-tidhar-zeligaryeh",
           "GraveZ-zeligaryeh",
+          "src-igra-zelig",
           "1"
         ],
         "name": "זליג אריה רבינוביץ",
         "born": "21 בינואר 1875 (ט״ו בשבט תרל״ה)",
         "died": "7 ביוני 1939 (כ׳ בסיון תרצ״ט)",
         "life": "deceased",
-        "summary": "אביו של מתתיהו רבינוביץ. נולד ב־21 בינואר 1875 בלידא (פלך וילנה), בנם של אברהם דוב. התייתם בילדותו וגדל אצל סבו מצד אמו, הרה״ג ר׳ טודרוס ליבוביץ, משגיח ישיבת עץ חיים בירושלים, שעלה איתו לארץ ב־1882. עבד בראשון לציון ובחדרה, סחר בתבואה, היה ממייסדי רמת השרון, וב־1924 הקים ליד פתח תקווה את בית החרושת הראשון ליי״ש ולשמרים בארץ ישראל. נפטר בתל אביב ביוני 1939 ונקבר בטרומפלדור. ילדיו לפי תדהר כוללים את מתתיהו (בעל איילה קוקר).\n\nקבורה: בית העלמין טרומפלדור, תל אביב — אזור ב, שורה טו, חלקה 42"
+        "summary": "אביו של מתתיהו רבינוביץ. נולד ב־21 בינואר 1875 בלידא (פלך וילנה), בנם של אברהם דוב. התייתם בילדותו וגדל אצל סבו מצד אמו, הרה״ג ר׳ טודרוס ליבוביץ, משגיח ישיבת עץ חיים בירושלים, שעלה איתו לארץ ב־1882. עבד בראשון לציון ובחדרה, סחר בתבואה בעזה וביפו/תל אביב, היה ממייסדי רמת השרון, וב־1924 הקים ליד פתח תקווה את בית החרושת הראשון ליי״ש ולשמרים בארץ ישראל. במפקד המנדט הבריטי בתל אביב מ־1922 (עיל״ם, מזהה 38982) נרשם כזליג רבינוביץ, בן 47, נשוי לטובה, שכונת אוהל משה, סוחר, 30 שנה בארץ. נפטר בתל אביב ביוני 1939 (לפי חברה קדישא/Gravez ב־7 ביוני; לפי תדהר ב־9 ביוני / כ״ב בסיון תרצ״ט) ונקבר בטרומפלדור. ילדיו: חיים (ז״ל), מרים (אשת משה זיו), אברהם דב, אסתר (אשת ד״ר יעקב מיכלין), מתתיהו (בעל איילה קוקר) ומשה.\n\nקבורה: בית העלמין טרומפלדור, תל אביב — אזור ב, שורה טו, חלקה 42"
       },
       {
         "id": "zeligrab",
@@ -7977,6 +7991,248 @@
         "name": "זיסקינד זיסל ויינברג",
         "life": "unknown",
         "summary": "אביה של פייגה זיסל. לפי Geni נפטר במקוב מזובייצקי. לפי ספר הזיכרון פייגה התייתמה בילדותה.\n\nענף: ברומברג, קנטור, פינקלשטיין וחרי"
+      },
+      {
+        "id": "eliebavf",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-cod-natbav"
+        ],
+        "name": "אליעזר בבלי",
+        "life": "deceased",
+        "summary": "אביו של נתן בבלי. שמו נזכר בכרטיס הקבר של בנו בהר הזיתים (עיר דוד #39954): נתן בבלי ב״ר אליעזר."
+      },
+      {
+        "id": "zalmey",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-cod-linabav"
+        ],
+        "name": "ר׳ זלמן יהודא מאירסון",
+        "life": "deceased",
+        "summary": "אביה של חיה לאה (לינה־לאה) בבלי לבית מאירסון. שמו נזכר במצבתה ובכרטיס הקבר בהר הזיתים (עיר דוד #39957): בת ר׳ זלמן יהודא מאירסון."
+      },
+      {
+        "id": "esthermich",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zeligaryeh",
+          "GraveZ-esthermich"
+        ],
+        "name": "אסתר מיכלין לבית רבינוביץ",
+        "aliases": [
+          "אסתר רבינוביץ",
+          "אסתר מיכלין"
+        ],
+        "born": "8 באוגוסט 1903 (ט״ו באב תרס״ג)",
+        "died": "5 בפברואר 1966 (ט״ו בשבט תשכ״ו)",
+        "life": "deceased",
+        "summary": "בתם של זליג אריה וטובה רבינוביץ. נישאה לד״ר יעקב מיכלין. נולדה ב־8 באוגוסט 1903 (ט״ו באב תרס״ג) ונפטרה ב־5 בפברואר 1966 (ט״ו בשבט תשכ״ו). על מצבתה בנחלת יצחק: ״אסתר מיכלין / בת אריה זליג רבינוביץ / ט״ו באב תרס״ג / ט״ו בשבט תשכ״ו / תנצב״ה״.\n\nקבורה: נחלת יצחק, תל אביב — גוש 2, אזור 33, שורה 14, חלקה 12"
+      },
+      {
+        "id": "yaakovmich",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-michlin",
+          "src-tidhar-zeligaryeh",
+          "GraveZ-yaakovmich"
+        ],
+        "name": "ד״ר יעקב מיכלין",
+        "born": "9 בנובמבר 1890 (כ״ו בחשוון תרנ״א)",
+        "died": "4 ביולי 1951 (ל׳ בסיון תשי״א)",
+        "life": "deceased",
+        "summary": "בנם של ר׳ חיים מיכל מיכלין ובדנה; ירושלמי דור רביעי. נולד ב־9 בנובמבר 1890 בירושלים. מנהיג ציבורי בתל אביב, מפעילי מגן דוד אדום ומראשי הבונים החופשיים (תדהר כרך א׳, עמ׳ 356–357). נישא לאסתר רבינוביץ. נפטר ב־4 ביולי 1951 ונקבר בנחלת יצחק לצד אשתו.\n\nקבורה: נחלת יצחק, תל אביב — גוש 2, אזור 33, שורה 14, חלקה 11"
+      },
+      {
+        "id": "chaimmichel",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-michlin"
+        ],
+        "name": "ר׳ חיים מיכל מיכלין",
+        "life": "deceased",
+        "summary": "אביו של ד״ר יעקב מיכלין. שמו נזכר בתדהר לצד אשתו בדנה."
+      },
+      {
+        "id": "badanamich",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-michlin"
+        ],
+        "name": "בדנה מיכלין",
+        "life": "deceased",
+        "summary": "אמו של ד״ר יעקב מיכלין. שמה נזכר בתדהר."
+      },
+      {
+        "id": "chaimrab",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zeligaryeh",
+          "GraveZ-chaimrab"
+        ],
+        "name": "חיים רבינוביץ",
+        "died": "28 בינואר 1947 (ז׳ בשבט תש״ז)",
+        "life": "deceased",
+        "summary": "בנם של זליג אריה וטובה רבינוביץ. בעלה של טובה ואביו של טוראי אברהם רבינוביץ. נפטר ב־28 בינואר 1947 (ז׳ בשבט תש״ז). על מצבתו בסגולה: ״פ״נ / חיים ב״ר זליג אריה / רבינוביץ ז״ל / דרכו בחיים היה / סמל הטוב והענוה / רחום ומוקיר רבנן / נקטף בלא עת / ז׳ שבט תש״ז״. בתדהר (1947) כבר נזכר כחיים (ז״ל).\n\nקבורה: בית העלמין סגולה, פתח תקווה — חלקה א, שורה כו, מקום 48"
+      },
+      {
+        "id": "tovarab",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "GraveZ-avrahamkia",
+          "src-izkor-avrahamkia"
+        ],
+        "name": "טובה רבינוביץ",
+        "life": "deceased",
+        "summary": "אשתו של חיים רבינוביץ ואמו של טוראי אברהם רבינוביץ. שמה נזכר על מצבת בנה בסגולה: ״אברהם רבינוביץ בן טובה וחיים״."
+      },
+      {
+        "id": "avrahamkia",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-izkor-avrahamkia",
+          "GraveZ-avrahamkia",
+          "src-tidhar-zeligaryeh"
+        ],
+        "name": "טוראי אברהם רבינוביץ",
+        "born": "1929 בערך",
+        "died": "17 ביולי 1948 (י׳ בתמוז תש״ח)",
+        "life": "deceased",
+        "summary": "בנם של חיים וטובה רבינוביץ; נולד בתל אביב סביב 1929. שירת כחובש קרבי בחטיבת אלכסנדרוני. נפל ב־17 ביולי 1948 (י׳ בתמוז תש״ח) ליד רנתיה, כשהיה בן 19, מקליע אויב בעת חילוץ פצועים תחת אש (מבצע דני). על מצבתו בסגולה, לצד אביו: ״אברהם רבינוביץ / בן טובה וחיים / נולד בתל-אביב נפל בקרב / ע״י רנתיה י׳ תמוז תש״ח / בן 19 בנפלו תנצב״ה״.\n\nקבורה: בית העלמין סגולה, פתח תקווה — חלקה א, שורה כו, מקום 49"
+      },
+      {
+        "id": "avrahamdovrab",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zeligaryeh",
+          "GraveZ-avrahamdovrab"
+        ],
+        "name": "אברהם דב רבינוביץ",
+        "died": "10 במאי 1961 (כ״ד באייר תשכ״א)",
+        "life": "deceased",
+        "summary": "בנם של זליג אריה וטובה רבינוביץ; נקרא על שם סבו אברהם דוב. נישא למרים (מריקה) לבית קמיניץ. נפטר ב־10 במאי 1961 (כ״ד באייר תשכ״א). על מצבתו בסגולה: ״אברהם דב / רבינוביץ / בן זליג אריה ז״ל / נפ׳ כ״ד אייר תשכ״א / תנצב״ה״.\n\nקבורה: בית העלמין סגולה, פתח תקווה — חלקה ז, שורה יד/א, מקום 14"
+      },
+      {
+        "id": "miriamkamin",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "GraveZ-miriamkamin"
+        ],
+        "name": "מרים (מריקה) רבינוביץ לבית קמיניץ",
+        "aliases": [
+          "מרים קמיניץ",
+          "מריקה רבינוביץ"
+        ],
+        "died": "22 במאי 1989 (י״ז באייר תשמ״ט)",
+        "life": "deceased",
+        "summary": "בת בצלאל אברהם קמיניץ ואשת אברהם דב רבינוביץ. נפטרה ב־22 במאי 1989 (י״ז באייר תשמ״ט). על מצבתה בסגולה, לצד בעלה: ״מרים (מריקה) / רבינוביץ / בת בצלאל אברהם / קמיניץ ז״ל / נפ׳ י״ז אייר תשמ״ט / תנצב״ה״.\n\nקבורה: בית העלמין סגולה, פתח תקווה — חלקה ז, שורה יד/א, מקום 13"
+      },
+      {
+        "id": "betzalelkamin",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "GraveZ-miriamkamin"
+        ],
+        "name": "בצלאל אברהם קמיניץ",
+        "life": "deceased",
+        "summary": "אביה של מרים (מריקה) רבינוביץ לבית קמיניץ. שמו נזכר על מצבת בתו בסגולה."
+      },
+      {
+        "id": "mosherab",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zeligaryeh",
+          "GraveZ-mosherab"
+        ],
+        "name": "משה רבינוביץ",
+        "died": "4 ביולי 1983 (כ״ג בתמוז תשמ״ג)",
+        "life": "deceased",
+        "summary": "בנם של זליג אריה וטובה רבינוביץ. נישא ליונה (יונה טובה). נפטר ב־4 ביולי 1983 (כ״ג בתמוז תשמ״ג). על מצבתו בסגולה, במצבה כפולה עם אשתו: ״רבינוביץ / פ״נ / בעלי אבינו סבנו ואחי היקר / משה / בן זליג אריה ז״ל / נפ׳ כ״ג תמוז תשמ״ג / תנצב״ה״.\n\nקבורה: בית העלמין סגולה, פתח תקווה — חלקה ז, שורה יד/א, מקום 11"
+      },
+      {
+        "id": "yonatova",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "GraveZ-yonatova"
+        ],
+        "name": "יונה (יונה טובה) רבינוביץ",
+        "aliases": [
+          "יונה טובה רבינוביץ",
+          "יונה רבינוביץ"
+        ],
+        "died": "10 בפברואר 1994 (כ״ט בשבט תשנ״ד)",
+        "life": "deceased",
+        "summary": "בת אברהם ואשת משה רבינוביץ. נפטרה ב־10 בפברואר 1994 (כ״ט בשבט תשנ״ד). על מצבתה בסגולה: ״פ״נ / אמנו סבתנו ואחותנו היקרה / יונה / בת אברהם ז״ל / נפ׳ כ״ט שבט תשנ״ד / תנצב״ה״.\n\nקבורה: בית העלמין סגולה, פתח תקווה — חלקה ז, שורה יד/א, מקום 12"
+      },
+      {
+        "id": "avrahamyonaf",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "GraveZ-yonatova"
+        ],
+        "name": "אברהם",
+        "life": "deceased",
+        "summary": "אביה של יונה (יונה טובה) רבינוביץ. שמו נזכר על מצבת בתו בסגולה."
+      },
+      {
+        "id": "miriamziv",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zeligaryeh",
+          "GraveZ-miriamziv"
+        ],
+        "name": "מרים זיו לבית רבינוביץ",
+        "aliases": [
+          "מרים רבינוביץ",
+          "מרים זיו"
+        ],
+        "died": "26 בנובמבר 1975 (כ״ב בכסלו תשל״ו)",
+        "life": "deceased",
+        "summary": "בתם של זליג אריה וטובה רבינוביץ. נישאה למשה (יצחק) זיו. נפטרה ב־26 בנובמבר 1975 (כ״ב בכסלו תשל״ו). על מצבתה בסגולה: ״יקירתנו / מרים זיו / בת זליג רבינוביץ / רעיה אמא וסבתא / אוהבת מסורה ואהובה / שמחת תמיד את לבנו / נפ׳ כ״ב כסלו תשל״ו / תנצב״ה״.\n\nקבורה: בית העלמין סגולה, פתח תקווה — חלקה ו, שורה יד/א, מקום 20"
+      },
+      {
+        "id": "mosheziv",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zeligaryeh",
+          "GraveZ-mosheziv"
+        ],
+        "name": "משה (יצחק) זיו",
+        "aliases": [
+          "משה זיו",
+          "יצחק זיו"
+        ],
+        "died": "27 בפברואר 1994 (ט״ז באדר תשנ״ד)",
+        "life": "deceased",
+        "summary": "בנם של יוסף, איש ירושלים, ובעלה של מרים זיו לבית רבינוביץ. נפטר ב־27 בפברואר 1994 (ט״ז באדר תשנ״ד). על מצבתו בסגולה, לצד אשתו: ״משה זיו / בן יוסף / איש ירושלים / אדם ישר וצנוע / אוהב ספר / נפ׳ ט״ז אדר תשנ״ד״.\n\nקבורה: בית העלמין סגולה, פתח תקווה — חלקה ו, שורה יד/א, מקום 21"
+      },
+      {
+        "id": "yosefziv",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "GraveZ-mosheziv"
+        ],
+        "name": "יוסף זיו",
+        "life": "deceased",
+        "summary": "אביו של משה (יצחק) זיו. שמו נזכר על מצבת בנו בסגולה."
       }
     ],
     "relationships": [
@@ -16122,6 +16378,206 @@
         "from": "zys",
         "to": "fz",
         "kind": "parent"
+      },
+      {
+        "id": "p-eliebavf-natbavf",
+        "published": true,
+        "status": "documented",
+        "from": "eliebavf",
+        "to": "natbavf",
+        "kind": "parent"
+      },
+      {
+        "id": "p-zalmey-linabav",
+        "published": true,
+        "status": "documented",
+        "from": "zalmey",
+        "to": "linabav",
+        "kind": "parent"
+      },
+      {
+        "id": "p-zeligaryeh-esthermich",
+        "published": true,
+        "status": "documented",
+        "from": "zeligaryeh",
+        "to": "esthermich",
+        "kind": "parent"
+      },
+      {
+        "id": "p-toiba-esthermich",
+        "published": true,
+        "status": "documented",
+        "from": "toiba",
+        "to": "esthermich",
+        "kind": "parent"
+      },
+      {
+        "id": "p-zeligaryeh-chaimrab",
+        "published": true,
+        "status": "documented",
+        "from": "zeligaryeh",
+        "to": "chaimrab",
+        "kind": "parent"
+      },
+      {
+        "id": "p-toiba-chaimrab",
+        "published": true,
+        "status": "documented",
+        "from": "toiba",
+        "to": "chaimrab",
+        "kind": "parent"
+      },
+      {
+        "id": "p-zeligaryeh-avrahamdovrab",
+        "published": true,
+        "status": "documented",
+        "from": "zeligaryeh",
+        "to": "avrahamdovrab",
+        "kind": "parent"
+      },
+      {
+        "id": "p-toiba-avrahamdovrab",
+        "published": true,
+        "status": "documented",
+        "from": "toiba",
+        "to": "avrahamdovrab",
+        "kind": "parent"
+      },
+      {
+        "id": "p-zeligaryeh-mosherab",
+        "published": true,
+        "status": "documented",
+        "from": "zeligaryeh",
+        "to": "mosherab",
+        "kind": "parent"
+      },
+      {
+        "id": "p-toiba-mosherab",
+        "published": true,
+        "status": "documented",
+        "from": "toiba",
+        "to": "mosherab",
+        "kind": "parent"
+      },
+      {
+        "id": "p-zeligaryeh-miriamziv",
+        "published": true,
+        "status": "documented",
+        "from": "zeligaryeh",
+        "to": "miriamziv",
+        "kind": "parent"
+      },
+      {
+        "id": "p-toiba-miriamziv",
+        "published": true,
+        "status": "documented",
+        "from": "toiba",
+        "to": "miriamziv",
+        "kind": "parent"
+      },
+      {
+        "id": "m-esthermich-yaakovmich",
+        "published": true,
+        "status": "documented",
+        "from": "esthermich",
+        "to": "yaakovmich",
+        "kind": "partner"
+      },
+      {
+        "id": "m-chaimrab-tovarab",
+        "published": true,
+        "status": "documented",
+        "from": "chaimrab",
+        "to": "tovarab",
+        "kind": "partner"
+      },
+      {
+        "id": "m-avrahamdovrab-miriamkamin",
+        "published": true,
+        "status": "documented",
+        "from": "avrahamdovrab",
+        "to": "miriamkamin",
+        "kind": "partner"
+      },
+      {
+        "id": "m-mosherab-yonatova",
+        "published": true,
+        "status": "documented",
+        "from": "mosherab",
+        "to": "yonatova",
+        "kind": "partner"
+      },
+      {
+        "id": "m-miriamziv-mosheziv",
+        "published": true,
+        "status": "documented",
+        "from": "miriamziv",
+        "to": "mosheziv",
+        "kind": "partner"
+      },
+      {
+        "id": "m-chaimmichel-badanamich",
+        "published": true,
+        "status": "documented",
+        "from": "chaimmichel",
+        "to": "badanamich",
+        "kind": "partner"
+      },
+      {
+        "id": "p-chaimmichel-yaakovmich",
+        "published": true,
+        "status": "documented",
+        "from": "chaimmichel",
+        "to": "yaakovmich",
+        "kind": "parent"
+      },
+      {
+        "id": "p-badanamich-yaakovmich",
+        "published": true,
+        "status": "documented",
+        "from": "badanamich",
+        "to": "yaakovmich",
+        "kind": "parent"
+      },
+      {
+        "id": "p-chaimrab-avrahamkia",
+        "published": true,
+        "status": "documented",
+        "from": "chaimrab",
+        "to": "avrahamkia",
+        "kind": "parent"
+      },
+      {
+        "id": "p-tovarab-avrahamkia",
+        "published": true,
+        "status": "documented",
+        "from": "tovarab",
+        "to": "avrahamkia",
+        "kind": "parent"
+      },
+      {
+        "id": "p-betzalelkamin-miriamkamin",
+        "published": true,
+        "status": "documented",
+        "from": "betzalelkamin",
+        "to": "miriamkamin",
+        "kind": "parent"
+      },
+      {
+        "id": "p-avrahamyonaf-yonatova",
+        "published": true,
+        "status": "documented",
+        "from": "avrahamyonaf",
+        "to": "yonatova",
+        "kind": "parent"
+      },
+      {
+        "id": "p-yosefziv-mosheziv",
+        "published": true,
+        "status": "documented",
+        "from": "yosefziv",
+        "to": "mosheziv",
+        "kind": "parent"
       }
     ],
     "places": [
@@ -16960,6 +17416,24 @@
         "lat": 49.81,
         "lng": 24.9,
         "precision": "city"
+      },
+      {
+        "id": "sanhedria",
+        "published": true,
+        "name": "בית העלמין סנהדריה, ירושלים",
+        "country": "ישראל",
+        "lat": 31.798,
+        "lng": 35.221,
+        "precision": "place"
+      },
+      {
+        "id": "sgula",
+        "published": true,
+        "name": "בית העלמין סגולה, פתח תקווה",
+        "country": "ישראל",
+        "lat": 32.098,
+        "lng": 34.895,
+        "precision": "place"
       }
     ],
     "events": [
@@ -18483,6 +18957,7 @@
         "id": "birth-emmabav",
         "published": true,
         "sources": [
+          "GraveZ-emmabav",
           "src-jwa-bavly"
         ],
         "status": "documented",
@@ -18491,13 +18966,13 @@
         ],
         "kind": "birth",
         "when": {
-          "original": "1893",
+          "original": "26 בדצמבר 1893 (י״ז בטבת תרנ״ד)",
           "normalized": {
             "kind": "on",
-            "date": "1893"
+            "date": "1893-12-26"
           }
         },
-        "text": "לידת אמה (חיה לאה) בבלי (1893)"
+        "text": "לידת אמה (חיה לאה) זק־בבלי (1893-12-26)"
       },
       {
         "id": "birth-enf",
@@ -20390,7 +20865,8 @@
         "id": "birth-linabav",
         "published": true,
         "sources": [
-          "src-jwa-bavly"
+          "src-jwa-bavly",
+          "src-cod-linabav"
         ],
         "status": "documented",
         "people": [
@@ -20398,13 +20874,13 @@
         ],
         "kind": "birth",
         "when": {
-          "original": "7 במאי 1863",
+          "original": "7 במאי 1863 (י״ח באייר תרכ״ג)",
           "normalized": {
             "kind": "on",
             "date": "1863-05-07"
           }
         },
-        "text": "לידת לינה־לאה בבלי לבית מאירסון (1863-05-07)",
+        "text": "לידת חיה לאה (לינה־לאה) בבלי לבית מאירסון (1863-05-07)",
         "locations": [
           {
             "place": "suwalki",
@@ -24482,7 +24958,7 @@
         "id": "death-emmabav",
         "published": true,
         "sources": [
-          "src-jwa-bavly"
+          "GraveZ-emmabav"
         ],
         "status": "documented",
         "people": [
@@ -24490,13 +24966,19 @@
         ],
         "kind": "death",
         "when": {
-          "original": "1980",
+          "original": "21 באוגוסט 1980 (ט׳ באלול תש״מ)",
           "normalized": {
             "kind": "on",
-            "date": "1980"
+            "date": "1980-08-21"
           }
         },
-        "text": "פטירת אמה (חיה לאה) בבלי (1980)"
+        "text": "פטירת אמה (חיה לאה) זק־בבלי (1980-08-21)",
+        "locations": [
+          {
+            "place": "harhamenuchot",
+            "role": "burial"
+          }
+        ]
       },
       {
         "id": "death-enf",
@@ -26188,7 +26670,7 @@
         "id": "death-linabav",
         "published": true,
         "sources": [
-          "src-jwa-bavly"
+          "src-cod-linabav"
         ],
         "status": "documented",
         "people": [
@@ -26196,16 +26678,16 @@
         ],
         "kind": "death",
         "when": {
-          "original": "14 במאי 1942",
+          "original": "14 בספטמבר 1942 (ג׳ בתשרי תש״ג)",
           "normalized": {
             "kind": "on",
-            "date": "1942-05-14"
+            "date": "1942-09-14"
           }
         },
-        "text": "פטירת לינה־לאה בבלי לבית מאירסון (1942-05-14)",
+        "text": "פטירת חיה לאה (לינה־לאה) בבלי לבית מאירסון (1942-09-14)",
         "locations": [
           {
-            "place": "jerusalem",
+            "place": "mountofolives",
             "role": "burial"
           }
         ]
@@ -26728,7 +27210,7 @@
         "id": "death-natbavf",
         "published": true,
         "sources": [
-          "src-jwa-bavly"
+          "src-cod-natbav"
         ],
         "status": "documented",
         "people": [
@@ -26736,16 +27218,16 @@
         ],
         "kind": "death",
         "when": {
-          "original": "1 בדצמבר 1934",
+          "original": "8 בדצמבר 1934 (ב׳ בטבת תרצ״ה)",
           "normalized": {
             "kind": "on",
-            "date": "1934-12-01"
+            "date": "1934-12-08"
           }
         },
-        "text": "פטירת נתן בבלי (1934-12-01)",
+        "text": "פטירת נתן בבלי (1934-12-08)",
         "locations": [
           {
-            "place": "jerusalem",
+            "place": "mountofolives",
             "role": "burial"
           }
         ]
@@ -33126,6 +33608,366 @@
             "role": "destination"
           }
         ]
+      },
+      {
+        "id": "death-batis",
+        "published": true,
+        "sources": [
+          "GraveZ-batis"
+        ],
+        "status": "documented",
+        "people": [
+          "batis"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "14 ביולי 1983 (ד׳ באב תשמ״ג)",
+          "normalized": {
+            "kind": "on",
+            "date": "1983-07-14"
+          }
+        },
+        "text": "פטירת הרבנית בתיה ברומברג לבית הכהן (1983-07-14)",
+        "locations": [
+          {
+            "place": "sanhedria",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-esthermich",
+        "published": true,
+        "sources": [
+          "GraveZ-esthermich"
+        ],
+        "status": "documented",
+        "people": [
+          "esthermich"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "8 באוגוסט 1903 (ט״ו באב תרס״ג)",
+          "normalized": {
+            "kind": "on",
+            "date": "1903-08-08"
+          }
+        },
+        "text": "לידת אסתר מיכלין לבית רבינוביץ (1903-08-08)"
+      },
+      {
+        "id": "death-esthermich",
+        "published": true,
+        "sources": [
+          "GraveZ-esthermich"
+        ],
+        "status": "documented",
+        "people": [
+          "esthermich"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "5 בפברואר 1966 (ט״ו בשבט תשכ״ו)",
+          "normalized": {
+            "kind": "on",
+            "date": "1966-02-05"
+          }
+        },
+        "text": "פטירת אסתר מיכלין לבית רבינוביץ (1966-02-05)",
+        "locations": [
+          {
+            "place": "nahalatyitzhak",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-yaakovmich",
+        "published": true,
+        "sources": [
+          "src-tidhar-michlin"
+        ],
+        "status": "documented",
+        "people": [
+          "yaakovmich"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "9 בנובמבר 1890 (כ״ו בחשוון תרנ״א)",
+          "normalized": {
+            "kind": "on",
+            "date": "1890-11-09"
+          }
+        },
+        "text": "לידת ד״ר יעקב מיכלין (1890-11-09)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-yaakovmich",
+        "published": true,
+        "sources": [
+          "GraveZ-yaakovmich"
+        ],
+        "status": "documented",
+        "people": [
+          "yaakovmich"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "4 ביולי 1951 (ל׳ בסיון תשי״א)",
+          "normalized": {
+            "kind": "on",
+            "date": "1951-07-04"
+          }
+        },
+        "text": "פטירת ד״ר יעקב מיכלין (1951-07-04)",
+        "locations": [
+          {
+            "place": "nahalatyitzhak",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "death-chaimrab",
+        "published": true,
+        "sources": [
+          "GraveZ-chaimrab"
+        ],
+        "status": "documented",
+        "people": [
+          "chaimrab"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "28 בינואר 1947 (ז׳ בשבט תש״ז)",
+          "normalized": {
+            "kind": "on",
+            "date": "1947-01-28"
+          }
+        },
+        "text": "פטירת חיים רבינוביץ (1947-01-28)",
+        "locations": [
+          {
+            "place": "sgula",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-avrahamkia",
+        "published": true,
+        "sources": [
+          "src-izkor-avrahamkia",
+          "GraveZ-avrahamkia"
+        ],
+        "status": "documented",
+        "people": [
+          "avrahamkia"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "1929 בערך",
+          "normalized": {
+            "kind": "on",
+            "date": "1929"
+          }
+        },
+        "text": "לידת טוראי אברהם רבינוביץ (1929)",
+        "locations": [
+          {
+            "place": "telaviv",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-avrahamkia",
+        "published": true,
+        "sources": [
+          "src-izkor-avrahamkia",
+          "GraveZ-avrahamkia"
+        ],
+        "status": "documented",
+        "people": [
+          "avrahamkia"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "17 ביולי 1948 (י׳ בתמוז תש״ח)",
+          "normalized": {
+            "kind": "on",
+            "date": "1948-07-17"
+          }
+        },
+        "text": "פטירת טוראי אברהם רבינוביץ (1948-07-17)",
+        "locations": [
+          {
+            "place": "sgula",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "death-avrahamdovrab",
+        "published": true,
+        "sources": [
+          "GraveZ-avrahamdovrab"
+        ],
+        "status": "documented",
+        "people": [
+          "avrahamdovrab"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "10 במאי 1961 (כ״ד באייר תשכ״א)",
+          "normalized": {
+            "kind": "on",
+            "date": "1961-05-10"
+          }
+        },
+        "text": "פטירת אברהם דב רבינוביץ (1961-05-10)",
+        "locations": [
+          {
+            "place": "sgula",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "death-miriamkamin",
+        "published": true,
+        "sources": [
+          "GraveZ-miriamkamin"
+        ],
+        "status": "documented",
+        "people": [
+          "miriamkamin"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "22 במאי 1989 (י״ז באייר תשמ״ט)",
+          "normalized": {
+            "kind": "on",
+            "date": "1989-05-22"
+          }
+        },
+        "text": "פטירת מרים (מריקה) רבינוביץ לבית קמיניץ (1989-05-22)",
+        "locations": [
+          {
+            "place": "sgula",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "death-mosherab",
+        "published": true,
+        "sources": [
+          "GraveZ-mosherab"
+        ],
+        "status": "documented",
+        "people": [
+          "mosherab"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "4 ביולי 1983 (כ״ג בתמוז תשמ״ג)",
+          "normalized": {
+            "kind": "on",
+            "date": "1983-07-04"
+          }
+        },
+        "text": "פטירת משה רבינוביץ (1983-07-04)",
+        "locations": [
+          {
+            "place": "sgula",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "death-yonatova",
+        "published": true,
+        "sources": [
+          "GraveZ-yonatova"
+        ],
+        "status": "documented",
+        "people": [
+          "yonatova"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "10 בפברואר 1994 (כ״ט בשבט תשנ״ד)",
+          "normalized": {
+            "kind": "on",
+            "date": "1994-02-10"
+          }
+        },
+        "text": "פטירת יונה (יונה טובה) רבינוביץ (1994-02-10)",
+        "locations": [
+          {
+            "place": "sgula",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "death-miriamziv",
+        "published": true,
+        "sources": [
+          "GraveZ-miriamziv"
+        ],
+        "status": "documented",
+        "people": [
+          "miriamziv"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "26 בנובמבר 1975 (כ״ב בכסלו תשל״ו)",
+          "normalized": {
+            "kind": "on",
+            "date": "1975-11-26"
+          }
+        },
+        "text": "פטירת מרים זיו לבית רבינוביץ (1975-11-26)",
+        "locations": [
+          {
+            "place": "sgula",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "death-mosheziv",
+        "published": true,
+        "sources": [
+          "GraveZ-mosheziv"
+        ],
+        "status": "documented",
+        "people": [
+          "mosheziv"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "27 בפברואר 1994 (ט״ז באדר תשנ״ד)",
+          "normalized": {
+            "kind": "on",
+            "date": "1994-02-27"
+          }
+        },
+        "text": "פטירת משה (יצחק) זיו (1994-02-27)",
+        "locations": [
+          {
+            "place": "sgula",
+            "role": "burial"
+          }
+        ]
       }
     ],
     "media": [
@@ -35772,6 +36614,174 @@
           "kbenz"
         ],
         "kind": "document"
+      },
+      {
+        "id": "img-emmabav-emma-zack-bavly-gravestone-gravez",
+        "published": true,
+        "sha256": "d42f5420cdae9e5cbe92695d0d961818b67727fdf0133bb7b0f9cb7e7ff534e5",
+        "filename": "original.jpg",
+        "caption": "מצבת אמה זק־בבלי בהר המנוחות, ירושלים — צילום מ־GraveZ. על האבן: אמה זק-בבלי בת נתן, י״ז טבת תרנ״ד – ט׳ אלול תש״מ.",
+        "people": [
+          "emmabav"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-emmabav"
+        ]
+      },
+      {
+        "id": "img-batis-batya-bromberg-1983-gravestone-gravez",
+        "published": true,
+        "sha256": "604adcaaf56693d71e70e8da402b54ad1201b0582704a176c1e6fcdcb090c764",
+        "filename": "original.jpg",
+        "caption": "מצבת הרבנית בתיה ברומברג בסנהדריה, ירושלים — צילום מ־GraveZ. על האבן: בת הרב ר׳ ישראל דב הכהן, ד׳ באב תשמ״ג.",
+        "people": [
+          "batis"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-batis"
+        ]
+      },
+      {
+        "id": "img-yaakovmich-dr-yaakov-michlin-portrait-gravez",
+        "published": true,
+        "sha256": "26ba16477068953f9bedf44e3c06855da077dcba7a4de98e55c0467f7da5e39e",
+        "filename": "original.jpg",
+        "caption": "ד״ר יעקב מיכלין — דיוקן ארכיוני מ־GraveZ/תדהר. נולד בירושלים ב־1890, נפטר ב־1951.",
+        "people": [
+          "yaakovmich"
+        ],
+        "kind": "portrait",
+        "sources": [
+          "src-tidhar-michlin"
+        ]
+      },
+      {
+        "id": "img-esthermich-esther-michlin-rabinowitz-1966-gravestone-gravez",
+        "published": true,
+        "sha256": "1b3856b81c01190b83a2a0521a46b56667b1536c9492832632f44c326c620330",
+        "filename": "original.jpg",
+        "caption": "מצבת אסתר מיכלין בנחלת יצחק — צילום מ־GraveZ. על האבן: בת אריה זליג רבינוביץ, ט״ו באב תרס״ג – ט״ו בשבט תשכ״ו.",
+        "people": [
+          "esthermich"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-esthermich"
+        ]
+      },
+      {
+        "id": "img-chaimrab-chaim-rabinowitz-gravestone-gravez",
+        "published": true,
+        "sha256": "99c4a7dbb6dcde51b66a094806b0b44b38b02b13e7f533b04e796dfb411933dc",
+        "filename": "original.jpg",
+        "caption": "מצבת חיים רבינוביץ בסגולה, פתח תקווה — צילום מ־GraveZ. על האבן: ב״ר זליג אריה, ז׳ שבט תש״ז.",
+        "people": [
+          "chaimrab"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-chaimrab"
+        ]
+      },
+      {
+        "id": "img-avrahamkia-avraham-rabinowitz-1948-gravestone-gravez",
+        "published": true,
+        "sha256": "7153971340b3a9af792f6278841b1ec4e43321a6af9fbe527a72c3792f198cff",
+        "filename": "original.jpg",
+        "caption": "מצבת טוראי אברהם רבינוביץ בסגולה, פתח תקווה — צילום מ־GraveZ. על האבן: בן טובה וחיים, נפל ליד רנתיה י׳ תמוז תש״ח, בן 19.",
+        "people": [
+          "avrahamkia"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-avrahamkia"
+        ]
+      },
+      {
+        "id": "img-avrahamdovrab-avraham-dov-rabinowitz-1961-gravestone-gravez",
+        "published": true,
+        "sha256": "bc4759467028f758fdcdb9ea14e3db83ac691da49275016cb748b9cc72fa5ebc",
+        "filename": "original.jpg",
+        "caption": "מצבת אברהם דב רבינוביץ בסגולה, פתח תקווה — צילום מ־GraveZ. על האבן: בן זליג אריה, כ״ד אייר תשכ״א.",
+        "people": [
+          "avrahamdovrab"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-avrahamdovrab"
+        ]
+      },
+      {
+        "id": "img-miriamkamin-miriam-rabinowitz-kamin-gravestone-gravez",
+        "published": true,
+        "sha256": "026b54d1fc5292a13fd9debca2d2cb4043a1d736c88578b7724133ff4a81e2f2",
+        "filename": "original.jpg",
+        "caption": "מצבת מרים (מריקה) רבינוביץ בסגולה, פתח תקווה — צילום מ־GraveZ. על האבן: בת בצלאל אברהם קמיניץ, י״ז אייר תשמ״ט.",
+        "people": [
+          "miriamkamin"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-miriamkamin"
+        ]
+      },
+      {
+        "id": "img-mosherab-moshe-rabinowitz-1983-gravestone-gravez",
+        "published": true,
+        "sha256": "f1d30afda786eda442a723f6b6349460e96377297cf96c47d3da05873e7aedde",
+        "filename": "original.jpg",
+        "caption": "מצבת משה רבינוביץ בסגולה, פתח תקווה — צילום מ־GraveZ. על האבן: בן זליג אריה, כ״ג תמוז תשמ״ג.",
+        "people": [
+          "mosherab"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-mosherab"
+        ]
+      },
+      {
+        "id": "img-yonatova-yona-tova-rabinowitz-1994-gravestone-gravez",
+        "published": true,
+        "sha256": "4364670120197a6dc0258b2e5ac6dcde536b27fd6c5030ae3eea73549bf5a24f",
+        "filename": "original.jpg",
+        "caption": "מצבת יונה (יונה טובה) רבינוביץ בסגולה, פתח תקווה — צילום מ־GraveZ. על האבן: בת אברהם, כ״ט שבט תשנ״ד.",
+        "people": [
+          "yonatova"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-yonatova"
+        ]
+      },
+      {
+        "id": "img-miriamziv-miriam-ziv-rabinowitz-1975-gravestone-gravez",
+        "published": true,
+        "sha256": "6b520ca7f53dcd5842cc3cb7abdad7698b4635765a0973adf41968c08d1cfd30",
+        "filename": "original.jpg",
+        "caption": "מצבת מרים זיו בסגולה, פתח תקווה — צילום מ־GraveZ. על האבן: בת זליג רבינוביץ, כ״ב כסלו תשל״ו.",
+        "people": [
+          "miriamziv"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-miriamziv"
+        ]
+      },
+      {
+        "id": "img-mosheziv-moshe-yitzchak-ziv-1994-gravestone-gravez",
+        "published": true,
+        "sha256": "1c9615ebce0f8d7736aaba707937d62e12f8b144d0ac33d3e0f7d26c455beb4d",
+        "filename": "original.jpg",
+        "caption": "מצבת משה (יצחק) זיו בסגולה, פתח תקווה — צילום מ־GraveZ. על האבן: בן יוסף, איש ירושלים, ט״ז אדר תשנ״ד.",
+        "people": [
+          "mosheziv"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-mosheziv"
+        ]
       }
     ],
     "sources": [
@@ -38096,6 +39106,140 @@
         "title": "ויקיפדיה העברית — שרה בבלי",
         "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%A8%D7%94_%D7%91%D7%91%D7%9C%D7%99",
         "repository": "ויקיפדיה"
+      },
+      {
+        "id": "src-cod-natbav",
+        "published": true,
+        "title": "אתר הר הזיתים (עיר דוד): נתן בבלי, כרטיס קבר #39954",
+        "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=39954",
+        "repository": "עיר דוד",
+        "kind": "cemetery"
+      },
+      {
+        "id": "src-cod-linabav",
+        "published": true,
+        "title": "אתר הר הזיתים (עיר דוד): חיה לאה בבלי, כרטיס קבר #39957",
+        "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=39957",
+        "repository": "עיר דוד",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-emmabav",
+        "published": true,
+        "title": "GraveZ, מצבת אמה זק־בבלי, הר המנוחות",
+        "url": "https://gravez.me/en/deceased/162C6695-959D-4EF7-8FE4-D1C8E5921DED",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-batis",
+        "published": true,
+        "title": "GraveZ, מצבת הרבנית בתיה ברומברג, סנהדריה",
+        "url": "https://gravez.me/en/deceased/7BBA3BCB-9B1B-44AF-AA09-08CFEE531FC7",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "src-igra-zelig",
+        "published": true,
+        "title": "מפקד המנדט הבריטי בתל אביב 1922 (עיל״ם/IGRA): זליג רבינוביץ, מזהה 38982",
+        "url": "https://isragen.org.il/irm/person/38982/%D7%96%D7%9C%D7%99%D7%92-%D7%A8%D7%91%D7%99%D7%A0%D7%95%D7%91%D7%99%D7%A5/",
+        "repository": "עיל״ם/IGRA",
+        "kind": "census"
+      },
+      {
+        "id": "src-tidhar-michlin",
+        "published": true,
+        "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳ — ד״ר יעקב מיכלין",
+        "url": "https://www.tidhar.tourolib.org/tidhar/view/1/356",
+        "repository": "תדהר"
+      },
+      {
+        "id": "GraveZ-esthermich",
+        "published": true,
+        "title": "GraveZ, מצבת אסתר מיכלין, נחלת יצחק",
+        "url": "https://gravez.me/en/deceased/5A09D892-C2F9-4D5F-BB93-33948C3FC590",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-yaakovmich",
+        "published": true,
+        "title": "GraveZ, מצבת ד״ר יעקב מיכלין, נחלת יצחק",
+        "url": "https://gravez.me/en/deceased/54521F37-9655-4394-80E4-B8B5866609DB",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-chaimrab",
+        "published": true,
+        "title": "GraveZ, מצבת חיים רבינוביץ, סגולה",
+        "url": "https://gravez.me/en/deceased/19131BF9-5C5F-4670-8E33-B426ACB0C995",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-avrahamkia",
+        "published": true,
+        "title": "GraveZ, מצבת טוראי אברהם רבינוביץ, סגולה",
+        "url": "https://gravez.me/en/deceased/358BCB5F-75CF-4634-A1E1-F5C51520B956",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "src-izkor-avrahamkia",
+        "published": true,
+        "title": "אתר יזכור: טוראי אברהם רבינוביץ",
+        "url": "https://www.izkor.gov.il/%D7%90%D7%91%D7%A8%D7%94%D7%9D%20%D7%A8%D7%91%D7%99%D7%A0%D7%95%D7%91%D7%99%D7%A5/en_04b6cc25da7593da11da8cc908be0b50",
+        "repository": "יזכור"
+      },
+      {
+        "id": "GraveZ-avrahamdovrab",
+        "published": true,
+        "title": "GraveZ, מצבת אברהם דב רבינוביץ, סגולה",
+        "url": "https://gravez.me/en/deceased/405E738C-474F-4AFF-A65C-19103806D7BD",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-miriamkamin",
+        "published": true,
+        "title": "GraveZ, מצבת מרים (מריקה) רבינוביץ, סגולה",
+        "url": "https://gravez.me/en/deceased/4077729A-D371-448C-A137-E1901E71DE74",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-mosherab",
+        "published": true,
+        "title": "GraveZ, מצבת משה רבינוביץ, סגולה",
+        "url": "https://gravez.me/en/deceased/8BA27907-E95D-4C30-94D8-C8212465394D",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-yonatova",
+        "published": true,
+        "title": "GraveZ, מצבת יונה טובה רבינוביץ, סגולה",
+        "url": "https://gravez.me/en/deceased/FEAB9B5B-4D5D-4D11-AA77-B60E2955B63E",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-miriamziv",
+        "published": true,
+        "title": "GraveZ, מצבת מרים זיו, סגולה",
+        "url": "https://gravez.me/en/deceased/A0C1467F-370C-4C06-B5B1-B54C25A6F3B9",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-mosheziv",
+        "published": true,
+        "title": "GraveZ, מצבת משה זיו, סגולה",
+        "url": "https://gravez.me/en/deceased/223290B7-A90F-4528-8098-F23069442B0C",
+        "repository": "GraveZ",
+        "kind": "cemetery"
       }
     ],
     "notes": [
@@ -39294,7 +40438,19 @@
     "yv-pot-472979",
     "yv-pot-585741",
     "yv-pot-609409",
-    "yv-pot-828275"
+    "yv-pot-828275",
+    "img-emmabav-emma-zack-bavly-gravestone-gravez",
+    "img-batis-batya-bromberg-1983-gravestone-gravez",
+    "img-yaakovmich-dr-yaakov-michlin-portrait-gravez",
+    "img-esthermich-esther-michlin-rabinowitz-1966-gravestone-gravez",
+    "img-chaimrab-chaim-rabinowitz-gravestone-gravez",
+    "img-avrahamkia-avraham-rabinowitz-1948-gravestone-gravez",
+    "img-avrahamdovrab-avraham-dov-rabinowitz-1961-gravestone-gravez",
+    "img-miriamkamin-miriam-rabinowitz-kamin-gravestone-gravez",
+    "img-mosherab-moshe-rabinowitz-1983-gravestone-gravez",
+    "img-yonatova-yona-tova-rabinowitz-1994-gravestone-gravez",
+    "img-miriamziv-miriam-ziv-rabinowitz-1975-gravestone-gravez",
+    "img-mosheziv-moshe-yitzchak-ziv-1994-gravestone-gravez"
   ],
   "site": {
     "start": "Tree",
