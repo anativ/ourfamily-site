@@ -423,13 +423,14 @@
         "published": true,
         "status": "documented",
         "sources": [
-          "GraveZ-leajak"
+          "GraveZ-leajak",
+          "src-yv-idaavr-1911271"
         ],
         "name": "אברהם ברומברג",
-        "born": "1896",
         "life": "deceased",
-        "died": "נספה בשואה",
-        "summary": "בנם של יעקב ושרה ברומברג. נולד בקוטנו ב־1896. נרצח בשואה.\n\nענף: ברומברג, קנטור, פינקלשטיין וחרי"
+        "summary": "בנם של יעקב ושרה ברומברג. נולד בקוטנו ב־1896, היה סוחר וגר בוורשה. נישא לאידה לבית ליכטנברג; בתם הייתה אנה (אנקה). גר בוורשה ונרצח בשואה.\n\nגורל: נרצח בשואה\n\nענף: ברומברג, קנטור, פינקלשטיין וחרי",
+        "born": "1896",
+        "died": "נספה בשואה"
       },
       {
         "id": "avz",
@@ -4032,14 +4033,17 @@
         "published": true,
         "status": "documented",
         "sources": [
-          "src-tidhar-yaakovcaspi"
+          "src-tidhar-yaakovcaspi",
+          "src-wikimedia-yaakov-ada-caspi-grave"
         ],
         "name": "עדה כספי לבית גליקברג",
-        "life": "unknown",
-        "summary": "אשתו של יעקב כספי. בת יעקב גליקברג; נישאו ב־1913, לפי תדהר. ילדיהם: אביה ארנון, עטרה רזנקוב ואוריאל.\n\nענף: דיסקין־ינובר",
+        "life": "deceased",
+        "summary": "אשתו של יעקב כספי. בת ר׳ יעקב ומרים גליקברג; נולדה בחיפה בז׳ בניסן תרנ״ב (4 באפריל 1892). נישאו ב־1913, לפי תדהר. נפטרה בח׳ באלול תשכ״ה (5 בספטמבר 1965) ונקברה לצד בעלה בחוף הכרמל. ילדיהם: אביה ארנון, עטרה רזנקוב ואוריאל.\n\nקבורה: בית העלמין היהודי חוף הכרמל, חיפה\n\nענף: דיסקין־ינובר\n\nשנים: 1892–1965",
         "aliases": [
           "עדה גליקברג"
-        ]
+        ],
+        "born": "4 באפריל 1892 (ז׳ בניסן תרנ״ב)",
+        "died": "5 בספטמבר 1965 (ח׳ באלול תשכ״ה)"
       },
       {
         "id": "kadt",
@@ -4176,11 +4180,20 @@
         "published": true,
         "status": "documented",
         "sources": [
-          "src-tidhar-meircaspi2"
+          "src-tidhar-meircaspi2",
+          "src-tidhar-meircaspi-vol6",
+          "src-mfa-avshalom-caspi",
+          "GraveZ-kavc"
         ],
-        "name": "אבשלום כספי",
-        "life": "unknown",
-        "summary": "בנם של יצחק מאיר ובתיה כספי. לפי תדהר שימש קצין מחוז בתל אביב.\n\nענף: דיסקין־ינובר"
+        "name": "אבשלום (אבי) כספי",
+        "life": "deceased",
+        "summary": "בנם של יצחק מאיר ובתיה כספי. נולד בירושלים ב־24 באוקטובר 1915 (במצבה: כ״ד בתשרי תרע״ו; במשרד החוץ: ט״ז בחשוון תרע״ו). נישא לרחל לבית קרופמן. שימש קונסול ישראל באמסטרדם ושגריר ישראל בנפאל (1971–1975); קודם לכן, לפי תדהר, קצין מחוז בתל אביב. נפטר בכ״ד באלול תשמ״ח (6 בספטמבר 1988).\n\nקבורה: הר המנוחות, ירושלים\n\nענף: דיסקין־ינובר\n\nשנים: 1915–1988",
+        "aliases": [
+          "אבי כספי",
+          "אבשלום כספי"
+        ],
+        "born": "24 באוקטובר 1915 (כ״ד בתשרי תרע״ו)",
+        "died": "6 בספטמבר 1988 (כ״ד באלול תשמ״ח)"
       },
       {
         "id": "kavs",
@@ -4248,16 +4261,18 @@
         "published": true,
         "status": "documented",
         "sources": [
-          "src-tidhar-meircaspi2"
+          "src-tidhar-meircaspi2",
+          "src-tidhar-belforagazit"
         ],
         "name": "בלפורה גזית (אפשטיין) לבית כספי",
-        "life": "unknown",
-        "summary": "בתם של יצחק מאיר ובתיה כספי. שירתה בח״ן במלחמת העצמאות; אשת גרשון גזית (אפשטיין), נכד הרב משה אפשטיין מירושלים, לפי תדהר.\n\nענף: דיסקין־ינובר",
+        "life": "deceased",
+        "summary": "בתם של יצחק מאיר ובתיה כספי. נולדה בתל אביב בכ״ו באדר תרפ״ה (22 במרץ 1925; בתדהר נדפס גם 29.03.1925), ונקראה בלפורה בהצעת איתמר בן־אב״י בשבוע ביקורו של לורד בלפור. שירתה ברדאר של חיל האוויר המלכותי (RAF) ובמלחמת העצמאות כקצינה בדרגת סרן ביחידה 203 ח״ן. נישאה בתש״ז (1946/47) לסא״ל גרשון גזית (אפשטיין); בתם נגה. נפטרה מהתחשמלות בביתה בצהלה בגיל 27, ונקברה בחדרה בכ״ו באלול תשי״ב (16 בספטמבר 1952).\n\nקבורה: חדרה\n\nענף: דיסקין־ינובר\n\nשנים: 1925–1952",
         "aliases": [
           "בלפורה כספי",
-          "בלפורה אפשטיין",
-          "בלפורה גזית"
-        ]
+          "בלפורה אפשטיין"
+        ],
+        "born": "22 במרץ 1925 (כ״ו באדר תרפ״ה)",
+        "died": "16 בספטמבר 1952 (כ״ו באלול תשי״ב)"
       },
       {
         "id": "kbrix",
@@ -4277,15 +4292,16 @@
         "sources": [
           "src-tidhar-meircaspi",
           "src-tidhar-meircaspi2",
+          "src-tidhar-meircaspi-vol6",
           "GraveZ-kmmc"
         ],
         "name": "בתיה כספי לבית מדליה",
         "life": "unknown",
-        "summary": "אשתו של יצחק מאיר כספי. בת מרדכי (שנקרא ״מרדכי לידער״) וליבה מדליה; נישאו ב־1911, לפי תדהר. שמה אומת גם על מצבת בנם מרדכי (מוכה) בחדרה. ילדיהם: מרדכי (מוכה), אבשלום, סגולה מאירסון ובלפורה גזית.\n\nענף: דיסקין־ינובר",
+        "summary": "אשתו של יצחק מאיר כספי. נולדה בטומסק שבסיביר במוצאי יום כיפור תרנ״ב (13 באוקטובר 1891), בת ר׳ מרדכי מדליה (שנקרא גם ״מרדכי לידער״) וליבה בת שרגא וריזה שעפרן. נישאו ב־1911, לפי תדהר. שמה אומת גם על מצבת בנם מרדכי (מוכה) בחדרה. ילדיהם: מרדכי (מוכה), אבשלום, סגולה מאירסון ובלפורה גזית.\n\nענף: דיסקין־ינובר",
         "aliases": [
-          "בתיה מדליה",
-          "בתיה כספי"
-        ]
+          "בתיה מדליה"
+        ],
+        "born": "13 באוקטובר 1891"
       },
       {
         "id": "kcdn",
@@ -4334,14 +4350,18 @@
         "published": true,
         "status": "documented",
         "sources": [
-          "src-tidhar-zilberman"
+          "src-tidhar-zilberman",
+          "src-cjh-p862",
+          "src-jps-philip-goodman"
         ],
-        "name": "חנה גודמן לבית זילברמן",
-        "aliases": [
-          "חנה זילברמן"
-        ],
+        "name": "חנה גודמן לבית זילברמן/כספי",
         "life": "unknown",
-        "summary": "בתם של אברהם חיים ונחמה רבקה. אשת הרב שרגא פיבל (פיליפ) גודמן בניו־יורק.\n\nענף: דיסקין־ינובר"
+        "summary": "בתם של אברהם חיים ונחמה רבקה. נישאה ב־14 באוגוסט 1932 להרב שרגא פיבל (פיליפ) גודמן בניו־יורק; ילדיהם אברהם ויהודית. לפי תדהר ולאוסף המרכז להיסטוריה יהודית (P-862).\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "חנה זילברמן",
+          "חנה כספי",
+          "חנה גודמן"
+        ]
       },
       {
         "id": "kchl",
@@ -4532,14 +4552,17 @@
         "published": true,
         "status": "documented",
         "sources": [
-          "src-tidhar-zvuluncaspi"
+          "src-tidhar-zvuluncaspi",
+          "BillionGraves-kgit"
         ],
         "name": "גיטה כספי לבית שכטר",
+        "life": "deceased",
+        "summary": "אשתו של זבולון כספי. בת יהודה לייב וחיה שרה שכטר ז״ל; נישאו ב־1924, לפי תדהר. נולדה בירושלים בסביבות 1905. בנותיהם עפרה, חולדה ואילנה ברכה. נפטרה בי׳ בטבת תשנ״ב (17 בדצמבר 1991) בשנת פ״ז לחייה.\n\nקבורה: סנהדריה, ירושלים\n\nענף: דיסקין־ינובר\n\nשנים: ~1905–1991",
         "aliases": [
           "גיטה שכטר"
         ],
-        "life": "unknown",
-        "summary": "אשתו של זבולון כספי. בת יהודה לייב שכטר; נישאו ב־1924. בנותיהם עפרה, חולדה ואילנה ברכה.\n\nענף: דיסקין־ינובר"
+        "born": "1905 בערך",
+        "died": "17 בדצמבר 1991 (י׳ בטבת תשנ״ב)"
       },
       {
         "id": "kgkr",
@@ -4575,9 +4598,12 @@
         "sources": [
           "src-tidhar-zvuluncaspi"
         ],
-        "name": "חולדה כספי",
+        "name": "חולדה רוזנטל לבית כספי",
         "life": "unknown",
-        "summary": "בתם של זבולון וגיטה כספי.\n\nענף: דיסקין־ינובר"
+        "summary": "בתם של זבולון וגיטה כספי. אשת רב־סרן גבריאל רוזנטל; בניהם יורם חי ואמיר, לפי תדהר.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "חולדה כספי"
+        ]
       },
       {
         "id": "khvl",
@@ -4606,12 +4632,13 @@
         "sources": [
           "src-tidhar-zvuluncaspi"
         ],
-        "name": "אילנה ברכה כספי",
-        "aliases": [
-          "אילנה כספי"
-        ],
+        "name": "אילנה ברכה אבן־עזרא לבית כספי",
         "life": "unknown",
-        "summary": "בתם של זבולון וגיטה כספי.\n\nענף: דיסקין־ינובר"
+        "summary": "בתם של זבולון וגיטה כספי. אשת יעקב אבן־עזרא; בנותיהן אורלי וטליה, לפי תדהר.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "אילנה ברכה כספי",
+          "אילנה כספי"
+        ]
       },
       {
         "id": "kisc",
@@ -4748,11 +4775,12 @@
         "status": "documented",
         "sources": [
           "src-tidhar-meircaspi2",
+          "src-tidhar-meircaspi-vol6",
           "GraveZ-kmmc"
         ],
         "name": "מרדכי (מוכה) כספי",
         "life": "deceased",
-        "summary": "בנם של יצחק מאיר ובתיה כספי. חבר ״אגד״, ממתנדבי הבריגדה היהודית ומפעילי ההגנה, לפי תדהר. על מצבתו: ״כספי / מרדכי (מוכה) / בן מאיר ובתיה / מיוחסי חדרה / נפטר י״ט טבת תש״ע / 1911 – 2010״.\n\nקבורה: בית הקברות החדש בחדרה — חלקה 9 שורה 17 מקום 1\n\nשנים: 1911–2010\n\nענף: דיסקין־ינובר",
+        "summary": "בנם של יצחק מאיר ובתיה כספי. חבר ״אגד״, ממתנדבי הבריגדה היהודית ומפעילי ההגנה, לפי תדהר. נישא ליהודית לבית שפירא. על מצבתו: ״כספי / מרדכי (מוכה) / בן מאיר ובתיה / מיוחסי חדרה / נפטר י״ט טבת תש״ע / 1911 – 2010״.\n\nקבורה: בית הקברות החדש בחדרה — חלקה 9 שורה 17 מקום 1\n\nענף: דיסקין־ינובר\n\nשנים: 1911–2010",
         "aliases": [
           "מוכה כספי",
           "מרדכי כספי"
@@ -4911,9 +4939,12 @@
         "sources": [
           "src-tidhar-zvuluncaspi"
         ],
-        "name": "עפרה כספי",
+        "name": "עפרה תמיר (טרינין) לבית כספי",
         "life": "unknown",
-        "summary": "בתם של זבולון וגיטה כספי.\n\nענף: דיסקין־ינובר"
+        "summary": "בתם של זבולון וגיטה כספי. אשת עו״ד זאב תמיר (טרינין); בנותיהן אורנה וטליה, לפי תדהר.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "עפרה כספי"
+        ]
       },
       {
         "id": "koppel",
@@ -5359,15 +5390,17 @@
         "status": "documented",
         "sources": [
           "src-tidhar-yaakovcaspi",
-          "src-tidhar-zilberman"
+          "src-tidhar-zilberman",
+          "src-wikimedia-yaakov-ada-caspi-grave"
         ],
         "name": "יעקב כספי (זילברמן)",
+        "life": "deceased",
+        "summary": "בנם של אברהם חיים ונחמה רבקה. נולד בעיר העתיקה בירושלים בט״ז באדר א׳ תרמ״ט (17 בפברואר 1889). ב־1913 נישא לעדה בת יעקב ומרים גליקברג. ממייסדי סניף חיפה של ״כספי, דיסקין וקפלן״; משנת 1939 בעל הפירמה בצפון. ילדיהם: אביה ארנון, עטרה רזנקוב ואוריאל. נפטר בכ״ט בתשרי תשכ״ה (5 באוקטובר 1964) בבת גלים, חיפה.\n\nקבורה: בית העלמין היהודי חוף הכרמל, חיפה\n\nענף: דיסקין־ינובר\n\nשנים: 1889–1964",
         "aliases": [
           "יעקב כספי"
         ],
-        "life": "unknown",
-        "summary": "בנם של אברהם חיים ונחמה רבקה. נולד בט״ז באדר תרמ״ט (1889) בירושלים. ב־1913 נישא לעדה בת יעקב גליקברג. ממייסדי סניף חיפה של ״כספי, דיסקין וקפלן״; משנת 1939 בעל הפירמה בצפון. ילדיהם: אביה ארנון, עטרה רזנקוב ואוריאל. תאריך פטירה לא נרשם — המקורות סותרים זה את זה.\n\nענף: דיסקין־ינובר",
-        "born": "1889 (ט״ז באדר תרמ״ט)"
+        "born": "17 בפברואר 1889 (ט״ז באדר א׳ תרמ״ט)",
+        "died": "5 באוקטובר 1964 (כ״ט בתשרי תשכ״ה)"
       },
       {
         "id": "kyss",
@@ -5436,10 +5469,10 @@
           "GraveZ-kzvc"
         ],
         "name": "זבולון כספי",
-        "born": "21 באוקטובר 1900 (כ״ח בתשרי תרס״א)",
-        "died": "10 בספטמבר 1992 (י״ב באלול תשנ״ב)",
         "life": "deceased",
-        "summary": "בנם של אברהם חיים ונחמה רבקה. נולד בירושלים בכ״ח בתשרי תרס״א (21 באוקטובר 1900). נישא ב־1924 לגיטה בת יהודה לייב שכטר; בנותיהם עפרה, חולדה ואילנה ברכה. על מצבתו בסנהדריה נחקקו שני ההורים: ״זבולון כספי / בן אברהם חיים / ונחמה רבקה ז״ל … נפטר י״ב אלול תשנ״ב / בשנת צ״ב לחייו״.\n\nקבורה: סנהדריה, ירושלים — גוש טו, חלקה טו, שורה ה, מקום 1\n\nענף: דיסקין־ינובר\n\nשנים: 1900–1992"
+        "summary": "בנם של אברהם חיים ונחמה רבקה. נולד בירושלים בכ״ח בתשרי תרס״א (21 באוקטובר 1900). נישא ב־1924 לגיטה בת יהודה לייב וחיה שרה שכטר; בנותיהם עפרה, חולדה ואילנה ברכה (שבעה נכדים: אורנה וטליה תמיר; יורם חי ואמיר רוזנטל; אורלי וטליה אבן־עזרא). על מצבתו בסנהדריה: ״זבולון כספי / בן אברהם חיים / ונחמה רבקה ז״ל … נפטר י״ב אלול תשנ״ב / בשנת צ״ב לחייו״.\n\nקבורה: סנהדריה, ירושלים — גוש טו חלקה טו שורה ה מקום 1\n\nענף: דיסקין־ינובר\n\nשנים: 1900–1992",
+        "born": "21 באוקטובר 1900 (כ״ח בתשרי תרס״א)",
+        "died": "10 בספטמבר 1992 (י״ב באלול תשנ״ב)"
       },
       {
         "id": "lahan",
@@ -9656,6 +9689,213 @@
         "name": "זיסקינד זיסל ויינברג",
         "life": "unknown",
         "summary": "אביה של פייגה זיסל. לפי Geni נפטר במקוב מזובייצקי. לפי ספר הזיכרון פייגה התייתמה בילדותה.\n\nענף: ברומברג, קנטור, פינקלשטיין וחרי"
+      },
+      {
+        "id": "kygk",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-wikimedia-yaakov-ada-caspi-grave",
+          "src-tidhar-yaakovcaspi"
+        ],
+        "name": "ר׳ יעקב גליקברג",
+        "life": "unknown",
+        "summary": "אביה של עדה כספי לבית גליקברג. שמו נחקק על מצבת בתו בחוף הכרמל: ״בת ר׳ יעקב ומרים״.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kmirg",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-wikimedia-yaakov-ada-caspi-grave"
+        ],
+        "name": "מרים גליקברג",
+        "life": "unknown",
+        "summary": "אמה של עדה כספי לבית גליקברג. שמה נחקק על מצבת בתה בחוף הכרמל: ״בת ר׳ יעקב ומרים״.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kmmd",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-meircaspi",
+          "src-tidhar-meircaspi-vol6"
+        ],
+        "name": "ר׳ מרדכי מדליה (״מרדכי לידער״)",
+        "life": "unknown",
+        "summary": "אביה של בתיה כספי לבית מדליה. לפי תדהר נקרא גם ״מרדכי לידער״.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "מרדכי לידער",
+          "מרדכי מדליה"
+        ]
+      },
+      {
+        "id": "klmd",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-meircaspi-vol6"
+        ],
+        "name": "ליבה מדליה לבית שעפרן",
+        "life": "unknown",
+        "summary": "אמה של בתיה כספי לבית מדליה. בת שרגא וריזה שעפרן, לפי תדהר.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "ליבה שעפרן"
+        ]
+      },
+      {
+        "id": "kyls",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zvuluncaspi",
+          "BillionGraves-kgit"
+        ],
+        "name": "יהודה לייב שכטר",
+        "life": "unknown",
+        "summary": "אביה של גיטה כספי לבית שכטר. שמו נחקק על מצבת בתו בסנהדריה.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kchss",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "BillionGraves-kgit"
+        ],
+        "name": "חיה שרה שכטר",
+        "life": "unknown",
+        "summary": "אמה של גיטה כספי לבית שכטר. שמה נחקק על מצבת בתה בסנהדריה.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "krkc",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "GraveZ-kavc",
+          "src-tidhar-meircaspi-vol6"
+        ],
+        "name": "רחל כספי לבית קרופמן",
+        "life": "unknown",
+        "summary": "אשתו של השגריר אבשלום כספי. נזכרת כרחל לבית קרופמן.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "רחל קרופמן"
+        ]
+      },
+      {
+        "id": "kyhs",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-meircaspi-vol6"
+        ],
+        "name": "יהודית כספי לבית שפירא",
+        "life": "unknown",
+        "summary": "אשתו של מרדכי (מוכה) כספי, לפי תדהר.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "יהודית שפירא"
+        ]
+      },
+      {
+        "id": "kgrg",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-belforagazit",
+          "src-tidhar-meircaspi2"
+        ],
+        "name": "סא״ל גרשון גזית (אפשטיין)",
+        "life": "unknown",
+        "summary": "בעלה של בלפורה גזית לבית כספי. נכד הרב משה אפשטיין מירושלים; נישאו בתש״ז (1946/47), לפי תדהר.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "גרשון אפשטיין",
+          "גרשון גזית"
+        ]
+      },
+      {
+        "id": "knog",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-belforagazit"
+        ],
+        "name": "נגה גזית",
+        "life": "unknown",
+        "summary": "בתם של גרשון ובלפורה גזית לבית כספי, לפי תדהר.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kphg",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-cjh-p862",
+          "src-jps-philip-goodman",
+          "src-tidhar-zilberman"
+        ],
+        "name": "הרב שרגא פיבל (פיליפ) גודמן",
+        "life": "deceased",
+        "summary": "בעלה של חנה גודמן לבית זילברמן. נולד ב־6 בספטמבר 1911 בניו־יורק, בנם של הארי ד׳ גודמן ומולי אפשטיין. נישאו ב־14 באוגוסט 1932; ילדיהם אברהם ויהודית. אוסף המסמכים שלו שמור במרכז להיסטוריה יהודית (P-862). נפטר ב־2006.\n\nענף: דיסקין־ינובר\n\nשנים: 1911–2006",
+        "aliases": [
+          "פיליפ גודמן",
+          "שרגא פיבל גודמן",
+          "Philip Goodman"
+        ],
+        "born": "6 בספטמבר 1911",
+        "died": "2006"
+      },
+      {
+        "id": "kabg",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-cjh-p862"
+        ],
+        "name": "אברהם גודמן",
+        "life": "unknown",
+        "summary": "בנם של הרב פיליפ וחנה גודמן, לפי אוסף המרכז להיסטוריה יהודית (P-862).\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kjdg",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-cjh-p862"
+        ],
+        "name": "יהודית גודמן",
+        "life": "unknown",
+        "summary": "בתם של הרב פיליפ וחנה גודמן, לפי אוסף המרכז להיסטוריה יהודית (P-862).\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "idaavr",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-yv-idaavr-1911271",
+          "src-yv-968019"
+        ],
+        "name": "אידה ברומברג לבית ליכטנברג",
+        "life": "deceased",
+        "summary": "בתם של ברכיהו וחנה ליכטנברג, ילידת ורשה (1899). הייתה סוחרת, נישאה לאברהם ברומברג וגרה בוורשה. בדף העד ביד ושם (#968019), שהגישה ב־12 באפריל 1999 מבני ברק אחייניתה חנה אינטרטור לבית זילברינג (ניצולת שואה), נרשמה אידה ברומברג לבית ליכטנברג כעקרת בית שנולדה וגרה בוורשה ונספתה ב־1942 בוורשה (גטו/גירוש). בדף זה שדות שנת הלידה ושם הבעל ריקים — ההתאמה חזקה אך אינה אישור מוחלט לשם הבעל.\n\nגורל: נרצחה בשואה\n\nענף: ברומברג, קנטור, פינקלשטיין וחרי",
+        "aliases": [
+          "אידה ליכטנברג"
+        ],
+        "born": "1899",
+        "died": "1942"
+      },
+      {
+        "id": "anaavr",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-yv-anaavr"
+        ],
+        "name": "אנה (אנקה) ברומברג",
+        "life": "deceased",
+        "summary": "בתם של אברהם ואידה ברומברג לבית ליכטנברג. נולדה בוורשה ב־1927 וגרה בה. נרצחה בשואה.\n\nגורל: נרצחה בשואה\n\nענף: ברומברג, קנטור, פינקלשטיין וחרי",
+        "aliases": [
+          "אנקה ברומברג"
+        ],
+        "born": "1927",
+        "died": "נספתה בשואה"
       }
     ],
     "relationships": [
@@ -19208,6 +19448,182 @@
         "from": "zys",
         "to": "fz",
         "kind": "parent"
+      },
+      {
+        "id": "m-kygk-kmirg",
+        "published": true,
+        "status": "documented",
+        "from": "kygk",
+        "to": "kmirg",
+        "kind": "partner"
+      },
+      {
+        "id": "p-kygk-kadg",
+        "published": true,
+        "status": "documented",
+        "from": "kygk",
+        "to": "kadg",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kmirg-kadg",
+        "published": true,
+        "status": "documented",
+        "from": "kmirg",
+        "to": "kadg",
+        "kind": "parent"
+      },
+      {
+        "id": "m-kmmd-klmd",
+        "published": true,
+        "status": "documented",
+        "from": "kmmd",
+        "to": "klmd",
+        "kind": "partner"
+      },
+      {
+        "id": "p-kmmd-kbty",
+        "published": true,
+        "status": "documented",
+        "from": "kmmd",
+        "to": "kbty",
+        "kind": "parent"
+      },
+      {
+        "id": "p-klmd-kbty",
+        "published": true,
+        "status": "documented",
+        "from": "klmd",
+        "to": "kbty",
+        "kind": "parent"
+      },
+      {
+        "id": "m-kyls-kchss",
+        "published": true,
+        "status": "documented",
+        "from": "kyls",
+        "to": "kchss",
+        "kind": "partner"
+      },
+      {
+        "id": "p-kyls-kgit",
+        "published": true,
+        "status": "documented",
+        "from": "kyls",
+        "to": "kgit",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kchss-kgit",
+        "published": true,
+        "status": "documented",
+        "from": "kchss",
+        "to": "kgit",
+        "kind": "parent"
+      },
+      {
+        "id": "m-kavc-krkc",
+        "published": true,
+        "status": "documented",
+        "from": "kavc",
+        "to": "krkc",
+        "kind": "partner"
+      },
+      {
+        "id": "m-kmmc-kyhs",
+        "published": true,
+        "status": "documented",
+        "from": "kmmc",
+        "to": "kyhs",
+        "kind": "partner"
+      },
+      {
+        "id": "m-kgrg-kblg",
+        "published": true,
+        "status": "documented",
+        "from": "kgrg",
+        "to": "kblg",
+        "kind": "partner"
+      },
+      {
+        "id": "p-kgrg-knog",
+        "published": true,
+        "status": "documented",
+        "from": "kgrg",
+        "to": "knog",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kblg-knog",
+        "published": true,
+        "status": "documented",
+        "from": "kblg",
+        "to": "knog",
+        "kind": "parent"
+      },
+      {
+        "id": "m-kphg-kchg",
+        "published": true,
+        "status": "documented",
+        "from": "kphg",
+        "to": "kchg",
+        "kind": "partner"
+      },
+      {
+        "id": "p-kphg-kabg",
+        "published": true,
+        "status": "documented",
+        "from": "kphg",
+        "to": "kabg",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kphg-kjdg",
+        "published": true,
+        "status": "documented",
+        "from": "kphg",
+        "to": "kjdg",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kchg-kabg",
+        "published": true,
+        "status": "documented",
+        "from": "kchg",
+        "to": "kabg",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kchg-kjdg",
+        "published": true,
+        "status": "documented",
+        "from": "kchg",
+        "to": "kjdg",
+        "kind": "parent"
+      },
+      {
+        "id": "m-avrjak-idaavr",
+        "published": true,
+        "status": "documented",
+        "from": "avrjak",
+        "to": "idaavr",
+        "kind": "partner"
+      },
+      {
+        "id": "p-avrjak-anaavr",
+        "published": true,
+        "status": "documented",
+        "from": "avrjak",
+        "to": "anaavr",
+        "kind": "parent"
+      },
+      {
+        "id": "p-idaavr-anaavr",
+        "published": true,
+        "status": "documented",
+        "from": "idaavr",
+        "to": "anaavr",
+        "kind": "parent"
       }
     ],
     "places": [
@@ -20170,6 +20586,33 @@
         "lat": 49.81,
         "lng": 24.9,
         "precision": "city"
+      },
+      {
+        "id": "tomsk",
+        "published": true,
+        "name": "טומסק",
+        "country": "רוסיה",
+        "lat": 56.485,
+        "lng": 84.948,
+        "precision": "city"
+      },
+      {
+        "id": "newyork",
+        "published": true,
+        "name": "ניו־יורק",
+        "country": "ארצות הברית",
+        "lat": 40.713,
+        "lng": -74.006,
+        "precision": "city"
+      },
+      {
+        "id": "batgalim",
+        "published": true,
+        "name": "בת גלים, חיפה",
+        "country": "ישראל",
+        "lat": 32.834,
+        "lng": 34.981,
+        "precision": "place"
       }
     ],
     "events": [
@@ -24153,7 +24596,8 @@
         "id": "birth-kykc",
         "published": true,
         "sources": [
-          "src-tidhar-yaakovcaspi"
+          "src-tidhar-yaakovcaspi",
+          "src-wikimedia-yaakov-ada-caspi-grave"
         ],
         "status": "documented",
         "people": [
@@ -24161,13 +24605,13 @@
         ],
         "kind": "birth",
         "when": {
-          "original": "1889 (ט״ז באדר תרמ״ט)",
+          "original": "17 בפברואר 1889 (ט״ז באדר א׳ תרמ״ט)",
           "normalized": {
             "kind": "on",
-            "date": "1889"
+            "date": "1889-02-17"
           }
         },
-        "text": "לידת יעקב כספי בירושלים (1889)",
+        "text": "לידת יעקב כספי בעיר העתיקה בירושלים (17 בפברואר 1889)",
         "locations": [
           {
             "place": "jerusalem",
@@ -38350,6 +38794,488 @@
             "role": "destination"
           }
         ]
+      },
+      {
+        "id": "death-kykc",
+        "published": true,
+        "sources": [
+          "src-wikimedia-yaakov-ada-caspi-grave",
+          "src-tidhar-yaakovcaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kykc"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "5 באוקטובר 1964 (כ״ט בתשרי תשכ״ה)",
+          "normalized": {
+            "kind": "on",
+            "date": "1964-10-05"
+          }
+        },
+        "text": "פטירת יעקב כספי בבת גלים, חיפה; נקבר בחוף הכרמל (5 באוקטובר 1964)",
+        "locations": [
+          {
+            "place": "batgalim",
+            "role": "site"
+          },
+          {
+            "place": "hofhacarmel",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-kadg",
+        "published": true,
+        "sources": [
+          "src-tidhar-yaakovcaspi",
+          "src-wikimedia-yaakov-ada-caspi-grave"
+        ],
+        "status": "documented",
+        "people": [
+          "kadg"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "4 באפריל 1892 (ז׳ בניסן תרנ״ב)",
+          "normalized": {
+            "kind": "on",
+            "date": "1892-04-04"
+          }
+        },
+        "text": "לידת עדה גליקברג בחיפה (4 באפריל 1892)",
+        "locations": [
+          {
+            "place": "haifa",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-kadg",
+        "published": true,
+        "sources": [
+          "src-wikimedia-yaakov-ada-caspi-grave",
+          "src-tidhar-yaakovcaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kadg"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "5 בספטמבר 1965 (ח׳ באלול תשכ״ה)",
+          "normalized": {
+            "kind": "on",
+            "date": "1965-09-05"
+          }
+        },
+        "text": "פטירת עדה כספי; נקברה לצד בעלה בחוף הכרמל (5 בספטמבר 1965)",
+        "locations": [
+          {
+            "place": "hofhacarmel",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-kgit",
+        "published": true,
+        "sources": [
+          "src-tidhar-zvuluncaspi",
+          "BillionGraves-kgit"
+        ],
+        "status": "documented",
+        "people": [
+          "kgit"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "1905 בערך",
+          "normalized": {
+            "kind": "on",
+            "date": "1905"
+          }
+        },
+        "text": "לידת גיטה שכטר בירושלים (סביבות 1905)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-kgit",
+        "published": true,
+        "sources": [
+          "BillionGraves-kgit",
+          "src-tidhar-zvuluncaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kgit"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "17 בדצמבר 1991 (י׳ בטבת תשנ״ב)",
+          "normalized": {
+            "kind": "on",
+            "date": "1991-12-17"
+          }
+        },
+        "text": "פטירת גיטה כספי; נקברה בסנהדריה (17 בדצמבר 1991)",
+        "locations": [
+          {
+            "place": "sanhedria",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-kavc",
+        "published": true,
+        "sources": [
+          "GraveZ-kavc",
+          "src-tidhar-meircaspi-vol6",
+          "src-mfa-avshalom-caspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kavc"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "24 באוקטובר 1915 (כ״ד בתשרי תרע״ו)",
+          "normalized": {
+            "kind": "on",
+            "date": "1915-10-24"
+          }
+        },
+        "text": "לידת אבשלום כספי בירושלים (24 באוקטובר 1915)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-kavc",
+        "published": true,
+        "sources": [
+          "GraveZ-kavc",
+          "src-mfa-avshalom-caspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kavc"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "6 בספטמבר 1988 (כ״ד באלול תשמ״ח)",
+          "normalized": {
+            "kind": "on",
+            "date": "1988-09-06"
+          }
+        },
+        "text": "פטירת אבשלום כספי; נקבר בהר המנוחות (6 בספטמבר 1988)",
+        "locations": [
+          {
+            "place": "harhamenuchot",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "marriage-kavc-krkc",
+        "published": true,
+        "sources": [
+          "GraveZ-kavc",
+          "src-tidhar-meircaspi-vol6"
+        ],
+        "status": "documented",
+        "people": [
+          "kavc",
+          "krkc"
+        ],
+        "kind": "marriage",
+        "text": "נישואי אבשלום כספי ורחל לבית קרופמן"
+      },
+      {
+        "id": "birth-kbty",
+        "published": true,
+        "sources": [
+          "src-tidhar-meircaspi-vol6",
+          "src-tidhar-meircaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kbty"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "13 באוקטובר 1891",
+          "normalized": {
+            "kind": "on",
+            "date": "1891-10-13"
+          }
+        },
+        "text": "לידת בתיה מדליה בטומסק שבסיביר (13 באוקטובר 1891)",
+        "locations": [
+          {
+            "place": "tomsk",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "marriage-kmmc-kyhs",
+        "published": true,
+        "sources": [
+          "src-tidhar-meircaspi-vol6"
+        ],
+        "status": "documented",
+        "people": [
+          "kmmc",
+          "kyhs"
+        ],
+        "kind": "marriage",
+        "text": "נישואי מרדכי (מוכה) כספי ויהודית לבית שפירא"
+      },
+      {
+        "id": "birth-kblg",
+        "published": true,
+        "sources": [
+          "src-tidhar-belforagazit",
+          "src-tidhar-meircaspi2"
+        ],
+        "status": "documented",
+        "people": [
+          "kblg"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "22 במרץ 1925 (כ״ו באדר תרפ״ה)",
+          "normalized": {
+            "kind": "on",
+            "date": "1925-03-22"
+          }
+        },
+        "text": "לידת בלפורה כספי בתל אביב (22 במרץ 1925)",
+        "locations": [
+          {
+            "place": "telaviv",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-kblg",
+        "published": true,
+        "sources": [
+          "src-tidhar-belforagazit"
+        ],
+        "status": "documented",
+        "people": [
+          "kblg"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "16 בספטמבר 1952 (כ״ו באלול תשי״ב)",
+          "normalized": {
+            "kind": "on",
+            "date": "1952-09-16"
+          }
+        },
+        "text": "פטירת בלפורה גזית; נקברה בחדרה (16 בספטמבר 1952)",
+        "locations": [
+          {
+            "place": "hadera",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "marriage-kblg-kgrg",
+        "published": true,
+        "sources": [
+          "src-tidhar-belforagazit",
+          "src-tidhar-meircaspi2"
+        ],
+        "status": "documented",
+        "people": [
+          "kblg",
+          "kgrg"
+        ],
+        "kind": "marriage",
+        "when": {
+          "original": "תש״ז (1946/47)",
+          "normalized": {
+            "kind": "on",
+            "date": "1946"
+          }
+        },
+        "text": "נישואי בלפורה כספי וגרשון גזית (אפשטיין) (תש״ז, 1946/47)"
+      },
+      {
+        "id": "marriage-kchg-kphg",
+        "published": true,
+        "sources": [
+          "src-cjh-p862",
+          "src-jps-philip-goodman",
+          "src-tidhar-zilberman"
+        ],
+        "status": "documented",
+        "people": [
+          "kchg",
+          "kphg"
+        ],
+        "kind": "marriage",
+        "when": {
+          "original": "14 באוגוסט 1932",
+          "normalized": {
+            "kind": "on",
+            "date": "1932-08-14"
+          }
+        },
+        "text": "נישואי חנה זילברמן והרב פיליפ גודמן בניו־יורק (14 באוגוסט 1932)",
+        "locations": [
+          {
+            "place": "newyork",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "birth-kphg",
+        "published": true,
+        "sources": [
+          "src-cjh-p862",
+          "src-jps-philip-goodman"
+        ],
+        "status": "documented",
+        "people": [
+          "kphg"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "6 בספטמבר 1911",
+          "normalized": {
+            "kind": "on",
+            "date": "1911-09-06"
+          }
+        },
+        "text": "לידת הרב פיליפ גודמן בניו־יורק (6 בספטמבר 1911)",
+        "locations": [
+          {
+            "place": "newyork",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-kphg",
+        "published": true,
+        "sources": [
+          "src-cjh-p862",
+          "src-jps-philip-goodman"
+        ],
+        "status": "documented",
+        "people": [
+          "kphg"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "2006",
+          "normalized": {
+            "kind": "on",
+            "date": "2006"
+          }
+        },
+        "text": "פטירת הרב פיליפ גודמן (2006)"
+      },
+      {
+        "id": "birth-idaavr",
+        "published": true,
+        "sources": [
+          "src-yv-idaavr-1911271",
+          "src-yv-968019"
+        ],
+        "status": "documented",
+        "people": [
+          "idaavr"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "1899",
+          "normalized": {
+            "kind": "on",
+            "date": "1899"
+          }
+        },
+        "text": "לידת אידה ליכטנברג בוורשה (1899)",
+        "locations": [
+          {
+            "place": "warsaw",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-idaavr",
+        "published": true,
+        "sources": [
+          "src-yv-968019",
+          "src-yv-idaavr-1911271"
+        ],
+        "status": "documented",
+        "people": [
+          "idaavr"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "1942",
+          "normalized": {
+            "kind": "on",
+            "date": "1942"
+          }
+        },
+        "text": "פטירת אידה ברומברג בוורשה (1942)",
+        "locations": [
+          {
+            "place": "warsaw",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "birth-anaavr",
+        "published": true,
+        "sources": [
+          "src-yv-anaavr"
+        ],
+        "status": "documented",
+        "people": [
+          "anaavr"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "1927",
+          "normalized": {
+            "kind": "on",
+            "date": "1927"
+          }
+        },
+        "text": "לידת אנה ברומברג בוורשה (1927)",
+        "locations": [
+          {
+            "place": "warsaw",
+            "role": "site"
+          }
+        ]
       }
     ],
     "media": [
@@ -41932,6 +42858,63 @@
           "kbenz"
         ],
         "kind": "document"
+      },
+      {
+        "id": "img-kykc-kadg-yaakov-ada-caspi-hof-hacarmel-grave",
+        "published": true,
+        "sha256": "238991a524c2999f1f6835dca52a1fe1fb389944d9e8a4f931d87e5799b6f2aa",
+        "filename": "original.jpg",
+        "caption": "מצבת יעקב ועדה כספי בבית העלמין חוף הכרמל, חיפה — ויקימדיה קומונס, CC BY-SA 4.0.",
+        "people": [
+          "kykc",
+          "kadg"
+        ],
+        "kind": "photo",
+        "sources": [
+          "src-wikimedia-yaakov-ada-caspi-grave"
+        ]
+      },
+      {
+        "id": "img-kgit-gitta-caspi-sanhedria-gravestone-billiongraves",
+        "published": true,
+        "sha256": "c73a6457fc1e7e4446725c9c60c8cc157acdd67f507ed796aa55f6747b7ca23c",
+        "filename": "original.jpg",
+        "caption": "מצבת גיטה כספי בסנהדריה, ירושלים — צילום מ־BillionGraves (#23167386).",
+        "people": [
+          "kgit"
+        ],
+        "kind": "photo",
+        "sources": [
+          "BillionGraves-kgit"
+        ]
+      },
+      {
+        "id": "img-kavc-avshalom-caspi-har-hamenuchot-gravestone-gravez",
+        "published": true,
+        "sha256": "8d5d05d4a492eb0c6c93e7e8e9ab4c85ecf2002e548c91c8ce70fe9fc344aadf",
+        "filename": "original.jpg",
+        "caption": "מצבת אבשלום כספי בהר המנוחות — צילום מ־GraveZ.",
+        "people": [
+          "kavc"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-kavc"
+        ]
+      },
+      {
+        "id": "yv-pot-968019",
+        "published": true,
+        "sha256": "ea416c31fed522c308446740bdb7e49e5f79324d3fdd8b32e2321785bd718c27",
+        "filename": "original.jpg",
+        "caption": "דף העד של אידה ברומברג ביד ושם (#968019) — הגישה חנה אינטרטור לבית זילברינג, 12.04.1999.",
+        "people": [
+          "idaavr"
+        ],
+        "kind": "document",
+        "sources": [
+          "src-yv-968019"
+        ]
       }
     ],
     "sources": [
@@ -44913,6 +45896,79 @@
         "published": true,
         "title": "מכתב מחקר של המכון ההיסטורי היהודי (ŻIH / JHI), 2019 — חבילת ארכיון חלפין־משלשצ׳ינר",
         "repository": "המכון ההיסטורי היהודי (ŻIH / JHI)"
+      },
+      {
+        "id": "src-wikimedia-yaakov-ada-caspi-grave",
+        "published": true,
+        "title": "ויקימדיה קומונס, מצבת יעקב ועדה כספי בחוף הכרמל (CC BY-SA 4.0)",
+        "repository": "ויקימדיה קומונס"
+      },
+      {
+        "id": "BillionGraves-kgit",
+        "published": true,
+        "title": "BillionGraves, מצבת גיטה כספי, סנהדריה (#23167386)",
+        "repository": "BillionGraves",
+        "url": "https://billiongraves.com/grave/Gitta-Caspi/23167386"
+      },
+      {
+        "id": "GraveZ-kavc",
+        "published": true,
+        "title": "GraveZ, מצבת אבשלום כספי, הר המנוחות",
+        "repository": "GraveZ",
+        "url": "https://gravez.me/en/deceased/EA59867F-7C54-48DF-A14B-3826D068575B"
+      },
+      {
+        "id": "src-tidhar-meircaspi-vol6",
+        "published": true,
+        "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2637–2638 — משפחת יצחק מאיר כספי",
+        "repository": "אנציקלופדיה תדהר",
+        "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2637"
+      },
+      {
+        "id": "src-tidhar-belforagazit",
+        "published": true,
+        "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2643–2644 — בלפורה גזית",
+        "repository": "אנציקלופדיה תדהר",
+        "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2643"
+      },
+      {
+        "id": "src-mfa-avshalom-caspi",
+        "published": true,
+        "title": "משרד החוץ / רשימות שגרירי ישראל — אבשלום כספי, שגריר בנפאל 1971–1975",
+        "repository": "משרד החוץ"
+      },
+      {
+        "id": "src-cjh-p862",
+        "published": true,
+        "title": "מרכז להיסטוריה יהודית, אוסף הרב פיליפ גודמן (P-862)",
+        "repository": "Center for Jewish History"
+      },
+      {
+        "id": "src-jps-philip-goodman",
+        "published": true,
+        "title": "Jewish Publication Society / ביוגרפיה של הרב פיליפ גודמן",
+        "repository": "Jewish Publication Society"
+      },
+      {
+        "id": "src-yv-idaavr-1911271",
+        "published": true,
+        "title": "יד ושם: דף העד של אידה ברומברג",
+        "repository": "יד ושם",
+        "url": "https://collections.yadvashem.org/he/names/1911271"
+      },
+      {
+        "id": "src-yv-968019",
+        "published": true,
+        "title": "יד ושם: דף העד של אידה ברומברג (#968019)",
+        "repository": "יד ושם",
+        "url": "https://collections.yadvashem.org/en/names/968019"
+      },
+      {
+        "id": "src-yv-anaavr",
+        "published": true,
+        "title": "יד ושם: דף העד של אנה ברומברג",
+        "repository": "יד ושם",
+        "url": "https://collections.yadvashem.org/he/names/1897188"
       }
     ],
     "notes": [
@@ -46278,7 +47334,11 @@
     "yv-pot-472979",
     "yv-pot-585741",
     "yv-pot-609409",
-    "yv-pot-828275"
+    "yv-pot-828275",
+    "img-kykc-kadg-yaakov-ada-caspi-hof-hacarmel-grave",
+    "img-kgit-gitta-caspi-sanhedria-gravestone-billiongraves",
+    "img-kavc-avshalom-caspi-har-hamenuchot-gravestone-gravez",
+    "yv-pot-968019"
   ],
   "site": {
     "start": "Tree",
