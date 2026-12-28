@@ -3482,13 +3482,15 @@
         "published": true,
         "sources": [
           "54",
-          "src-52"
+          "src-52",
+          "src-tidhar-alterdisk"
         ],
         "status": "documented",
         "name": "אלתר אברהם חיים דיסקין",
         "died": "ט׳ באלול תרצ״ט (1939)",
         "life": "deceased",
-        "summary": "בנו של משה יהושע ואחיינו של שמחה שלמה. על מצבתו (כרטיס עיר דוד 73379): ״פנ אבינו היקר הר׳ אלתר אברהם חיים ב״ר משה יהושע דיסקין נפטר ט׳ אלול תרצ״ט ת׳נ׳צ׳ב׳ה׳״. גריבסקי מזכיר אותו בפירמת כספי־דיסקין־וקפלן.\n\nבנו של משה יהושע ואחיינו של שמחה שלמה. על מצבתו (כרטיס עיר דוד 73379): ״פנ אבינו היקר הר׳ אלתר אברהם חיים ב״ר משה יהושע דיסקין נפטר ט׳ אלול תרצ״ט ת׳נ׳צ׳ב׳ה׳״. גריבסקי מזכיר אותו כאחד מבעלי הפירמה כספי־דיסקין־וקפלן.\n\nקבורה: הר הזיתים, גוש חדש, חלקה ג׳, שורה י״ד, קבר 46\n\nענף: דיסקין־ינובר"
+        "summary": "בנו של משה יהושע ושרה, ואחיינו של שמחה שלמה. נולד בירושלים בשנת תרמ״ד (1884). נישא לפרומה רייזל (פאני) בת שמעון נצלר; ילדיהם שמעון, משה, ושרה אשת נחום סנפירי. ממייסדי הפירמה ״כספי, דיסקין וקפלן״. על מצבתו (כרטיס עיר דוד 73379): ״פנ אבינו היקר הר׳ אלתר אברהם חיים ב״ר משה יהושע דיסקין נפטר ט׳ אלול תרצ״ט ת׳נ׳צ׳ב׳ה׳״.\n\nקבורה: הר הזיתים, גוש חדש, חלקה ג׳, שורה י״ד, קבר 46\n\nענף: דיסקין־ינובר",
+        "born": "1884"
       },
       {
         "id": "kasga",
@@ -3751,13 +3753,14 @@
         "published": true,
         "sources": [
           "Geni-36",
-          "Geni-44"
+          "Geni-44",
+          "src-tidhar-alterdisk"
         ],
-        "status": "reported",
+        "status": "documented",
         "name": "חנה פייגה דיסקין יאנובר",
         "born": "1862 בערך",
         "life": "deceased",
-        "summary": "בת משה יהושע דיסקין יאנובר, ואשתו השנייה של דודה שמחה שלמה. אם חורגת של חנה בריינה קוקר.\n\nענף: דיסקין־ינובר"
+        "summary": "בת משה יהושע וחיה שרה דיסקין יאנובר, ואשתו השנייה של דודה שמחה שלמה. אם חורגת של חנה בריינה קוקר.\n\nענף: דיסקין־ינובר"
       },
       {
         "id": "khvl",
@@ -3894,7 +3897,11 @@
           "54",
           "55",
           "56",
-          "src-52"
+          "src-52",
+          "src-tidhar-meircaspi",
+          "src-tidhar-zilberman",
+          "src-tidhar-alterdisk",
+          "GraveZ-kfrd"
         ],
         "status": "documented",
         "name": "משה יהושע דיסקין־ינובר",
@@ -3904,7 +3911,7 @@
         "born": "1834",
         "died": "17 בנובמבר 1902 (י״ז בחשוון תרס״ג)",
         "life": "deceased",
-        "summary": "עלה לירושלים עם אביו ואחיו. על מצבתו (כרטיס עיר דוד 73369): ״פנ ר׳ משה יהושע ב״ר אברהם יאניווער בא לארץ בשנת תרי״ג נפטר י״ז חשון תרס״ג תנצב״ה״. נקבר ליד אחיו שמחה שלמה (קבר 42). ליד חזק ממפקד 1855 (רשומה 1533 / 11800017.pdf): ״מו״ה משה כורך״ מיאנוב, בן ~25, עלייה תרי״ב, אשה חיה שרה — אותו מקום לידה ושנת עלייה כמו אברהם ש״ץ. בנו אלתר אברהם חיים נקבר בהר הזיתים; בתו חנה פייגה נישאה לדודה שמחה שלמה.\n\nאחיו של שמחה שלמה, נולד ב־1834 בקירוב. לפי גריבסקי היה מלמד וחבר בהנהלת בית הכנסת בית יעקב בחורבה. ליד חזק ממפקד 1855 (רשומה 1533 / 11800017.pdf): ״מו״ה משה כורך״ מיאנוב, בן ~25, עלייה תרי״ב, אשה חיה שרה. על מצבתו (כרטיס עיר דוד 73369): ״פנ ר׳ משה יהושע ב״ר אברהם יאניווער בא לארץ בשנת תרי״ג נפטר י״ז חשון תרס״ג תנצב״ה״. נקבר ליד אחיו שמחה שלמה (קבר 42). בנו אלתר אברהם חיים נקבר בהר הזיתים; בתו חנה פייגה נישאה לדודה שמחה שלמה.\n\nקבורה: הר הזיתים, פרושים, גוש חדש, חלקה ג׳, שורה י״ד, קבר 43\n\nענף: דיסקין־ינובר"
+        "summary": "עלה לירושלים עם אביו ואחיו. לפי גריבסקי היה מלמד; תדהר מוסיף שהעמיד תלמידים רבים, ובהם דוד ילין וישעיהו פרס. על מצבתו (כרטיס עיר דוד 73369): ״פנ ר׳ משה יהושע ב״ר אברהם יאניווער בא לארץ בשנת תרי״ג נפטר י״ז חשון תרס״ג תנצב״ה״. נקבר ליד אחיו שמחה שלמה (קבר 42). במפקד מונטיפיורי 1855 (רשומה 1533) נרשם ״מו״ה משה כורך״ מיאנוב, בן ~25, עלייה תרי״ב, ואשתו חיה שרה. ילדיו המאומתים: אלתר אברהם חיים; חנה פייגה (נישאה לדודה שמחה שלמה); נחמה רבקה (אשת אברהם חיים זילברמן); ופרידה (1869–1954).\n\nקבורה: הר הזיתים, פרושים, גוש חדש, חלקה ג׳, שורה י״ד, קבר 43\n\nענף: דיסקין־ינובר"
       },
       {
         "id": "knch",
@@ -8553,6 +8560,334 @@
         ],
         "life": "unknown",
         "summary": "אביו של אברהם דוד גרינגלס. שמו וכהונתו נזכרים על מצבת בנו בהר המנוחות: ב״ר יוסף חיים הכהן ז״ל."
+      },
+      {
+        "id": "kchs",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "55",
+          "56",
+          "src-tidhar-alterdisk"
+        ],
+        "name": "חיה שרה דיסקין יאנובר",
+        "aliases": [
+          "חיה שרה"
+        ],
+        "life": "deceased",
+        "summary": "אשתו של משה יהושע ואמם של אלתר, חנה פייגה, נחמה רבקה ופרידה. במפקד מונטיפיורי 1855 נרשמה ״חיה שרה״ לצד משה הכורך מיאנוב. תדהר מציין שאלתר נולד ״לאמו שרה״.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kfrn",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-alterdisk"
+        ],
+        "name": "פרומה רייזל (פאני) דיסקין לבית נצלר",
+        "aliases": [
+          "פרומה רייזל נצלר",
+          "פאני נצלר"
+        ],
+        "life": "deceased",
+        "summary": "אשתו של אלתר אברהם חיים דיסקין. בת שמעון נצלר. ילדיהם שמעון, משה, ושרה אשת נחום סנפירי.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kshd",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-alterdisk"
+        ],
+        "name": "שמעון דיסקין",
+        "life": "unknown",
+        "summary": "בנם של אלתר אברהם חיים ופרומה רייזל דיסקין.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kmsd",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-alterdisk"
+        ],
+        "name": "משה דיסקין",
+        "life": "unknown",
+        "summary": "בנם של אלתר אברהם חיים ופרומה רייזל דיסקין.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "ksas",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-alterdisk"
+        ],
+        "name": "שרה סנפירי לבית דיסקין",
+        "aliases": [
+          "שרה דיסקין"
+        ],
+        "life": "unknown",
+        "summary": "בתם של אלתר אברהם חיים ופרומה רייזל דיסקין. אשת נחום סנפירי בירושלים.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "knrz",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zilberman",
+          "src-tidhar-mordechaicaspi",
+          "src-tidhar-meircaspi",
+          "src-tidhar-zvuluncaspi"
+        ],
+        "name": "נחמה רבקה זילברמן לבית יאנובר־דיסקין",
+        "aliases": [
+          "נחמה רבקה דיסקין",
+          "נחמה רבקה יאנובר"
+        ],
+        "life": "deceased",
+        "summary": "בת ר׳ משה יהושע יאנובר (דיסקין), ממייסדי מאה שערים. נישאה לאברהם חיים זילברמן; מצאצאיהם משפחת כספי. ילדיהם המאומתים בתדהר: מרדכי, יצחק מאיר, יעקב, ישראל, צביה, אריה, זבולון, משה יהושע, אלחנן, חנה גודמן וחיה שרה גודשטין.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kacz",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zilberman",
+          "src-tidhar-mordechaicaspi",
+          "src-tidhar-meircaspi",
+          "src-tidhar-zvuluncaspi"
+        ],
+        "name": "אברהם חיים זילברמן",
+        "born": "1862 (ג׳ בתמוז תרכ״ב)",
+        "died": "20 במאי 1927 (י״ח באייר תרפ״ז)",
+        "life": "deceased",
+        "summary": "נולד בג׳ בתמוז תרכ״ב (1862) בדרך מליטא לארץ ישראל, בנו של ר׳ צבי אריה (״הסופר מצייקיץ״). הדפיס את ״התקווה״ לנפתלי הרץ אימבר, ואחר כך היה חנווני. נישא לנחמה רבקה בת ר׳ משה יהושע יאנובר־דיסקין. נפטר בירושלים בי״ח באייר תרפ״ז. ילדיו: מרדכי כספי, יצחק מאיר, יעקב, ישראל, צביה, אריה, זבולון, משה יהושע, אלחנן, חנה (אשת הרב שרגא פיבל גודמן) וחיה שרה (אשת אורי גודשטין).\n\nקבורה: ירושלים\n\nענף: דיסקין־ינובר\n\nשנים: 1862–1927"
+      },
+      {
+        "id": "kmrc",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-mordechaicaspi",
+          "src-tidhar-zilberman",
+          "src-tidhar-alterdisk",
+          "GraveZ-kmrc"
+        ],
+        "name": "מרדכי כספי (זילברמן)",
+        "aliases": [
+          "מרדכי כספי",
+          "מורדכי כספי"
+        ],
+        "born": "27 במרץ 1885 (י״א בניסן תרמ״ה)",
+        "died": "23 באוגוסט 1947 (ז׳ באלול תש״ז)",
+        "life": "deceased",
+        "summary": "בנם של אברהם חיים ונחמה רבקה זילברמן. נולד בירושלים בי״א בניסן תרמ״ה (1885). ממייסדי הפירמה ״כספי, דיסקין וקפלן״. על מצבתו בהר הזיתים: ״פ״נ / איש ירושלים / מורדכי כספי / בן ר׳ אברהם חיים ז״ל / י״א ניסן התרמ״ה / ז׳ אלול התש״ז / תנצב״ה״.\n\nקבורה: הר הזיתים, ירושלים — גוש ט, חלקה ט, שורה ב, מקום 1\n\nענף: דיסקין־ינובר\n\nשנים: 1885–1947"
+      },
+      {
+        "id": "kmec",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-meircaspi",
+          "src-tidhar-zilberman"
+        ],
+        "name": "יצחק מאיר כספי (זילברמן)",
+        "aliases": [
+          "מאיר כספי",
+          "יצחק מאיר כספי"
+        ],
+        "born": "3 באפריל 1887 (ט׳ בניסן תרמ״ז)",
+        "life": "unknown",
+        "summary": "בנם של אברהם חיים ונחמה רבקה. נולד בירושלים בט׳ בניסן תרמ״ז. לפי תדהר שימש מנהל אפ״ק בחדרה.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kykc",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zilberman"
+        ],
+        "name": "יעקב כספי (זילברמן)",
+        "aliases": [
+          "יעקב כספי"
+        ],
+        "life": "unknown",
+        "summary": "בנם של אברהם חיים ונחמה רבקה. לפי תדהר היה סוחר ועסקן בחיפה.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kisc",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zilberman"
+        ],
+        "name": "ישראל כספי (זילברמן)",
+        "aliases": [
+          "ישראל כספי"
+        ],
+        "life": "unknown",
+        "summary": "בנם של אברהם חיים ונחמה רבקה. לפי תדהר חי בארצות הברית.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "ktzc",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zilberman"
+        ],
+        "name": "צביה כספי (זילברמן)",
+        "aliases": [
+          "צביה כספי"
+        ],
+        "life": "unknown",
+        "summary": "בתם של אברהם חיים ונחמה רבקה.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "karyc",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zilberman"
+        ],
+        "name": "אריה כספי (זילברמן)",
+        "aliases": [
+          "אריה כספי"
+        ],
+        "life": "unknown",
+        "summary": "בנם של אברהם חיים ונחמה רבקה.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kzvc",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zvuluncaspi",
+          "src-tidhar-zilberman",
+          "GraveZ-kzvc"
+        ],
+        "name": "זבולון כספי",
+        "born": "21 באוקטובר 1900 (כ״ח בתשרי תרס״א)",
+        "died": "10 בספטמבר 1992 (י״ב באלול תשנ״ב)",
+        "life": "deceased",
+        "summary": "בנם של אברהם חיים ונחמה רבקה. נולד בירושלים בכ״ח בתשרי תרס״א (21 באוקטובר 1900). נישא ב־1924 לגיטה בת יהודה לייב שכטר; בנותיהם עפרה, חולדה ואילנה ברכה. על מצבתו בסנהדריה נחקקו שני ההורים: ״זבולון כספי / בן אברהם חיים / ונחמה רבקה ז״ל … נפטר י״ב אלול תשנ״ב / בשנת צ״ב לחייו״.\n\nקבורה: סנהדריה, ירושלים — גוש טו, חלקה טו, שורה ה, מקום 1\n\nענף: דיסקין־ינובר\n\nשנים: 1900–1992"
+      },
+      {
+        "id": "kgit",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zvuluncaspi"
+        ],
+        "name": "גיטה כספי לבית שכטר",
+        "aliases": [
+          "גיטה שכטר"
+        ],
+        "life": "unknown",
+        "summary": "אשתו של זבולון כספי. בת יהודה לייב שכטר; נישאו ב־1924. בנותיהם עפרה, חולדה ואילנה ברכה.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kofr",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zvuluncaspi"
+        ],
+        "name": "עפרה כספי",
+        "life": "unknown",
+        "summary": "בתם של זבולון וגיטה כספי.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "khul",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zvuluncaspi"
+        ],
+        "name": "חולדה כספי",
+        "life": "unknown",
+        "summary": "בתם של זבולון וגיטה כספי.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kila",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zvuluncaspi"
+        ],
+        "name": "אילנה ברכה כספי",
+        "aliases": [
+          "אילנה כספי"
+        ],
+        "life": "unknown",
+        "summary": "בתם של זבולון וגיטה כספי.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kmsc",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zilberman"
+        ],
+        "name": "משה יהושע כספי (זילברמן)",
+        "aliases": [
+          "משה יהושע כספי"
+        ],
+        "life": "unknown",
+        "summary": "בנם של אברהם חיים ונחמה רבקה. נקרא על שם סבו משה יהושע דיסקין.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kelc",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zilberman"
+        ],
+        "name": "אלחנן כספי (זילברמן)",
+        "aliases": [
+          "אלחנן כספי"
+        ],
+        "life": "unknown",
+        "summary": "בנם של אברהם חיים ונחמה רבקה.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kchg",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zilberman"
+        ],
+        "name": "חנה גודמן לבית זילברמן",
+        "aliases": [
+          "חנה זילברמן"
+        ],
+        "life": "unknown",
+        "summary": "בתם של אברהם חיים ונחמה רבקה. אשת הרב שרגא פיבל (פיליפ) גודמן בניו־יורק.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kcsag",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zilberman"
+        ],
+        "name": "חיה שרה גודשטין לבית זילברמן",
+        "aliases": [
+          "חיה שרה זילברמן"
+        ],
+        "life": "deceased",
+        "summary": "בתם של אברהם חיים ונחמה רבקה. אשת אורי גודשטין; נפטרה בחיי אביה.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kfrd",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "GraveZ-kfrd"
+        ],
+        "name": "פרידה דיסקין",
+        "born": "14 בדצמבר 1869 (י׳ בטבת תר״ל)",
+        "died": "6 במרץ 1954 (א׳ באדר ב׳ תשי״ד)",
+        "life": "deceased",
+        "summary": "בת משה יהושע דיסקין. נולדה בי׳ בטבת תר״ל (14 בדצמבר 1869) ונפטרה בא׳ באדר ב׳ תשי״ד (6 במרץ 1954). ב־GraveZ נרשמה כבת משה יהושע; על המצבה בסנהדריה (לוח השם העליון שחוק): ״אמנו היקרה / אצילת הרוח / ועדינת הנפש / נולדה / בעשרה בטבת תר״ל / נפטרה / א׳ אדר ב׳ תשי״ד״.\n\nקבורה: סנהדריה, ירושלים — גוש יט, חלקה יט, שורה י, מקום 1\n\nענף: דיסקין־ינובר\n\nשנים: 1869–1954"
       }
     ],
     "relationships": [
@@ -17097,6 +17432,358 @@
         "status": "documented",
         "from": "yosefchaim",
         "to": "adavid",
+        "kind": "parent"
+      },
+      {
+        "id": "m-kmyd-kchs",
+        "published": true,
+        "status": "documented",
+        "from": "kmyd",
+        "to": "kchs",
+        "kind": "partner"
+      },
+      {
+        "id": "p-kchs-kalt",
+        "published": true,
+        "status": "documented",
+        "from": "kchs",
+        "to": "kalt",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kchs-khfe",
+        "published": true,
+        "status": "documented",
+        "from": "kchs",
+        "to": "khfe",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kmyd-knrz",
+        "published": true,
+        "status": "documented",
+        "from": "kmyd",
+        "to": "knrz",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kchs-knrz",
+        "published": true,
+        "status": "documented",
+        "from": "kchs",
+        "to": "knrz",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kmyd-kfrd",
+        "published": true,
+        "status": "documented",
+        "from": "kmyd",
+        "to": "kfrd",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kchs-kfrd",
+        "published": true,
+        "status": "documented",
+        "from": "kchs",
+        "to": "kfrd",
+        "kind": "parent"
+      },
+      {
+        "id": "m-kalt-kfrn",
+        "published": true,
+        "status": "documented",
+        "from": "kalt",
+        "to": "kfrn",
+        "kind": "partner"
+      },
+      {
+        "id": "p-kalt-kshd",
+        "published": true,
+        "status": "documented",
+        "from": "kalt",
+        "to": "kshd",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kfrn-kshd",
+        "published": true,
+        "status": "documented",
+        "from": "kfrn",
+        "to": "kshd",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kalt-kmsd",
+        "published": true,
+        "status": "documented",
+        "from": "kalt",
+        "to": "kmsd",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kfrn-kmsd",
+        "published": true,
+        "status": "documented",
+        "from": "kfrn",
+        "to": "kmsd",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kalt-ksas",
+        "published": true,
+        "status": "documented",
+        "from": "kalt",
+        "to": "ksas",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kfrn-ksas",
+        "published": true,
+        "status": "documented",
+        "from": "kfrn",
+        "to": "ksas",
+        "kind": "parent"
+      },
+      {
+        "id": "m-kacz-knrz",
+        "published": true,
+        "status": "documented",
+        "from": "kacz",
+        "to": "knrz",
+        "kind": "partner"
+      },
+      {
+        "id": "p-kacz-kmrc",
+        "published": true,
+        "status": "documented",
+        "from": "kacz",
+        "to": "kmrc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-knrz-kmrc",
+        "published": true,
+        "status": "documented",
+        "from": "knrz",
+        "to": "kmrc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kacz-kmec",
+        "published": true,
+        "status": "documented",
+        "from": "kacz",
+        "to": "kmec",
+        "kind": "parent"
+      },
+      {
+        "id": "p-knrz-kmec",
+        "published": true,
+        "status": "documented",
+        "from": "knrz",
+        "to": "kmec",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kacz-kykc",
+        "published": true,
+        "status": "documented",
+        "from": "kacz",
+        "to": "kykc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-knrz-kykc",
+        "published": true,
+        "status": "documented",
+        "from": "knrz",
+        "to": "kykc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kacz-kisc",
+        "published": true,
+        "status": "documented",
+        "from": "kacz",
+        "to": "kisc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-knrz-kisc",
+        "published": true,
+        "status": "documented",
+        "from": "knrz",
+        "to": "kisc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kacz-ktzc",
+        "published": true,
+        "status": "documented",
+        "from": "kacz",
+        "to": "ktzc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-knrz-ktzc",
+        "published": true,
+        "status": "documented",
+        "from": "knrz",
+        "to": "ktzc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kacz-karyc",
+        "published": true,
+        "status": "documented",
+        "from": "kacz",
+        "to": "karyc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-knrz-karyc",
+        "published": true,
+        "status": "documented",
+        "from": "knrz",
+        "to": "karyc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kacz-kzvc",
+        "published": true,
+        "status": "documented",
+        "from": "kacz",
+        "to": "kzvc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-knrz-kzvc",
+        "published": true,
+        "status": "documented",
+        "from": "knrz",
+        "to": "kzvc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kacz-kmsc",
+        "published": true,
+        "status": "documented",
+        "from": "kacz",
+        "to": "kmsc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-knrz-kmsc",
+        "published": true,
+        "status": "documented",
+        "from": "knrz",
+        "to": "kmsc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kacz-kelc",
+        "published": true,
+        "status": "documented",
+        "from": "kacz",
+        "to": "kelc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-knrz-kelc",
+        "published": true,
+        "status": "documented",
+        "from": "knrz",
+        "to": "kelc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kacz-kchg",
+        "published": true,
+        "status": "documented",
+        "from": "kacz",
+        "to": "kchg",
+        "kind": "parent"
+      },
+      {
+        "id": "p-knrz-kchg",
+        "published": true,
+        "status": "documented",
+        "from": "knrz",
+        "to": "kchg",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kacz-kcsag",
+        "published": true,
+        "status": "documented",
+        "from": "kacz",
+        "to": "kcsag",
+        "kind": "parent"
+      },
+      {
+        "id": "p-knrz-kcsag",
+        "published": true,
+        "status": "documented",
+        "from": "knrz",
+        "to": "kcsag",
+        "kind": "parent"
+      },
+      {
+        "id": "m-kzvc-kgit",
+        "published": true,
+        "status": "documented",
+        "from": "kzvc",
+        "to": "kgit",
+        "kind": "partner"
+      },
+      {
+        "id": "p-kzvc-kofr",
+        "published": true,
+        "status": "documented",
+        "from": "kzvc",
+        "to": "kofr",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kgit-kofr",
+        "published": true,
+        "status": "documented",
+        "from": "kgit",
+        "to": "kofr",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kzvc-khul",
+        "published": true,
+        "status": "documented",
+        "from": "kzvc",
+        "to": "khul",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kgit-khul",
+        "published": true,
+        "status": "documented",
+        "from": "kgit",
+        "to": "khul",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kzvc-kila",
+        "published": true,
+        "status": "documented",
+        "from": "kzvc",
+        "to": "kila",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kgit-kila",
+        "published": true,
+        "status": "documented",
+        "from": "kgit",
+        "to": "kila",
         "kind": "parent"
       }
     ],
@@ -26594,7 +27281,8 @@
         "published": true,
         "sources": [
           "54",
-          "src-52"
+          "src-52",
+          "src-tidhar-alterdisk"
         ],
         "status": "documented",
         "people": [
@@ -26608,7 +27296,7 @@
             "date": "1939"
           }
         },
-        "text": "פטירת אלתר אברהם חיים דיסקין בירושלים, הר הזיתים, גוש חדש חלקה ג׳ שורה י״ד קבר 46 (ט׳ באלול תרצ״ט (1939))",
+        "text": "פטירת אלתר אברהם חיים דיסקין בירושלים, הר הזיתים, גוש חדש חלקה ג׳ שורה י״ד קבר 46 (ט׳ באלול תרצ״ט, 1939)",
         "locations": [
           {
             "place": "jerusalem",
@@ -34798,6 +35486,286 @@
           }
         },
         "text": "פטירת אילון בבלי לבית זפשטין (בערך 2025-09-28)"
+      },
+      {
+        "id": "birth-kalt",
+        "published": true,
+        "sources": [
+          "src-tidhar-alterdisk",
+          "54"
+        ],
+        "status": "documented",
+        "people": [
+          "kalt"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "1884",
+          "normalized": {
+            "kind": "on",
+            "date": "1884"
+          }
+        },
+        "text": "לידת אלתר אברהם חיים דיסקין בירושלים (1884)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "birth-kacz",
+        "published": true,
+        "sources": [
+          "src-tidhar-zilberman"
+        ],
+        "status": "documented",
+        "people": [
+          "kacz"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "1862 (ג׳ בתמוז תרכ״ב)",
+          "normalized": {
+            "kind": "on",
+            "date": "1862"
+          }
+        },
+        "text": "לידת אברהם חיים זילברמן בדרך מליטא לארץ ישראל (1862)"
+      },
+      {
+        "id": "death-kacz",
+        "published": true,
+        "sources": [
+          "src-tidhar-zilberman"
+        ],
+        "status": "documented",
+        "people": [
+          "kacz"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "20 במאי 1927 (י״ח באייר תרפ״ז)",
+          "normalized": {
+            "kind": "on",
+            "date": "1927-05-20"
+          }
+        },
+        "text": "פטירת אברהם חיים זילברמן בירושלים (20 במאי 1927)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "birth-kmrc",
+        "published": true,
+        "sources": [
+          "src-tidhar-mordechaicaspi",
+          "GraveZ-kmrc"
+        ],
+        "status": "documented",
+        "people": [
+          "kmrc"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "27 במרץ 1885 (י״א בניסן תרמ״ה)",
+          "normalized": {
+            "kind": "on",
+            "date": "1885-03-27"
+          }
+        },
+        "text": "לידת מרדכי כספי בירושלים (27 במרץ 1885)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-kmrc",
+        "published": true,
+        "sources": [
+          "GraveZ-kmrc",
+          "src-tidhar-mordechaicaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kmrc"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "23 באוגוסט 1947 (ז׳ באלול תש״ז)",
+          "normalized": {
+            "kind": "on",
+            "date": "1947-08-23"
+          }
+        },
+        "text": "פטירת מרדכי כספי בהר הזיתים, גוש ט חלקה ט שורה ב מקום 1 (23 באוגוסט 1947)",
+        "locations": [
+          {
+            "place": "mountofolives",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-kmec",
+        "published": true,
+        "sources": [
+          "src-tidhar-meircaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kmec"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "3 באפריל 1887 (ט׳ בניסן תרמ״ז)",
+          "normalized": {
+            "kind": "on",
+            "date": "1887-04-03"
+          }
+        },
+        "text": "לידת יצחק מאיר כספי בירושלים (3 באפריל 1887)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "birth-kzvc",
+        "published": true,
+        "sources": [
+          "src-tidhar-zvuluncaspi",
+          "GraveZ-kzvc"
+        ],
+        "status": "documented",
+        "people": [
+          "kzvc"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "21 באוקטובר 1900 (כ״ח בתשרי תרס״א)",
+          "normalized": {
+            "kind": "on",
+            "date": "1900-10-21"
+          }
+        },
+        "text": "לידת זבולון כספי בירושלים (21 באוקטובר 1900)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-kzvc",
+        "published": true,
+        "sources": [
+          "GraveZ-kzvc",
+          "src-tidhar-zvuluncaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kzvc"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "10 בספטמבר 1992 (י״ב באלול תשנ״ב)",
+          "normalized": {
+            "kind": "on",
+            "date": "1992-09-10"
+          }
+        },
+        "text": "פטירת זבולון כספי בסנהדריה, גוש טו חלקה טו שורה ה מקום 1 (10 בספטמבר 1992)",
+        "locations": [
+          {
+            "place": "sanhedria",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "marriage-kzvc-kgit",
+        "published": true,
+        "sources": [
+          "src-tidhar-zvuluncaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kzvc",
+          "kgit"
+        ],
+        "kind": "marriage",
+        "when": {
+          "original": "1924",
+          "normalized": {
+            "kind": "on",
+            "date": "1924"
+          }
+        },
+        "text": "נישואי זבולון כספי וגיטה לבית שכטר (1924)"
+      },
+      {
+        "id": "birth-kfrd",
+        "published": true,
+        "sources": [
+          "GraveZ-kfrd"
+        ],
+        "status": "documented",
+        "people": [
+          "kfrd"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "14 בדצמבר 1869 (י׳ בטבת תר״ל)",
+          "normalized": {
+            "kind": "on",
+            "date": "1869-12-14"
+          }
+        },
+        "text": "לידת פרידה דיסקין בירושלים (14 בדצמבר 1869)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-kfrd",
+        "published": true,
+        "sources": [
+          "GraveZ-kfrd"
+        ],
+        "status": "documented",
+        "people": [
+          "kfrd"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "6 במרץ 1954 (א׳ באדר ב׳ תשי״ד)",
+          "normalized": {
+            "kind": "on",
+            "date": "1954-03-06"
+          }
+        },
+        "text": "פטירת פרידה דיסקין בסנהדריה, גוש יט חלקה יט שורה י מקום 1 (6 במרץ 1954)",
+        "locations": [
+          {
+            "place": "sanhedria",
+            "role": "burial"
+          }
+        ]
       }
     ],
     "media": [
@@ -37880,6 +38848,48 @@
         "sources": [
           "GraveZ-esf"
         ]
+      },
+      {
+        "id": "img-kmrc-mordechai-caspi-1885-1947-gravestone-gravez",
+        "published": true,
+        "sha256": "8052edce6d7efd921ce6c27527789da75b50e5cfd6a4ce299463b7b7609d1243",
+        "filename": "original.jpg",
+        "caption": "מצבת מרדכי כספי בהר הזיתים — צילום מ־GraveZ. על האבן: בן ר׳ אברהם חיים, י״א ניסן תרמ״ה – ז׳ אלול תש״ז.",
+        "people": [
+          "kmrc"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-kmrc"
+        ]
+      },
+      {
+        "id": "img-kzvc-zvulun-caspi-1900-1992-gravestone-gravez",
+        "published": true,
+        "sha256": "883c1c31049b4a5b02b5fa95c6ccc4a246cbbccd5ac6d1b2de6e0d1ba7c6fee8",
+        "filename": "original.jpg",
+        "caption": "מצבת זבולון כספי בסנהדריה, ירושלים — צילום מ־GraveZ. על האבן: בן אברהם חיים ונחמה רבקה, י״ב אלול תשנ״ב, בשנת צ״ב לחייו.",
+        "people": [
+          "kzvc"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-kzvc"
+        ]
+      },
+      {
+        "id": "img-kfrd-frida-diskin-1869-1954-gravestone-gravez",
+        "published": true,
+        "sha256": "f9a10762f0be9f29964353bb9c088d675c4feb8516c4af0c9626a24b7e97716b",
+        "filename": "original.jpg",
+        "caption": "מצבת פרידה דיסקין בסנהדריה, ירושלים — צילום מ־GraveZ. לוח השם העליון שחוק; התאריכים י׳ בטבת תר״ל – א׳ אדר ב׳ תשי״ד קריאים. ב־GraveZ: בת משה יהושע.",
+        "people": [
+          "kfrd"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-kfrd"
+        ]
       }
     ],
     "sources": [
@@ -40557,6 +41567,65 @@
         "url": "https://gravez.me/en/deceased/F51A1F65-095C-4670-B3FF-5E48AF61FDF1",
         "repository": "GraveZ",
         "kind": "cemetery"
+      },
+      {
+        "id": "src-tidhar-alterdisk",
+        "published": true,
+        "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
+        "repository": "אנציקלופדיה תדהר",
+        "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
+      },
+      {
+        "id": "src-tidhar-zilberman",
+        "published": true,
+        "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+        "repository": "אנציקלופדיה תדהר",
+        "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+      },
+      {
+        "id": "src-tidhar-mordechaicaspi",
+        "published": true,
+        "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 472 — מרדכי כספי",
+        "repository": "אנציקלופדיה תדהר",
+        "url": "https://www.tidhar.tourolib.org/tidhar/view/1/472"
+      },
+      {
+        "id": "src-tidhar-meircaspi",
+        "published": true,
+        "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1671 — (יצחק) מאיר כספי",
+        "repository": "אנציקלופדיה תדהר",
+        "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1671"
+      },
+      {
+        "id": "src-tidhar-zvuluncaspi",
+        "published": true,
+        "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט״ו, עמ׳ 4701 — זבולון כספי",
+        "repository": "אנציקלופדיה תדהר",
+        "url": "https://www.tidhar.tourolib.org/tidhar/view/15/4701"
+      },
+      {
+        "id": "GraveZ-kmrc",
+        "published": true,
+        "title": "GraveZ, מצבת מרדכי כספי, הר הזיתים",
+        "url": "https://gravez.me/en/deceased/AA5840CD-33B8-4E4D-8F8E-F754BBE8D23F",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-kzvc",
+        "published": true,
+        "title": "GraveZ, מצבת זבולון כספי, סנהדריה",
+        "url": "https://gravez.me/en/deceased/06DC5AF8-772B-4BCD-ABF7-8ED14B33D4D0",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-kfrd",
+        "published": true,
+        "title": "GraveZ, מצבת פרידה דיסקין, סנהדריה",
+        "url": "https://gravez.me/en/deceased/6C27532E-1348-4318-B41A-C42CDA6E757C",
+        "repository": "GraveZ",
+        "kind": "cemetery"
       }
     ],
     "notes": [
@@ -41786,7 +42855,10 @@
     "img-aliza-aliza-azri-kuker-1981-gravestone-gravez",
     "img-ezri-moshe-azri-1967-gravestone-gravez",
     "img-adavid-avraham-david-gringlas-1985-gravestone-gravez",
-    "img-esf-esther-tiktinsky-finkelstein-2022-gravestone-gravez"
+    "img-esf-esther-tiktinsky-finkelstein-2022-gravestone-gravez",
+    "img-kmrc-mordechai-caspi-1885-1947-gravestone-gravez",
+    "img-kzvc-zvulun-caspi-1900-1992-gravestone-gravez",
+    "img-kfrd-frida-diskin-1869-1954-gravestone-gravez"
   ],
   "site": {
     "start": "Tree",
