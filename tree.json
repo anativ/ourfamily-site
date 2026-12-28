@@ -8582,7 +8582,8 @@
         "published": true,
         "status": "documented",
         "sources": [
-          "src-tidhar-alterdisk"
+          "src-tidhar-alterdisk",
+          "src-cod-kfrn"
         ],
         "name": "פרומה רייזל (פאני) דיסקין לבית נצלר",
         "aliases": [
@@ -8590,7 +8591,8 @@
           "פאני נצלר"
         ],
         "life": "deceased",
-        "summary": "אשתו של אלתר אברהם חיים דיסקין. בת שמעון נצלר. ילדיהם שמעון, משה, ושרה אשת נחום סנפירי.\n\nענף: דיסקין־ינובר"
+        "summary": "אשתו של אלתר אברהם חיים דיסקין. בת שמעון נצלר, לפי תדהר כרך י״א עמ׳ 3793. על מצבתה (כרטיס עיר דוד 50620): ״פנ האשה הכבודה פרומה ריזיל דיסקין ב״ר שמעון ז״ל נ׳ י״ט טבת תרפ״ז תנצב״ה״. נקברה ב־24 בדצמבר 1926, לפני בעלה אלתר (1939). ילדיהם שמעון, משה, ושרה אשת נחום סנפירי.\n\nקבורה: הר הזיתים — פרושים גוש גניזת סת״ם חלקה ז שורה 20 קבר 23\n\nענף: דיסקין־ינובר",
+        "died": "24 בדצמבר 1926 (י״ט בטבת תרפ״ז)"
       },
       {
         "id": "kshd",
@@ -8654,13 +8656,18 @@
           "src-tidhar-zilberman",
           "src-tidhar-mordechaicaspi",
           "src-tidhar-meircaspi",
-          "src-tidhar-zvuluncaspi"
+          "src-tidhar-zvuluncaspi",
+          "src-cod-kacz"
         ],
-        "name": "אברהם חיים זילברמן",
+        "name": "אברהם חיים זילברמן (כספי)",
         "born": "1862 (ג׳ בתמוז תרכ״ב)",
         "died": "20 במאי 1927 (י״ח באייר תרפ״ז)",
         "life": "deceased",
-        "summary": "נולד בג׳ בתמוז תרכ״ב (1862) בדרך מליטא לארץ ישראל, בנו של ר׳ צבי אריה (״הסופר מצייקיץ״). הדפיס את ״התקווה״ לנפתלי הרץ אימבר, ואחר כך היה חנווני. נישא לנחמה רבקה בת ר׳ משה יהושע יאנובר־דיסקין. נפטר בירושלים בי״ח באייר תרפ״ז. ילדיו: מרדכי כספי, יצחק מאיר, יעקב, ישראל, צביה, אריה, זבולון, משה יהושע, אלחנן, חנה (אשת הרב שרגא פיבל גודמן) וחיה שרה (אשת אורי גודשטין).\n\nקבורה: ירושלים\n\nענף: דיסקין־ינובר\n\nשנים: 1862–1927"
+        "summary": "נולד בג׳ בתמוז תרכ״ב (1862) בדרך מליטא לארץ ישראל, בנו של ר׳ צבי אריה סופר (״הסופר מצייקיץ״). הדפיס את ״התקווה״ לנפתלי הרץ אימבר, ואחר כך היה חנווני. נישא לנחמה רבקה בת ר׳ משה יהושע יאנובר־דיסקין. על מצבתו בהר הזיתים, בשורת דיסקין־יאנובר (ליד קברים 42 ו־43), כרטיס עיר דוד 73363: ״פנ ר׳ אברהם חיים ב״ר צבי אריה סופר זצ״ל למשפחת כספי נולד ג׳ תמוז תרכ״ב נפטר ל״ג בעמר תרפ״ז תנצב״ה״. ל״ג בעומר = י״ח באייר תרפ״ז (20 במאי 1927). ילדיו: מרדכי כספי, יצחק מאיר, יעקב, ישראל, צביה, אריה, זבולון, משה יהושע, אלחנן, חנה (אשת הרב שרגא פיבל גודמן) וחיה שרה (אשת אורי גודשטין).\n\nקבורה: הר הזיתים — פרושים גוש חדש חלקה ג שורה י״ד קבר 41\n\nענף: דיסקין־ינובר\n\nשנים: 1862–1927",
+        "aliases": [
+          "אברהם חיים זילברמן",
+          "אברהם חיים כספי"
+        ]
       },
       {
         "id": "kmrc",
@@ -8670,7 +8677,9 @@
           "src-tidhar-mordechaicaspi",
           "src-tidhar-zilberman",
           "src-tidhar-alterdisk",
-          "GraveZ-kmrc"
+          "GraveZ-kmrc",
+          "src-cod-kmrc",
+          "src-wiki-mordechaicaspi"
         ],
         "name": "מרדכי כספי (זילברמן)",
         "aliases": [
@@ -8680,7 +8689,7 @@
         "born": "27 במרץ 1885 (י״א בניסן תרמ״ה)",
         "died": "23 באוגוסט 1947 (ז׳ באלול תש״ז)",
         "life": "deceased",
-        "summary": "בנם של אברהם חיים ונחמה רבקה זילברמן. נולד בירושלים בי״א בניסן תרמ״ה (1885). ממייסדי הפירמה ״כספי, דיסקין וקפלן״. על מצבתו בהר הזיתים: ״פ״נ / איש ירושלים / מורדכי כספי / בן ר׳ אברהם חיים ז״ל / י״א ניסן התרמ״ה / ז׳ אלול התש״ז / תנצב״ה״.\n\nקבורה: הר הזיתים, ירושלים — גוש ט, חלקה ט, שורה ב, מקום 1\n\nענף: דיסקין־ינובר\n\nשנים: 1885–1947"
+        "summary": "בנם של אברהם חיים ונחמה רבקה זילברמן. נולד בירושלים בי״א בניסן תרמ״ה (1885). בשנת תרע״א נישא לרבקה בת ר׳ ישראל כהן. ממייסדי הפירמה ״כספי, דיסקין וקפלן״. ילדיהם: יגאל חי, עו״ד מיכאל, חיה, אראלה ודליה. על מצבתו בהר הזיתים: ״פ״נ / איש ירושלים / מורדכי כספי / בן ר׳ אברהם חיים ז״ל / י״א ניסן התרמ״ה / ז׳ אלול התש״ז / תנצב״ה״. על האבן נקרא ז׳ באלול; בכרטיס עיר דוד 32197 ובוויקיפדיה נרשם ו׳ באלול.\n\nקבורה: הר הזיתים, ירושלים — גוש ט, חלקה ט, שורה ב, מקום 1\n\nענף: דיסקין־ינובר\n\nשנים: 1885–1947"
       },
       {
         "id": "kmec",
@@ -8688,7 +8697,9 @@
         "status": "documented",
         "sources": [
           "src-tidhar-meircaspi",
-          "src-tidhar-zilberman"
+          "src-tidhar-meircaspi2",
+          "src-tidhar-zilberman",
+          "GraveZ-kmec"
         ],
         "name": "יצחק מאיר כספי (זילברמן)",
         "aliases": [
@@ -8696,14 +8707,16 @@
           "יצחק מאיר כספי"
         ],
         "born": "3 באפריל 1887 (ט׳ בניסן תרמ״ז)",
-        "life": "unknown",
-        "summary": "בנם של אברהם חיים ונחמה רבקה. נולד בירושלים בט׳ בניסן תרמ״ז. לפי תדהר שימש מנהל אפ״ק בחדרה.\n\nענף: דיסקין־ינובר"
+        "life": "deceased",
+        "summary": "בנם של אברהם חיים ונחמה רבקה. נולד בירושלים בט׳ בניסן תרמ״ז. לפי תדהר שימש מנהל אפ״ק בחדרה. ב־1911 נישא לבתיה לבית מדליה; ילדיהם מרדכי (מוכה), אבשלום, סגולה מאירסון ובלפורה גזית. על מצבתו: בן אברהם חיים, ט׳ ניסן תרמ״ז – י״ט טבת תשל״ב.\n\nקבורה: בית הקברות הישן בחדרה — חלקה א שורה 13 מקום 29\n\nענף: דיסקין־ינובר\n\nשנים: 1887–1972",
+        "died": "6 בינואר 1972 (י״ט בטבת תשל״ב)"
       },
       {
         "id": "kykc",
         "published": true,
         "status": "documented",
         "sources": [
+          "src-tidhar-yaakovcaspi",
           "src-tidhar-zilberman"
         ],
         "name": "יעקב כספי (זילברמן)",
@@ -8711,7 +8724,8 @@
           "יעקב כספי"
         ],
         "life": "unknown",
-        "summary": "בנם של אברהם חיים ונחמה רבקה. לפי תדהר היה סוחר ועסקן בחיפה.\n\nענף: דיסקין־ינובר"
+        "summary": "בנם של אברהם חיים ונחמה רבקה. נולד בט״ז באדר תרמ״ט (1889) בירושלים. ב־1913 נישא לעדה בת יעקב גליקברג. ממייסדי סניף חיפה של ״כספי, דיסקין וקפלן״; משנת 1939 בעל הפירמה בצפון. ילדיהם: אביה ארנון, עטרה רזנקוב ואוריאל. תאריך פטירה לא נרשם — המקורות סותרים זה את זה.\n\nענף: דיסקין־ינובר",
+        "born": "1889 (ט״ז באדר תרמ״ט)"
       },
       {
         "id": "kisc",
@@ -8888,6 +8902,256 @@
         "died": "6 במרץ 1954 (א׳ באדר ב׳ תשי״ד)",
         "life": "deceased",
         "summary": "בת משה יהושע דיסקין. נולדה בי׳ בטבת תר״ל (14 בדצמבר 1869) ונפטרה בא׳ באדר ב׳ תשי״ד (6 במרץ 1954). ב־GraveZ נרשמה כבת משה יהושע; על המצבה בסנהדריה (לוח השם העליון שחוק): ״אמנו היקרה / אצילת הרוח / ועדינת הנפש / נולדה / בעשרה בטבת תר״ל / נפטרה / א׳ אדר ב׳ תשי״ד״.\n\nקבורה: סנהדריה, ירושלים — גוש יט, חלקה יט, שורה י, מקום 1\n\nענף: דיסקין־ינובר\n\nשנים: 1869–1954"
+      },
+      {
+        "id": "ktzs",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-zilberman",
+          "src-cod-kacz"
+        ],
+        "name": "ר׳ צבי אריה סופר",
+        "life": "deceased",
+        "summary": "אביו של אברהם חיים זילברמן (כספי). בתדהר מכונה ״הסופר מצייקיץ״ (סופר סת״ם). שמו אומת גם על מצבת בנו בהר הזיתים: ״ר׳ אברהם חיים ב״ר צבי אריה סופר זצ״ל למשפחת כספי״.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "צבי אריה סופר",
+          "הסופר מצייקיץ"
+        ]
+      },
+      {
+        "id": "kriv",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-mordechaicaspi",
+          "src-cod-kriv",
+          "src-wiki-mordechaicaspi"
+        ],
+        "name": "רבקה כספי לבית כהן",
+        "life": "deceased",
+        "summary": "אשתו של מרדכי כספי. בת ר׳ ישראל הכהן, נכדת הסופר מיכל כהן. נישאו בשנת תרע״א. ילדיהם: יגאל חי, עו״ד מיכאל, חיה, אראלה ודליה. על מצבתה (כרטיס עיר דוד 32214): ״פנ בת ירושלים רבקה כספי בת ר׳ ישראל הכהן אשת ר׳ מרדכי כספי ז״ל ט״ו חשון התרנ״ג י״א תשרי התשל״ה״.\n\nקבורה: הר הזיתים — קהילת ירושלים חלקה ט שורה 5 קבר 16\n\nשנים: 1892–1974\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "רבקה כהן",
+          "רבקה כספי"
+        ],
+        "born": "1892 (ט״ו בחשוון תרנ״ג)",
+        "died": "27 בספטמבר 1974 (י״א בתשרי תשל״ה)"
+      },
+      {
+        "id": "kyig",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-mordechaicaspi",
+          "src-cod-kyig"
+        ],
+        "name": "יגאל חי כספי",
+        "life": "deceased",
+        "summary": "בנם של מרדכי ורבקה כספי. על מצבתו (כרטיס עיר דוד 32081): ״פנ ר׳ יגאל חי כספי בן ר׳ מרדכי ז״ל בן ירושלים ממגינה ומשחרריה כ״א מנ״א תרע״ג כ״ח אדר א׳ תשל״ו תנצב״ה״.\n\nקבורה: הר הזיתים — חלקה ט שורה 1 קבר 2\n\nשנים: 1913–1976\n\nענף: דיסקין־ינובר",
+        "born": "1913 (כ״א במנחם־אב תרע״ג)",
+        "died": "29 בפברואר 1976 (כ״ח באדר א׳ תשל״ו)"
+      },
+      {
+        "id": "kmik",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-mordechaicaspi",
+          "src-cod-kmik",
+          "src-wiki-michaelcaspi"
+        ],
+        "name": "עו״ד מיכאל כספי",
+        "life": "deceased",
+        "summary": "בנם של מרדכי ורבקה כספי; עורך דין. נישא לעדה לבית תמרי. על מצבתו (כרטיס עיר דוד 51737): ״פנ מיכאל כספי בן מרדכי ורבקה … 1914-2006 נפטר י״ז סיון תשס״ו״.\n\nקבורה: הר הזיתים — גוש אל־בוראק חלקה כ שורה 3 קבר 7\n\nשנים: 1914–2006\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "מיכאל כספי"
+        ],
+        "born": "1914",
+        "died": "13 ביוני 2006 (י״ז בסיון תשס״ו)"
+      },
+      {
+        "id": "kadt",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-cod-kadt",
+          "src-wiki-michaelcaspi"
+        ],
+        "name": "עדה כספי לבית תמרי",
+        "life": "deceased",
+        "summary": "אשתו של עו״ד מיכאל כספי. על מצבתה (כרטיס עיר דוד 51738), ליד קבר בעלה: ״פנ עדה כספי לבית תמרי … 1914-2002 נפטרה י״ג שבט תשס״ב״.\n\nקבורה: הר הזיתים — גוש אל־בוראק חלקה כ שורה 3 קבר 8\n\nשנים: 1914–2002\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "עדה תמרי"
+        ],
+        "born": "1914",
+        "died": "2002 (י״ג בשבט תשס״ב)"
+      },
+      {
+        "id": "kchc",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-mordechaicaspi"
+        ],
+        "name": "חיה כספי",
+        "life": "unknown",
+        "summary": "בתם של מרדכי ורבקה כספי, לפי תדהר.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kara",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-mordechaicaspi"
+        ],
+        "name": "אראלה כספי",
+        "life": "unknown",
+        "summary": "בתם של מרדכי ורבקה כספי, לפי תדהר.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "אראלה"
+        ]
+      },
+      {
+        "id": "kdal",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-mordechaicaspi"
+        ],
+        "name": "דליה כספי",
+        "life": "unknown",
+        "summary": "בתם של מרדכי ורבקה כספי, לפי תדהר.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "kbty",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-meircaspi",
+          "src-tidhar-meircaspi2",
+          "GraveZ-kmmc"
+        ],
+        "name": "בתיה כספי לבית מדליה",
+        "life": "unknown",
+        "summary": "אשתו של יצחק מאיר כספי. בת מרדכי (שנקרא ״מרדכי לידער״) וליבה מדליה; נישאו ב־1911, לפי תדהר. שמה אומת גם על מצבת בנם מרדכי (מוכה) בחדרה. ילדיהם: מרדכי (מוכה), אבשלום, סגולה מאירסון ובלפורה גזית.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "בתיה מדליה",
+          "בתיה כספי"
+        ]
+      },
+      {
+        "id": "kmmc",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-meircaspi2",
+          "GraveZ-kmmc"
+        ],
+        "name": "מרדכי (מוכה) כספי",
+        "life": "deceased",
+        "summary": "בנם של יצחק מאיר ובתיה כספי. חבר ״אגד״, ממתנדבי הבריגדה היהודית ומפעילי ההגנה, לפי תדהר. על מצבתו: ״כספי / מרדכי (מוכה) / בן מאיר ובתיה / מיוחסי חדרה / נפטר י״ט טבת תש״ע / 1911 – 2010״.\n\nקבורה: בית הקברות החדש בחדרה — חלקה 9 שורה 17 מקום 1\n\nשנים: 1911–2010\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "מוכה כספי",
+          "מרדכי כספי"
+        ],
+        "born": "1911",
+        "died": "5 בינואר 2010 (י״ט בטבת תש״ע)"
+      },
+      {
+        "id": "kavc",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-meircaspi2"
+        ],
+        "name": "אבשלום כספי",
+        "life": "unknown",
+        "summary": "בנם של יצחק מאיר ובתיה כספי. לפי תדהר שימש קצין מחוז בתל אביב.\n\nענף: דיסקין־ינובר"
+      },
+      {
+        "id": "ksgm",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-meircaspi2"
+        ],
+        "name": "סגולה מאירסון לבית כספי",
+        "life": "unknown",
+        "summary": "בתם של יצחק מאיר ובתיה כספי. אשת חיים בן ר׳ שלמה מאירסון בחדרה, לפי תדהר.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "סגולה כספי"
+        ]
+      },
+      {
+        "id": "kblg",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-meircaspi2"
+        ],
+        "name": "בלפורה גזית (אפשטיין) לבית כספי",
+        "life": "unknown",
+        "summary": "בתם של יצחק מאיר ובתיה כספי. שירתה בח״ן במלחמת העצמאות; אשת גרשון גזית (אפשטיין), נכד הרב משה אפשטיין מירושלים, לפי תדהר.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "בלפורה כספי",
+          "בלפורה אפשטיין",
+          "בלפורה גזית"
+        ]
+      },
+      {
+        "id": "kadg",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-yaakovcaspi"
+        ],
+        "name": "עדה כספי לבית גליקברג",
+        "life": "unknown",
+        "summary": "אשתו של יעקב כספי. בת יעקב גליקברג; נישאו ב־1913, לפי תדהר. ילדיהם: אביה ארנון, עטרה רזנקוב ואוריאל.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "עדה גליקברג"
+        ]
+      },
+      {
+        "id": "kava",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-yaakovcaspi"
+        ],
+        "name": "אביה ארנון (ארונובסקי) לבית כספי",
+        "life": "unknown",
+        "summary": "בתם של יעקב ועדה כספי. אשת ראובן חיים ארנון (ארונובסקי), רואה חשבון מוסמך, לפי תדהר.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "אביה כספי",
+          "אביה ארונובסקי"
+        ]
+      },
+      {
+        "id": "katr",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-yaakovcaspi"
+        ],
+        "name": "עטרה רזנקוב לבית כספי",
+        "life": "unknown",
+        "summary": "בתם של יעקב ועדה כספי. אשת ד״ר אביגדור (ויקטור) רזנקוב, רופא רנטגנולוג ביוהנסבורג, לפי תדהר.\n\nענף: דיסקין־ינובר",
+        "aliases": [
+          "עטרה כספי"
+        ]
+      },
+      {
+        "id": "kurc",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-yaakovcaspi"
+        ],
+        "name": "אוריאל כספי",
+        "life": "unknown",
+        "summary": "בנם של יעקב ועדה כספי. מנהל הפירמה המסחרית של אביו בחיפה, לפי תדהר.\n\nענף: דיסקין־ינובר"
       }
     ],
     "relationships": [
@@ -17784,6 +18048,238 @@
         "status": "documented",
         "from": "kgit",
         "to": "kila",
+        "kind": "parent"
+      },
+      {
+        "id": "p-ktzs-kacz",
+        "published": true,
+        "status": "documented",
+        "from": "ktzs",
+        "to": "kacz",
+        "kind": "parent"
+      },
+      {
+        "id": "m-kmrc-kriv",
+        "published": true,
+        "status": "documented",
+        "from": "kmrc",
+        "to": "kriv",
+        "kind": "partner"
+      },
+      {
+        "id": "p-kmrc-kyig",
+        "published": true,
+        "status": "documented",
+        "from": "kmrc",
+        "to": "kyig",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kriv-kyig",
+        "published": true,
+        "status": "documented",
+        "from": "kriv",
+        "to": "kyig",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kmrc-kmik",
+        "published": true,
+        "status": "documented",
+        "from": "kmrc",
+        "to": "kmik",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kriv-kmik",
+        "published": true,
+        "status": "documented",
+        "from": "kriv",
+        "to": "kmik",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kmrc-kchc",
+        "published": true,
+        "status": "documented",
+        "from": "kmrc",
+        "to": "kchc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kriv-kchc",
+        "published": true,
+        "status": "documented",
+        "from": "kriv",
+        "to": "kchc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kmrc-kara",
+        "published": true,
+        "status": "documented",
+        "from": "kmrc",
+        "to": "kara",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kriv-kara",
+        "published": true,
+        "status": "documented",
+        "from": "kriv",
+        "to": "kara",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kmrc-kdal",
+        "published": true,
+        "status": "documented",
+        "from": "kmrc",
+        "to": "kdal",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kriv-kdal",
+        "published": true,
+        "status": "documented",
+        "from": "kriv",
+        "to": "kdal",
+        "kind": "parent"
+      },
+      {
+        "id": "m-kmik-kadt",
+        "published": true,
+        "status": "documented",
+        "from": "kmik",
+        "to": "kadt",
+        "kind": "partner"
+      },
+      {
+        "id": "m-kmec-kbty",
+        "published": true,
+        "status": "documented",
+        "from": "kmec",
+        "to": "kbty",
+        "kind": "partner"
+      },
+      {
+        "id": "p-kmec-kmmc",
+        "published": true,
+        "status": "documented",
+        "from": "kmec",
+        "to": "kmmc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kbty-kmmc",
+        "published": true,
+        "status": "documented",
+        "from": "kbty",
+        "to": "kmmc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kmec-kavc",
+        "published": true,
+        "status": "documented",
+        "from": "kmec",
+        "to": "kavc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kbty-kavc",
+        "published": true,
+        "status": "documented",
+        "from": "kbty",
+        "to": "kavc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kmec-ksgm",
+        "published": true,
+        "status": "documented",
+        "from": "kmec",
+        "to": "ksgm",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kbty-ksgm",
+        "published": true,
+        "status": "documented",
+        "from": "kbty",
+        "to": "ksgm",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kmec-kblg",
+        "published": true,
+        "status": "documented",
+        "from": "kmec",
+        "to": "kblg",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kbty-kblg",
+        "published": true,
+        "status": "documented",
+        "from": "kbty",
+        "to": "kblg",
+        "kind": "parent"
+      },
+      {
+        "id": "m-kykc-kadg",
+        "published": true,
+        "status": "documented",
+        "from": "kykc",
+        "to": "kadg",
+        "kind": "partner"
+      },
+      {
+        "id": "p-kykc-kava",
+        "published": true,
+        "status": "documented",
+        "from": "kykc",
+        "to": "kava",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kadg-kava",
+        "published": true,
+        "status": "documented",
+        "from": "kadg",
+        "to": "kava",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kykc-katr",
+        "published": true,
+        "status": "documented",
+        "from": "kykc",
+        "to": "katr",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kadg-katr",
+        "published": true,
+        "status": "documented",
+        "from": "kadg",
+        "to": "katr",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kykc-kurc",
+        "published": true,
+        "status": "documented",
+        "from": "kykc",
+        "to": "kurc",
+        "kind": "parent"
+      },
+      {
+        "id": "p-kadg-kurc",
+        "published": true,
+        "status": "documented",
+        "from": "kadg",
+        "to": "kurc",
         "kind": "parent"
       }
     ],
@@ -35538,7 +36034,8 @@
         "id": "death-kacz",
         "published": true,
         "sources": [
-          "src-tidhar-zilberman"
+          "src-tidhar-zilberman",
+          "src-cod-kacz"
         ],
         "status": "documented",
         "people": [
@@ -35552,11 +36049,11 @@
             "date": "1927-05-20"
           }
         },
-        "text": "פטירת אברהם חיים זילברמן בירושלים (20 במאי 1927)",
+        "text": "פטירת אברהם חיים זילברמן בהר הזיתים, פרושים גוש חדש חלקה ג שורה י״ד קבר 41 (20 במאי 1927)",
         "locations": [
           {
-            "place": "jerusalem",
-            "role": "site"
+            "place": "mountofolives",
+            "role": "burial"
           }
         ]
       },
@@ -35763,6 +36260,408 @@
         "locations": [
           {
             "place": "sanhedria",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "death-kmec",
+        "published": true,
+        "sources": [
+          "src-tidhar-meircaspi",
+          "GraveZ-kmec"
+        ],
+        "status": "documented",
+        "people": [
+          "kmec"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "6 בינואר 1972 (י״ט בטבת תשל״ב)",
+          "normalized": {
+            "kind": "on",
+            "date": "1972-01-06"
+          }
+        },
+        "text": "פטירת יצחק מאיר כספי בבית הקברות הישן בחדרה, חלקה א שורה 13 מקום 29 (6 בינואר 1972)",
+        "locations": [
+          {
+            "place": "hadera",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-kykc",
+        "published": true,
+        "sources": [
+          "src-tidhar-yaakovcaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kykc"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "1889 (ט״ז באדר תרמ״ט)",
+          "normalized": {
+            "kind": "on",
+            "date": "1889"
+          }
+        },
+        "text": "לידת יעקב כספי בירושלים (1889)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "marriage-kmec-kbty",
+        "published": true,
+        "sources": [
+          "src-tidhar-meircaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kmec",
+          "kbty"
+        ],
+        "kind": "marriage",
+        "when": {
+          "original": "1911",
+          "normalized": {
+            "kind": "on",
+            "date": "1911"
+          }
+        },
+        "text": "נישואי יצחק מאיר כספי ובתיה לבית מדליה (1911)"
+      },
+      {
+        "id": "marriage-kykc-kadg",
+        "published": true,
+        "sources": [
+          "src-tidhar-yaakovcaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kykc",
+          "kadg"
+        ],
+        "kind": "marriage",
+        "when": {
+          "original": "1913",
+          "normalized": {
+            "kind": "on",
+            "date": "1913"
+          }
+        },
+        "text": "נישואי יעקב כספי ועדה לבית גליקברג (1913)"
+      },
+      {
+        "id": "marriage-kmrc-kriv",
+        "published": true,
+        "sources": [
+          "src-tidhar-mordechaicaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kmrc",
+          "kriv"
+        ],
+        "kind": "marriage",
+        "when": {
+          "original": "תרע״א (1910/1911)",
+          "normalized": {
+            "kind": "on",
+            "date": "1911"
+          }
+        },
+        "text": "נישואי מרדכי כספי ורבקה לבית כהן (תרע״א)"
+      },
+      {
+        "id": "birth-kriv",
+        "published": true,
+        "sources": [
+          "src-cod-kriv",
+          "src-tidhar-mordechaicaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kriv"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "1892 (ט״ו בחשוון תרנ״ג)",
+          "normalized": {
+            "kind": "on",
+            "date": "1892"
+          }
+        },
+        "text": "לידת רבקה כספי לבית כהן בירושלים (1892)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-kriv",
+        "published": true,
+        "sources": [
+          "src-cod-kriv"
+        ],
+        "status": "documented",
+        "people": [
+          "kriv"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "27 בספטמבר 1974 (י״א בתשרי תשל״ה)",
+          "normalized": {
+            "kind": "on",
+            "date": "1974-09-27"
+          }
+        },
+        "text": "פטירת רבקה כספי בהר הזיתים, קהילת ירושלים חלקה ט שורה 5 קבר 16 (27 בספטמבר 1974)",
+        "locations": [
+          {
+            "place": "mountofolives",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-kyig",
+        "published": true,
+        "sources": [
+          "src-tidhar-mordechaicaspi",
+          "src-cod-kyig"
+        ],
+        "status": "documented",
+        "people": [
+          "kyig"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "1913 (כ״א במנחם־אב תרע״ג)",
+          "normalized": {
+            "kind": "on",
+            "date": "1913"
+          }
+        },
+        "text": "לידת יגאל חי כספי בירושלים (1913)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-kyig",
+        "published": true,
+        "sources": [
+          "src-cod-kyig"
+        ],
+        "status": "documented",
+        "people": [
+          "kyig"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "29 בפברואר 1976 (כ״ח באדר א׳ תשל״ו)",
+          "normalized": {
+            "kind": "on",
+            "date": "1976-02-29"
+          }
+        },
+        "text": "פטירת יגאל חי כספי בהר הזיתים, חלקה ט שורה 1 קבר 2 (29 בפברואר 1976)",
+        "locations": [
+          {
+            "place": "mountofolives",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-kmik",
+        "published": true,
+        "sources": [
+          "src-tidhar-mordechaicaspi",
+          "src-cod-kmik"
+        ],
+        "status": "documented",
+        "people": [
+          "kmik"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "1914",
+          "normalized": {
+            "kind": "on",
+            "date": "1914"
+          }
+        },
+        "text": "לידת מיכאל כספי בירושלים (1914)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-kmik",
+        "published": true,
+        "sources": [
+          "src-cod-kmik",
+          "src-wiki-michaelcaspi"
+        ],
+        "status": "documented",
+        "people": [
+          "kmik"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "13 ביוני 2006 (י״ז בסיון תשס״ו)",
+          "normalized": {
+            "kind": "on",
+            "date": "2006-06-13"
+          }
+        },
+        "text": "פטירת מיכאל כספי בהר הזיתים, גוש אל־בוראק חלקה כ שורה 3 קבר 7 (13 ביוני 2006)",
+        "locations": [
+          {
+            "place": "mountofolives",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-kadt",
+        "published": true,
+        "sources": [
+          "src-cod-kadt"
+        ],
+        "status": "documented",
+        "people": [
+          "kadt"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "1914",
+          "normalized": {
+            "kind": "on",
+            "date": "1914"
+          }
+        },
+        "text": "לידת עדה כספי לבית תמרי בירושלים (1914)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-kadt",
+        "published": true,
+        "sources": [
+          "src-cod-kadt"
+        ],
+        "status": "documented",
+        "people": [
+          "kadt"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "2002 (י״ג בשבט תשס״ב)",
+          "normalized": {
+            "kind": "on",
+            "date": "2002"
+          }
+        },
+        "text": "פטירת עדה כספי לבית תמרי בהר הזיתים, גוש אל־בוראק חלקה כ שורה 3 קבר 8 (2002)",
+        "locations": [
+          {
+            "place": "mountofolives",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-kmmc",
+        "published": true,
+        "sources": [
+          "src-tidhar-meircaspi2",
+          "GraveZ-kmmc"
+        ],
+        "status": "documented",
+        "people": [
+          "kmmc"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "1911",
+          "normalized": {
+            "kind": "on",
+            "date": "1911"
+          }
+        },
+        "text": "לידת מרדכי (מוכה) כספי (1911)"
+      },
+      {
+        "id": "death-kmmc",
+        "published": true,
+        "sources": [
+          "GraveZ-kmmc"
+        ],
+        "status": "documented",
+        "people": [
+          "kmmc"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "5 בינואר 2010 (י״ט בטבת תש״ע)",
+          "normalized": {
+            "kind": "on",
+            "date": "2010-01-05"
+          }
+        },
+        "text": "פטירת מרדכי (מוכה) כספי בבית הקברות החדש בחדרה, חלקה 9 שורה 17 מקום 1 (5 בינואר 2010)",
+        "locations": [
+          {
+            "place": "hadera",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "death-kfrn",
+        "published": true,
+        "sources": [
+          "src-cod-kfrn",
+          "src-tidhar-alterdisk"
+        ],
+        "status": "documented",
+        "people": [
+          "kfrn"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "24 בדצמבר 1926 (י״ט בטבת תרפ״ז)",
+          "normalized": {
+            "kind": "on",
+            "date": "1926-12-24"
+          }
+        },
+        "text": "פטירת פרומה רייזל דיסקין בהר הזיתים, פרושים גוש גניזת סת״ם חלקה ז שורה 20 קבר 23 (24 בדצמבר 1926)",
+        "locations": [
+          {
+            "place": "mountofolives",
             "role": "burial"
           }
         ]
@@ -38850,6 +39749,20 @@
         ]
       },
       {
+        "id": "img-kmrc-mordechai-caspi-portrait-tidhar",
+        "published": true,
+        "sha256": "b8071d3749368211170a5fc1c2d761fbc7b4490b2b0a01ce288456dd2775be04",
+        "filename": "original.jpg",
+        "caption": "מרדכי כספי — דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 472.",
+        "people": [
+          "kmrc"
+        ],
+        "kind": "portrait",
+        "sources": [
+          "src-tidhar-mordechaicaspi"
+        ]
+      },
+      {
         "id": "img-kmrc-mordechai-caspi-1885-1947-gravestone-gravez",
         "published": true,
         "sha256": "8052edce6d7efd921ce6c27527789da75b50e5cfd6a4ce299463b7b7609d1243",
@@ -38861,6 +39774,20 @@
         "kind": "photo",
         "sources": [
           "GraveZ-kmrc"
+        ]
+      },
+      {
+        "id": "img-kzvc-zvulun-caspi-portrait-tidhar",
+        "published": true,
+        "sha256": "e3b3a396f562e97326275000efab0bba7c937b1dc0bf7ec9bcb25909b18c305f",
+        "filename": "original.jpg",
+        "caption": "זבולון כספי — דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט״ו, עמ׳ 4701.",
+        "people": [
+          "kzvc"
+        ],
+        "kind": "portrait",
+        "sources": [
+          "src-tidhar-zvuluncaspi"
         ]
       },
       {
@@ -38889,6 +39816,76 @@
         "kind": "photo",
         "sources": [
           "GraveZ-kfrd"
+        ]
+      },
+      {
+        "id": "img-kacz-avraham-chaim-zilberman-portrait-tidhar",
+        "published": true,
+        "sha256": "6aaae5d9f7c6190576fe82f6217372559bac7efbdb9b4ee8f341ad3c837fef78",
+        "filename": "original.jpg",
+        "caption": "אברהם חיים זילברמן (כספי) — דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714.",
+        "people": [
+          "kacz"
+        ],
+        "kind": "portrait",
+        "sources": [
+          "src-tidhar-zilberman"
+        ]
+      },
+      {
+        "id": "img-kmec-yitzhak-meir-caspi-portrait-tidhar",
+        "published": true,
+        "sha256": "979535789f8476fc6c1186b772c2d7593164c18ff267304375026832d5fb5115",
+        "filename": "original.jpg",
+        "caption": "יצחק מאיר כספי — דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1671.",
+        "people": [
+          "kmec"
+        ],
+        "kind": "portrait",
+        "sources": [
+          "src-tidhar-meircaspi"
+        ]
+      },
+      {
+        "id": "img-kmec-yitzhak-meir-caspi-1972-gravestone-gravez",
+        "published": true,
+        "sha256": "37e4cc39c7b6a39957fcd495b08bc9bb73b6ac1ac33c706baca3ac3af5b59cec",
+        "filename": "original.jpg",
+        "caption": "מצבת יצחק מאיר כספי בבית הקברות הישן בחדרה — צילום מ־GraveZ. על האבן: בן אברהם חיים, ט׳ ניסן תרמ״ז – י״ט טבת תשל״ב.",
+        "people": [
+          "kmec"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-kmec"
+        ]
+      },
+      {
+        "id": "img-kmmc-mordechai-caspi-son-of-meir-1911-2010-gravestone-gravez",
+        "published": true,
+        "sha256": "c441ab23039fd33fb34df4bc834b34e5d18618c245bddb6a507c2597837e6afe",
+        "filename": "original.jpg",
+        "caption": "מצבת מרדכי (מוכה) כספי בבית הקברות החדש בחדרה — צילום מ־GraveZ. על האבן: בן מאיר ובתיה, י״ט טבת תש״ע, 1911–2010.",
+        "people": [
+          "kmmc"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-kmmc"
+        ]
+      },
+      {
+        "id": "img-kykc-yaakov-caspi-portrait-tidhar",
+        "published": true,
+        "sha256": "35bedf9f0e4df14a54033cd7ae6afc9995af6cdd9e23133dde3d282b9b123947",
+        "filename": "original.jpg",
+        "caption": "יעקב כספי — דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ח׳, עמ׳ 3100.",
+        "people": [
+          "kykc"
+        ],
+        "kind": "portrait",
+        "sources": [
+          "src-tidhar-yaakovcaspi"
         ]
       }
     ],
@@ -41626,6 +42623,106 @@
         "url": "https://gravez.me/en/deceased/6C27532E-1348-4318-B41A-C42CDA6E757C",
         "repository": "GraveZ",
         "kind": "cemetery"
+      },
+      {
+        "id": "src-tidhar-yaakovcaspi",
+        "published": true,
+        "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ח׳, עמ׳ 3099–3100 — יעקב כספי",
+        "repository": "אנציקלופדיה תדהר",
+        "url": "https://www.tidhar.tourolib.org/tidhar/view/8/3099"
+      },
+      {
+        "id": "src-tidhar-meircaspi2",
+        "published": true,
+        "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1672 — (יצחק) מאיר כספי, המשך",
+        "repository": "אנציקלופדיה תדהר",
+        "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1672"
+      },
+      {
+        "id": "src-cod-kacz",
+        "published": true,
+        "title": "מאגר הקברים של הר הזיתים: אברהם חיים כספי, כרטיס קבר #73363",
+        "repository": "הר הזיתים (עיר דוד)",
+        "kind": "cemetery",
+        "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73363"
+      },
+      {
+        "id": "src-cod-kriv",
+        "published": true,
+        "title": "מאגר הקברים של הר הזיתים: רבקה כספי, כרטיס קבר #32214",
+        "repository": "הר הזיתים (עיר דוד)",
+        "kind": "cemetery",
+        "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=32214"
+      },
+      {
+        "id": "src-cod-kyig",
+        "published": true,
+        "title": "מאגר הקברים של הר הזיתים: יגאל חי כספי, כרטיס קבר #32081",
+        "repository": "הר הזיתים (עיר דוד)",
+        "kind": "cemetery",
+        "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=32081"
+      },
+      {
+        "id": "src-cod-kmik",
+        "published": true,
+        "title": "מאגר הקברים של הר הזיתים: מיכאל כספי, כרטיס קבר #51737",
+        "repository": "הר הזיתים (עיר דוד)",
+        "kind": "cemetery",
+        "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=51737"
+      },
+      {
+        "id": "src-cod-kadt",
+        "published": true,
+        "title": "מאגר הקברים של הר הזיתים: עדה כספי לבית תמרי, כרטיס קבר #51738",
+        "repository": "הר הזיתים (עיר דוד)",
+        "kind": "cemetery",
+        "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=51738"
+      },
+      {
+        "id": "src-cod-kfrn",
+        "published": true,
+        "title": "מאגר הקברים של הר הזיתים: פרומה ריזיל דיסקין, כרטיס קבר #50620",
+        "repository": "הר הזיתים (עיר דוד)",
+        "kind": "cemetery",
+        "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=50620"
+      },
+      {
+        "id": "src-cod-kmrc",
+        "published": true,
+        "title": "מאגר הקברים של הר הזיתים: מרדכי כספי, כרטיס קבר #32197",
+        "repository": "הר הזיתים (עיר דוד)",
+        "kind": "cemetery",
+        "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=32197"
+      },
+      {
+        "id": "GraveZ-kmec",
+        "published": true,
+        "title": "GraveZ, מצבת יצחק מאיר כספי, בית הקברות הישן בחדרה",
+        "url": "https://gravez.me/en/deceased/4F07E558-196C-432C-9818-637EDA1FD9AB",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-kmmc",
+        "published": true,
+        "title": "GraveZ, מצבת מרדכי (מוכה) כספי, בית הקברות החדש בחדרה",
+        "url": "https://gravez.me/en/deceased/35089911-FF06-4A27-8EE7-617C46FBB683",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "src-wiki-mordechaicaspi",
+        "published": true,
+        "title": "ויקיפדיה, מרדכי כספי",
+        "repository": "ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%9B%D7%A1%D7%A4%D7%99"
+      },
+      {
+        "id": "src-wiki-michaelcaspi",
+        "published": true,
+        "title": "ויקיפדיה, מיכאל כספי",
+        "repository": "ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%9B%D7%90%D7%9C_%D7%9B%D7%A1%D7%A4%D7%99"
       }
     ],
     "notes": [
@@ -42856,9 +43953,16 @@
     "img-ezri-moshe-azri-1967-gravestone-gravez",
     "img-adavid-avraham-david-gringlas-1985-gravestone-gravez",
     "img-esf-esther-tiktinsky-finkelstein-2022-gravestone-gravez",
+    "img-kmrc-mordechai-caspi-portrait-tidhar",
     "img-kmrc-mordechai-caspi-1885-1947-gravestone-gravez",
+    "img-kzvc-zvulun-caspi-portrait-tidhar",
     "img-kzvc-zvulun-caspi-1900-1992-gravestone-gravez",
-    "img-kfrd-frida-diskin-1869-1954-gravestone-gravez"
+    "img-kfrd-frida-diskin-1869-1954-gravestone-gravez",
+    "img-kacz-avraham-chaim-zilberman-portrait-tidhar",
+    "img-kmec-yitzhak-meir-caspi-portrait-tidhar",
+    "img-kmec-yitzhak-meir-caspi-1972-gravestone-gravez",
+    "img-kmmc-mordechai-caspi-son-of-meir-1911-2010-gravestone-gravez",
+    "img-kykc-yaakov-caspi-portrait-tidhar"
   ],
   "site": {
     "start": "Tree",
