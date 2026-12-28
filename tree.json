@@ -523,18 +523,20 @@
       {
         "id": "berla",
         "published": true,
+        "status": "documented",
         "sources": [
-          "1"
+          "1",
+          "GraveZ-berla"
         ],
-        "status": "reported",
         "name": "דב (ברלה) שלייפר",
         "aliases": [
-          "ברלה"
+          "ברלה",
+          "דב שלייפר"
         ],
-        "born": "1923-08-13",
-        "died": "1991-05-26",
+        "born": "13 באוגוסט 1923 (א׳ באלול תרפ״ג)",
+        "died": "26 במאי 1991 (י״ג בסיוון תשנ״א)",
         "life": "deceased",
-        "summary": "בנם של משה חיים ויפה איטה.\n\nהתאריך העברי של הפטירה בדוח זהה לתאריך הלידה, וכנראה הועתק בטעות. לכן הוא לא מופיע כאן."
+        "summary": "בנם של משה חיים ויפה איטה. נולד ב־13 באוגוסט 1923 (א׳ באלול תרפ״ג) ונפטר ב־26 במאי 1991 (י״ג בסיוון תשנ״א). על מצבתו בהר המנוחות: ״דב ברלה שלייפר / בן משה חיים ז״ל / נולד א׳ אלול תרפ״ג / נפטר י״ג סיון תשנ״א״.\n\nקבורה: הר המנוחות, ירושלים — גוש סב, חלקה א, שורה טו, מקום 11"
       },
       {
         "id": "bfr",
@@ -629,17 +631,22 @@
       {
         "id": "bilha",
         "published": true,
+        "status": "documented",
         "sources": [
           "1",
           "Geni-10",
-          "src-9"
+          "src-9",
+          "GraveZ-bilha"
         ],
-        "status": "reported",
         "name": "בלהה בן־דוד לבית קוקר",
-        "born": "1925",
-        "died": "2012",
+        "aliases": [
+          "בלהה בן־דוד",
+          "בלהה קוקר"
+        ],
+        "born": "24 בינואר 1925 (כ״ח בטבת תרפ״ה)",
+        "died": "22 בנובמבר 2012 (ח׳ בכסלו תשע״ג)",
         "life": "deceased",
-        "summary": "נישאה לישראל בן־דוד.\n\nשנת הפטירה לפי Geni. בדוח מ־2017 לא רשום תאריך פטירה.\n\nאחותו של אברהם צבי.\n\nענף: קוקר ונתיב"
+        "summary": "נישאה לד״ר ישראל בן־דוד. אחותו של אברהם צבי. נולדה ב־24 בינואר 1925 (כ״ח בטבת תרפ״ה) ונפטרה ב־22 בנובמבר 2012 (ח׳ בכסלו תשע״ג). על מצבתה בהר המנוחות: ״בלהה בן-דוד (קוקר) / כ״ח בטבת תרפ״ה – ח׳ בכסלו תשע״ג / 1925 – 2012״.\n\nקבורה: הר המנוחות, ירושלים — גוש מז, חלקה יא, שורה ו, מקום 45"
       },
       {
         "id": "bluma",
@@ -1667,13 +1674,19 @@
         "status": "documented",
         "sources": [
           "src-jwa-bavly",
-          "src-tidhar-eliebav"
+          "src-tidhar-eliebav",
+          "GraveZ-eliebav",
+          "GraveZ-fannybav"
         ],
         "name": "אליעזר בבלי",
+        "aliases": [
+          "לזר בבלי",
+          "אליעזר (לזר) בבלי"
+        ],
         "born": "1895",
-        "died": "29 בספטמבר 1980",
+        "died": "29 בספטמבר 1980 (י״ט בתשרי תשמ״א)",
         "life": "deceased",
-        "summary": "בנם של נתן ולינה־לאה בבלי, אחיה של ד״ר שרה בבלי. גזבר הסוכנות היהודית וחשב כללי בפועל של מדינת ישראל בשנים 1948–1949. נפטר ב־29 בספטמבר 1980.\n\nקבורה: בית העלמין פינסקר, הרצליה — גוש ג, חלקה ט, שורה 1, מקום 23"
+        "summary": "בנם של נתן וחיה לאה (לינה־לאה) בבלי, אחיה של ד״ר שרה בבלי. עלה מאמסטרדם ב־1919; עמד בראש מחלקת ההתיישבות בסוכנות היהודית ושימש החשב הכללי הראשון של ממשלת ישראל. נישא לפייגלה (פני) בבלי לבית סמית; בנם הבכור דן אברהם נולד ב־1929. נפטר ב־29 בספטמבר 1980 (י״ט בתשרי תשמ״א) ונקבר בבית העלמין פינסקר בהרצליה, גוש ג, חלקה ט, שורה 1, מקום 23 — לצד אשתו במקום 22.\n\nקבורה: בית העלמין פינסקר, הרצליה — גוש ג, חלקה ט, שורה 1, מקום 23"
       },
       {
         "id": "elim",
@@ -3134,17 +3147,21 @@
       {
         "id": "israelbd",
         "published": true,
+        "status": "documented",
         "sources": [
           "1",
           "src-212",
-          "src-213"
+          "src-213",
+          "GraveZ-israelbd"
         ],
-        "status": "reported",
         "name": "ד״ר ישראל בן־דוד",
+        "aliases": [
+          "ישראל בן־דוד"
+        ],
         "born": "1924-12-18",
-        "died": "2019-08-20 (י״ט באב תשע״ט)",
+        "died": "20 באוגוסט 2019 (כ׳ באב תשע״ט)",
         "life": "deceased",
-        "summary": "חוקר לשון, מנקד ועורך מילונים. בנם של דוד ובלהה. עלה לבדו בגיל 13, אחרי כניסת הנאצים לאוסטריה. ממחברי המילון ההיסטורי של האקדמיה ללשון העברית, שם עבד מ־1967 עד 1998. ספרו: ״צורות הקשר וצורות הפסק בעברית שבמקרא״, 1995.\n\nהתאריכים לפי האקדמיה. בדוח המשפחתי תאריך הלידה הוא 19 בדצמבר."
+        "summary": "חוקר לשון, מנקד ועורך מילונים. בנם של דוד ובלהה. עלה לבדו בגיל 13, אחרי כניסת הנאצים לאוסטריה. ממחברי המילון ההיסטורי של האקדמיה ללשון העברית, שם עבד מ־1967 עד 1998. ספרו: ״צורות הקשר וצורות הפסק בעברית שבמקרא״, 1995. נפטר ב־20 באוגוסט 2019 (כ׳ באב תשע״ט) ונקבר בהר המנוחות, מקום 46 — לצד אשתו במקום 45.\n\nתאריך הלידה לפי האקדמיה. בדוח המשפחתי תאריך הלידה הוא 19 בדצמבר.\n\nקבורה: הר המנוחות, ירושלים — גוש מז, חלקה יא, שורה ו, מקום 46"
       },
       {
         "id": "israeln",
@@ -6876,17 +6893,21 @@
       {
         "id": "shulamit",
         "published": true,
+        "status": "documented",
         "sources": [
           "1",
           "Geni-10",
-          "src-9"
+          "src-9",
+          "GraveZ-shulamit"
         ],
-        "status": "reported",
         "name": "שולמית שלייפר לבית קוקר",
-        "born": "1929",
-        "died": "2013",
+        "aliases": [
+          "שולמית שלייפר"
+        ],
+        "born": "9 ביוני 1929 (א׳ בסיוון תרפ״ט)",
+        "died": "13 במאי 2013 (ד׳ בסיוון תשע״ג)",
         "life": "deceased",
-        "summary": "הצעירה מבין שמונת הילדים. נישאה לדב, שקראו לו ברלה.\n\nשנת הפטירה לפי Geni. בדוח מ־2017 לא רשום תאריך פטירה.\n\nהצעירה מבין שמונת הילדים.\n\nענף: קוקר ונתיב"
+        "summary": "הצעירה מבין שמונת הילדים. נישאה לדב, שקראו לו ברלה. נולדה ב־9 ביוני 1929 (א׳ בסיוון תרפ״ט) ונפטרה ב־13 במאי 2013 (ד׳ בסיוון תשע״ג). על מצבתה בהר המנוחות: ״שולמית שלייפר / בת רבקה חיה וחיים דן ז״ל / א׳ סיון תרפ״ט – ד׳ סיון תשע״ג / 9.6.1929 – 13.5.2013״.\n\nקבורה: הר המנוחות, ירושלים — גוש מז, חלקה יב, שורה יא, מקום 16"
       },
       {
         "id": "shulk",
@@ -7588,13 +7609,14 @@
         "status": "documented",
         "sources": [
           "src-jwa-bavly",
-          "GraveZ-yitzbav"
+          "GraveZ-yitzbav",
+          "src-wiki-hanbav"
         ],
         "name": "יצחק בבלי",
         "born": "19 בפברואר 1898 (כ״ז בשבט תרנ״ח)",
         "died": "6 בינואר 1968 (ה׳ בטבת תשכ״ח)",
         "life": "deceased",
-        "summary": "בנם של נתן ולינה־לאה בבלי, אחיה של ד״ר שרה בבלי. שגריר ישראל בדרום אפריקה ונציג באו״ם. נולד ב־19 בפברואר 1898 (כ״ז בשבט תרנ״ח) ונפטר ב־6 בינואר 1968 (ה׳ בטבת תשכ״ח). על מצבתו: ״יצחק בבלי, כ״ז שבט תרנ״ח, ה׳ טבת תשכ״ח״.\n\nקבורה: קריית שאול, תל אביב — גוש 2, אזור 1, שורה 35, חלקה 5"
+        "summary": "בנם של נתן וחיה לאה (לינה־לאה) בבלי, אחיה של ד״ר שרה בבלי. מהנדס ודיפלומט; שגריר ישראל בדרום אפריקה ונציג באו״ם. נולד ב־19 בפברואר 1898 (כ״ז בשבט תרנ״ח). ב־1935 נישא לחנה בבלי לבית רוזנבלט, ולבני הזוג נולד מיכאל (מיקי) ב־1936. נפטר ב־6 בינואר 1968 (ה׳ בטבת תשכ״ח); נקבר בקריית שאול. על מצבתו: ״יצחק בבלי, כ״ז שבט תרנ״ח, ה׳ טבת תשכ״ח״.\n\nקבורה: קריית שאול, תל אביב — גוש 2, אזור 1, שורה 35, חלקה 5"
       },
       {
         "id": "yitzhak-aizik-kaufman",
@@ -8020,6 +8042,7 @@
         "status": "documented",
         "sources": [
           "src-tidhar-zeligaryeh",
+          "src-tidhar-michlin",
           "GraveZ-esthermich"
         ],
         "name": "אסתר מיכלין לבית רבינוביץ",
@@ -8030,7 +8053,7 @@
         "born": "8 באוגוסט 1903 (ט״ו באב תרס״ג)",
         "died": "5 בפברואר 1966 (ט״ו בשבט תשכ״ו)",
         "life": "deceased",
-        "summary": "בתם של זליג אריה וטובה רבינוביץ. נישאה לד״ר יעקב מיכלין. נולדה ב־8 באוגוסט 1903 (ט״ו באב תרס״ג) ונפטרה ב־5 בפברואר 1966 (ט״ו בשבט תשכ״ו). על מצבתה בנחלת יצחק: ״אסתר מיכלין / בת אריה זליג רבינוביץ / ט״ו באב תרס״ג / ט״ו בשבט תשכ״ו / תנצב״ה״.\n\nקבורה: נחלת יצחק, תל אביב — גוש 2, אזור 33, שורה 14, חלקה 12"
+        "summary": "בתם של זליג אריה וטובה רבינוביץ. נישאה לד״ר יעקב אליעזר מיכלין בתרפ״ה (1924/1925). נולדה ב־8 באוגוסט 1903 (ט״ו באב תרס״ג) ונפטרה ב־5 בפברואר 1966 (ט״ו בשבט תשכ״ו). ילדיהם: יאיר, אמנון ודניה. על מצבתה בנחלת יצחק: ״אסתר מיכלין / בת אריה זליג רבינוביץ / ט״ו באב תרס״ג / ט״ו בשבט תשכ״ו / תנצב״ה״.\n\nקבורה: נחלת יצחק, תל אביב — גוש 2, אזור 33, שורה 14, חלקה 12"
       },
       {
         "id": "yaakovmich",
@@ -8041,11 +8064,15 @@
           "src-tidhar-zeligaryeh",
           "GraveZ-yaakovmich"
         ],
-        "name": "ד״ר יעקב מיכלין",
+        "name": "ד״ר יעקב אליעזר מיכלין",
+        "aliases": [
+          "ד״ר יעקב מיכלין",
+          "יעקב מיכלין"
+        ],
         "born": "9 בנובמבר 1890 (כ״ו בחשוון תרנ״א)",
         "died": "4 ביולי 1951 (ל׳ בסיון תשי״א)",
         "life": "deceased",
-        "summary": "בנם של ר׳ חיים מיכל מיכלין ובדנה; ירושלמי דור רביעי. נולד ב־9 בנובמבר 1890 בירושלים. מנהיג ציבורי בתל אביב, מפעילי מגן דוד אדום ומראשי הבונים החופשיים (תדהר כרך א׳, עמ׳ 356–357). נישא לאסתר רבינוביץ. נפטר ב־4 ביולי 1951 ונקבר בנחלת יצחק לצד אשתו.\n\nקבורה: נחלת יצחק, תל אביב — גוש 2, אזור 33, שורה 14, חלקה 11"
+        "summary": "בנם של ר׳ חיים מיכל מיכלין ובדנה בת ר׳ מיכל הכהן (ממייסדי נחלת שבעה); ירושלמי דור רביעי. נולד ב־9 בנובמבר 1890 בירושלים. מנהיג ציבורי בתל אביב, מפעילי מגן דוד אדום ומראשי הבונים החופשיים (תדהר כרך א׳, עמ׳ 356–357). נישא לאסתר רבינוביץ בתרפ״ה (1924/1925); ילדיהם יאיר, אמנון ודניה. נפטר ב־4 ביולי 1951 ונקבר בנחלת יצחק לצד אשתו.\n\nקבורה: נחלת יצחק, תל אביב — גוש 2, אזור 33, שורה 14, חלקה 11"
       },
       {
         "id": "chaimmichel",
@@ -8056,7 +8083,7 @@
         ],
         "name": "ר׳ חיים מיכל מיכלין",
         "life": "deceased",
-        "summary": "אביו של ד״ר יעקב מיכלין. שמו נזכר בתדהר לצד אשתו בדנה."
+        "summary": "אביו של ד״ר יעקב אליעזר מיכלין. שמו נזכר בתדהר לצד אשתו בדנה."
       },
       {
         "id": "badanamich",
@@ -8067,7 +8094,7 @@
         ],
         "name": "בדנה מיכלין",
         "life": "deceased",
-        "summary": "אמו של ד״ר יעקב מיכלין. שמה נזכר בתדהר."
+        "summary": "אמו של ד״ר יעקב אליעזר מיכלין. בת ר׳ מיכל הכהן, ממייסדי נחלת שבעה בירושלים."
       },
       {
         "id": "chaimrab",
@@ -8233,6 +8260,121 @@
         "name": "יוסף זיו",
         "life": "deceased",
         "summary": "אביו של משה (יצחק) זיו. שמו נזכר על מצבת בנו בסגולה."
+      },
+      {
+        "id": "hanbav",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-wiki-hanbav",
+          "GraveZ-hanbav"
+        ],
+        "name": "חנה בבלי לבית רוזנבלט",
+        "aliases": [
+          "חנה בבלי",
+          "חנה רוזנבלט"
+        ],
+        "born": "29 באוגוסט 1901 (י״ד באלול תרס״א)",
+        "died": "17 במאי 1993 (כ״ו באייר תשנ״ג)",
+        "life": "deceased",
+        "summary": "כנרית וכותבת טורי נימוסים והליכות ידועה (״כוהנת הנימוסים וההליכות״). בתם של שמואל ומרים רוזנבלט; נולדה ב־29 באוגוסט 1901 (י״ד באלול תרס״א) בסנקט פטרבורג. ב־1935 נישאה ליצחק בבלי (1898–1968); בנם מיכאל (מיקי) נולד ב־1936. נפטרה ב־17 במאי 1993 (כ״ו באייר תשנ״ג) ונקברה בטרומפלדור, אזור ב, שורה יז, חלקה 3. על מצבתה: ״חנה בבלי / בת מרים ושמואל רוזנבלט / י״ד אלול תרס״א / כ״ו אייר תשנ״ג / 1901 – 1993״.\n\nקבורה: בית העלמין טרומפלדור, תל אביב — אזור ב, שורה יז, חלקה 3"
+      },
+      {
+        "id": "mikibav",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-wiki-hanbav"
+        ],
+        "name": "מיכאל (מיקי) בבלי",
+        "aliases": [
+          "מיקי בבלי",
+          "מיכאל בבלי"
+        ],
+        "born": "1936",
+        "life": "unknown",
+        "summary": "בנם של יצחק בבלי וחנה בבלי לבית רוזנבלט; נולד ב־1936."
+      },
+      {
+        "id": "fannybav",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "GraveZ-fannybav",
+          "src-wiki-danbav"
+        ],
+        "name": "פייגלה (פני) בבלי לבית סמית",
+        "aliases": [
+          "פני בבלי",
+          "פייגלה בבלי",
+          "Fanny Bavly"
+        ],
+        "died": "1 במרץ 1975 (י״ח באדר תשל״ה)",
+        "life": "deceased",
+        "summary": "בת שלום, אשתו של אליעזר בבלי ואמם של דן אברהם ובני המשפחה. עלתה לארץ מארצות הברית ב־1928. נפטרה ב־1 במרץ 1975 (י״ח באדר תשל״ה) ונקברה בבית העלמין פינסקר בהרצליה, גוש ג, חלקה ט, שורה 1, מקום 22 — לצד בעלה במקום 23.\n\nקבורה: בית העלמין פינסקר, הרצליה — גוש ג, חלקה ט, שורה 1, מקום 22"
+      },
+      {
+        "id": "danbav",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-wiki-danbav"
+        ],
+        "name": "דן אברהם בבלי",
+        "aliases": [
+          "דן בבלי"
+        ],
+        "born": "29 באוגוסט 1929",
+        "life": "unknown",
+        "summary": "בנם הבכור של אליעזר ופייגלה (פני) בבלי. נולד בירושלים ב־29 באוגוסט 1929. רואה חשבון בולט (שותף מנהל במשרד בבלי מילנר ושות׳), עיתונאי, סופר וסא״ל בצה״ל; נפצע בקרב אשדוד ביוני 1948."
+      },
+      {
+        "id": "michelhakohen",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-michlin"
+        ],
+        "name": "ר׳ מיכל הכהן",
+        "life": "deceased",
+        "summary": "אביה של בדנה מיכלין וסבו מצד האם של ד״ר יעקב אליעזר מיכלין. ממייסדי נחלת שבעה בירושלים, לפי תדהר."
+      },
+      {
+        "id": "amnonmich",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-michlin",
+          "GraveZ-amnonmich"
+        ],
+        "name": "אמנון מיכלין",
+        "born": "28 בפברואר 1935 (כ״ה באדר א׳ תרצ״ה)",
+        "died": "9 באוגוסט 2010 (כ״ט באב תש״ע)",
+        "life": "deceased",
+        "summary": "בנם של ד״ר יעקב אליעזר מיכלין ואסתר לבית רבינוביץ. נולד ב־28 בפברואר 1935 (כ״ה באדר א׳ תרצ״ה) ונפטר ב־9 באוגוסט 2010 (כ״ט באב תש״ע). על מצבתו בירקון: ״מיכלין / אהובנו / אמנון / בן אסתר וד״ר יעקב מיכלין / כ״ה באדר א׳ תרצ״ה / כ״ט באב תש״ע / 1935 – 2010״.\n\nקבורה: בית העלמין ירקון, תל אביב — גוש אתרוג, אזור 6, שורה 31, חלקה 4*"
+      },
+      {
+        "id": "yairmich",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-michlin",
+          "src-yomyom-yairmich"
+        ],
+        "name": "יאיר מיכלין",
+        "life": "deceased",
+        "summary": "בנם של ד״ר יעקב אליעזר מיכלין ואסתר לבית רבינוביץ. רוקח בתל אביב; במאי 1959 הזמין אותו ראש עיריית אילת חנוך ננר לפתוח את בית המרקחת הראשון בעיר (בית מרקחת מיכלין), שנחנך בנוכחות הנשיא יצחק בן־צבי. נישא לשושנה; ילדיהם רונית, יעקב (יקי) ואיריס."
+      },
+      {
+        "id": "danyamich",
+        "published": true,
+        "status": "documented",
+        "sources": [
+          "src-tidhar-michlin"
+        ],
+        "name": "דניה מיכלין",
+        "life": "unknown",
+        "summary": "בתם של ד״ר יעקב אליעזר מיכלין ואסתר לבית רבינוביץ. שמה נזכר בתדהר לצד אחיה יאיר ואמנון."
       }
     ],
     "relationships": [
@@ -8391,7 +8533,7 @@
       {
         "id": "m-bilha-israelbd",
         "published": true,
-        "status": "reported",
+        "status": "documented",
         "from": "bilha",
         "to": "israelbd",
         "kind": "partner"
@@ -9563,7 +9705,7 @@
       {
         "id": "m-shulamit-berla",
         "published": true,
-        "status": "reported",
+        "status": "documented",
         "from": "berla",
         "to": "shulamit",
         "kind": "partner"
@@ -16578,6 +16720,110 @@
         "from": "yosefziv",
         "to": "mosheziv",
         "kind": "parent"
+      },
+      {
+        "id": "m-yitzbav-hanbav",
+        "published": true,
+        "status": "documented",
+        "from": "yitzbav",
+        "to": "hanbav",
+        "kind": "partner"
+      },
+      {
+        "id": "p-yitzbav-mikibav",
+        "published": true,
+        "status": "documented",
+        "from": "yitzbav",
+        "to": "mikibav",
+        "kind": "parent"
+      },
+      {
+        "id": "p-hanbav-mikibav",
+        "published": true,
+        "status": "documented",
+        "from": "hanbav",
+        "to": "mikibav",
+        "kind": "parent"
+      },
+      {
+        "id": "m-eliebav-fannybav",
+        "published": true,
+        "status": "documented",
+        "from": "eliebav",
+        "to": "fannybav",
+        "kind": "partner"
+      },
+      {
+        "id": "p-eliebav-danbav",
+        "published": true,
+        "status": "documented",
+        "from": "eliebav",
+        "to": "danbav",
+        "kind": "parent"
+      },
+      {
+        "id": "p-fannybav-danbav",
+        "published": true,
+        "status": "documented",
+        "from": "fannybav",
+        "to": "danbav",
+        "kind": "parent"
+      },
+      {
+        "id": "p-michelhakohen-badanamich",
+        "published": true,
+        "status": "documented",
+        "from": "michelhakohen",
+        "to": "badanamich",
+        "kind": "parent"
+      },
+      {
+        "id": "p-yaakovmich-amnonmich",
+        "published": true,
+        "status": "documented",
+        "from": "yaakovmich",
+        "to": "amnonmich",
+        "kind": "parent"
+      },
+      {
+        "id": "p-esthermich-amnonmich",
+        "published": true,
+        "status": "documented",
+        "from": "esthermich",
+        "to": "amnonmich",
+        "kind": "parent"
+      },
+      {
+        "id": "p-yaakovmich-yairmich",
+        "published": true,
+        "status": "documented",
+        "from": "yaakovmich",
+        "to": "yairmich",
+        "kind": "parent"
+      },
+      {
+        "id": "p-esthermich-yairmich",
+        "published": true,
+        "status": "documented",
+        "from": "esthermich",
+        "to": "yairmich",
+        "kind": "parent"
+      },
+      {
+        "id": "p-yaakovmich-danyamich",
+        "published": true,
+        "status": "documented",
+        "from": "yaakovmich",
+        "to": "danyamich",
+        "kind": "parent"
+      },
+      {
+        "id": "p-esthermich-danyamich",
+        "published": true,
+        "status": "documented",
+        "from": "esthermich",
+        "to": "danyamich",
+        "kind": "parent"
       }
     ],
     "places": [
@@ -17434,6 +17680,15 @@
         "lat": 32.098,
         "lng": 34.895,
         "precision": "place"
+      },
+      {
+        "id": "saintpetersburg",
+        "published": true,
+        "name": "סנקט פטרבורג",
+        "country": "רוסיה",
+        "lat": 59.93,
+        "lng": 30.33,
+        "precision": "city"
       }
     ],
     "events": [
@@ -17851,15 +18106,16 @@
         "id": "birth-berla",
         "published": true,
         "sources": [
+          "GraveZ-berla",
           "1"
         ],
-        "status": "reported",
+        "status": "documented",
         "people": [
           "berla"
         ],
         "kind": "birth",
         "when": {
-          "original": "1923-08-13",
+          "original": "13 באוגוסט 1923 (א׳ באלול תרפ״ג)",
           "normalized": {
             "kind": "on",
             "date": "1923-08-13"
@@ -17972,23 +18228,22 @@
         "id": "birth-bilha",
         "published": true,
         "sources": [
-          "1",
-          "Geni-10",
-          "src-9"
+          "GraveZ-bilha",
+          "1"
         ],
-        "status": "reported",
+        "status": "documented",
         "people": [
           "bilha"
         ],
         "kind": "birth",
         "when": {
-          "original": "1925",
+          "original": "24 בינואר 1925 (כ״ח בטבת תרפ״ה)",
           "normalized": {
             "kind": "on",
-            "date": "1925"
+            "date": "1925-01-24"
           }
         },
-        "text": "לידת בלהה בן־דוד לבית קוקר (1925)"
+        "text": "לידת בלהה בן־דוד לבית קוקר (1925-01-24)"
       },
       {
         "id": "birth-bluma",
@@ -22765,23 +23020,22 @@
         "id": "birth-shulamit",
         "published": true,
         "sources": [
-          "1",
-          "Geni-10",
-          "src-9"
+          "GraveZ-shulamit",
+          "1"
         ],
-        "status": "reported",
+        "status": "documented",
         "people": [
           "shulamit"
         ],
         "kind": "birth",
         "when": {
-          "original": "1929",
+          "original": "9 ביוני 1929 (א׳ בסיוון תרפ״ט)",
           "normalized": {
             "kind": "on",
-            "date": "1929"
+            "date": "1929-06-09"
           }
         },
-        "text": "לידת שולמית שלייפר לבית קוקר (1929)"
+        "text": "לידת שולמית שלייפר לבית קוקר (1929-06-09)"
       },
       {
         "id": "birth-simb",
@@ -24137,21 +24391,27 @@
         "id": "death-berla",
         "published": true,
         "sources": [
-          "1"
+          "GraveZ-berla"
         ],
-        "status": "reported",
+        "status": "documented",
         "people": [
           "berla"
         ],
         "kind": "death",
         "when": {
-          "original": "1991-05-26",
+          "original": "26 במאי 1991 (י״ג בסיוון תשנ״א)",
           "normalized": {
             "kind": "on",
             "date": "1991-05-26"
           }
         },
-        "text": "פטירת דב (ברלה) שלייפר (1991-05-26)"
+        "text": "פטירת דב (ברלה) שלייפר (1991-05-26)",
+        "locations": [
+          {
+            "place": "harhamenuchot",
+            "role": "burial"
+          }
+        ]
       },
       {
         "id": "death-bh-bilha",
@@ -24230,23 +24490,27 @@
         "id": "death-bilha",
         "published": true,
         "sources": [
-          "1",
-          "Geni-10",
-          "src-9"
+          "GraveZ-bilha"
         ],
-        "status": "reported",
+        "status": "documented",
         "people": [
           "bilha"
         ],
         "kind": "death",
         "when": {
-          "original": "2012",
+          "original": "22 בנובמבר 2012 (ח׳ בכסלו תשע״ג)",
           "normalized": {
             "kind": "on",
-            "date": "2012"
+            "date": "2012-11-22"
           }
         },
-        "text": "פטירת בלהה בן־דוד לבית קוקר (2012)"
+        "text": "פטירת בלהה בן־דוד לבית קוקר (2012-11-22)",
+        "locations": [
+          {
+            "place": "harhamenuchot",
+            "role": "burial"
+          }
+        ]
       },
       {
         "id": "death-bluma",
@@ -24905,7 +25169,8 @@
         "id": "death-eliebav",
         "published": true,
         "sources": [
-          "src-tidhar-eliebav"
+          "src-tidhar-eliebav",
+          "GraveZ-eliebav"
         ],
         "status": "documented",
         "people": [
@@ -24913,7 +25178,7 @@
         ],
         "kind": "death",
         "when": {
-          "original": "29 בספטמבר 1980",
+          "original": "29 בספטמבר 1980 (י״ט בתשרי תשמ״א)",
           "normalized": {
             "kind": "on",
             "date": "1980-09-29"
@@ -25776,21 +26041,28 @@
         "sources": [
           "1",
           "src-212",
-          "src-213"
+          "src-213",
+          "GraveZ-israelbd"
         ],
-        "status": "reported",
+        "status": "documented",
         "people": [
           "israelbd"
         ],
         "kind": "death",
         "when": {
-          "original": "2019-08-20 (י״ט באב תשע״ט)",
+          "original": "20 באוגוסט 2019 (כ׳ באב תשע״ט)",
           "normalized": {
             "kind": "on",
             "date": "2019-08-20"
           }
         },
-        "text": "פטירת ד״ר ישראל בן־דוד (2019-08-20)"
+        "text": "פטירת ד״ר ישראל בן־דוד (2019-08-20)",
+        "locations": [
+          {
+            "place": "harhamenuchot",
+            "role": "burial"
+          }
+        ]
       },
       {
         "id": "death-ita",
@@ -28238,23 +28510,27 @@
         "id": "death-shulamit",
         "published": true,
         "sources": [
-          "1",
-          "Geni-10",
-          "src-9"
+          "GraveZ-shulamit"
         ],
-        "status": "reported",
+        "status": "documented",
         "people": [
           "shulamit"
         ],
         "kind": "death",
         "when": {
-          "original": "2013",
+          "original": "13 במאי 2013 (ד׳ בסיוון תשע״ג)",
           "normalized": {
             "kind": "on",
-            "date": "2013"
+            "date": "2013-05-13"
           }
         },
-        "text": "פטירת שולמית שלייפר לבית קוקר (2013)"
+        "text": "פטירת שולמית שלייפר לבית קוקר (2013-05-13)",
+        "locations": [
+          {
+            "place": "harhamenuchot",
+            "role": "burial"
+          }
+        ]
       },
       {
         "id": "death-sn",
@@ -33699,7 +33975,7 @@
             "date": "1890-11-09"
           }
         },
-        "text": "לידת ד״ר יעקב מיכלין (1890-11-09)",
+        "text": "לידת ד״ר יעקב אליעזר מיכלין (1890-11-09)",
         "locations": [
           {
             "place": "jerusalem",
@@ -33725,7 +34001,7 @@
             "date": "1951-07-04"
           }
         },
-        "text": "פטירת ד״ר יעקב מיכלין (1951-07-04)",
+        "text": "פטירת ד״ר יעקב אליעזר מיכלין (1951-07-04)",
         "locations": [
           {
             "place": "nahalatyitzhak",
@@ -33965,6 +34241,178 @@
         "locations": [
           {
             "place": "sgula",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-hanbav",
+        "published": true,
+        "sources": [
+          "src-wiki-hanbav",
+          "GraveZ-hanbav"
+        ],
+        "status": "documented",
+        "people": [
+          "hanbav"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "29 באוגוסט 1901 (י״ד באלול תרס״א)",
+          "normalized": {
+            "kind": "on",
+            "date": "1901-08-29"
+          }
+        },
+        "text": "לידת חנה בבלי לבית רוזנבלט (1901-08-29)",
+        "locations": [
+          {
+            "place": "saintpetersburg",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "death-hanbav",
+        "published": true,
+        "sources": [
+          "GraveZ-hanbav"
+        ],
+        "status": "documented",
+        "people": [
+          "hanbav"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "17 במאי 1993 (כ״ו באייר תשנ״ג)",
+          "normalized": {
+            "kind": "on",
+            "date": "1993-05-17"
+          }
+        },
+        "text": "פטירת חנה בבלי לבית רוזנבלט (1993-05-17)",
+        "locations": [
+          {
+            "place": "trumpeldor",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-mikibav",
+        "published": true,
+        "sources": [
+          "src-wiki-hanbav"
+        ],
+        "status": "documented",
+        "people": [
+          "mikibav"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "1936",
+          "normalized": {
+            "kind": "on",
+            "date": "1936"
+          }
+        },
+        "text": "לידת מיכאל (מיקי) בבלי (1936)"
+      },
+      {
+        "id": "death-fannybav",
+        "published": true,
+        "sources": [
+          "GraveZ-fannybav"
+        ],
+        "status": "documented",
+        "people": [
+          "fannybav"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "1 במרץ 1975 (י״ח באדר תשל״ה)",
+          "normalized": {
+            "kind": "on",
+            "date": "1975-03-01"
+          }
+        },
+        "text": "פטירת פייגלה (פני) בבלי לבית סמית (1975-03-01)",
+        "locations": [
+          {
+            "place": "herzliya",
+            "role": "burial"
+          }
+        ]
+      },
+      {
+        "id": "birth-danbav",
+        "published": true,
+        "sources": [
+          "src-wiki-danbav"
+        ],
+        "status": "documented",
+        "people": [
+          "danbav"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "29 באוגוסט 1929",
+          "normalized": {
+            "kind": "on",
+            "date": "1929-08-29"
+          }
+        },
+        "text": "לידת דן אברהם בבלי (1929-08-29)",
+        "locations": [
+          {
+            "place": "jerusalem",
+            "role": "site"
+          }
+        ]
+      },
+      {
+        "id": "birth-amnonmich",
+        "published": true,
+        "sources": [
+          "GraveZ-amnonmich",
+          "src-tidhar-michlin"
+        ],
+        "status": "documented",
+        "people": [
+          "amnonmich"
+        ],
+        "kind": "birth",
+        "when": {
+          "original": "28 בפברואר 1935 (כ״ה באדר א׳ תרצ״ה)",
+          "normalized": {
+            "kind": "on",
+            "date": "1935-02-28"
+          }
+        },
+        "text": "לידת אמנון מיכלין (1935-02-28)"
+      },
+      {
+        "id": "death-amnonmich",
+        "published": true,
+        "sources": [
+          "GraveZ-amnonmich"
+        ],
+        "status": "documented",
+        "people": [
+          "amnonmich"
+        ],
+        "kind": "death",
+        "when": {
+          "original": "9 באוגוסט 2010 (כ״ט באב תש״ע)",
+          "normalized": {
+            "kind": "on",
+            "date": "2010-08-09"
+          }
+        },
+        "text": "פטירת אמנון מיכלין (2010-08-09)",
+        "locations": [
+          {
+            "place": "yarkon",
             "role": "burial"
           }
         ]
@@ -36648,7 +37096,7 @@
         "published": true,
         "sha256": "26ba16477068953f9bedf44e3c06855da077dcba7a4de98e55c0467f7da5e39e",
         "filename": "original.jpg",
-        "caption": "ד״ר יעקב מיכלין — דיוקן ארכיוני מ־GraveZ/תדהר. נולד בירושלים ב־1890, נפטר ב־1951.",
+        "caption": "ד״ר יעקב אליעזר מיכלין — דיוקן ארכיוני מ־GraveZ/תדהר. נולד בירושלים ב־1890, נפטר ב־1951.",
         "people": [
           "yaakovmich"
         ],
@@ -36781,6 +37229,76 @@
         "kind": "photo",
         "sources": [
           "GraveZ-mosheziv"
+        ]
+      },
+      {
+        "id": "img-hanbav-hanna-bavly-1993-gravestone-gravez",
+        "published": true,
+        "sha256": "414988c6eb68f1a19f691c4aa6022613be15ea76ad176cb5faaf9258265d984f",
+        "filename": "original.jpg",
+        "caption": "מצבת חנה בבלי בטרומפלדור, תל אביב — צילום מ־GraveZ. על האבן: בת מרים ושמואל רוזנבלט, י״ד אלול תרס״א – כ״ו אייר תשנ״ג.",
+        "people": [
+          "hanbav"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-hanbav"
+        ]
+      },
+      {
+        "id": "img-amnonmich-amnon-michlin-2010-gravestone-gravez",
+        "published": true,
+        "sha256": "3f754211dfb07d7f6aaf49388e388d97b7341914a4e531d423cf7c0750a0de4e",
+        "filename": "original.jpg",
+        "caption": "מצבת אמנון מיכלין בבית העלמין ירקון — צילום מ־GraveZ. על האבן: בן אסתר וד״ר יעקב מיכלין, כ״ה באדר א׳ תרצ״ה – כ״ט באב תש״ע.",
+        "people": [
+          "amnonmich"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-amnonmich"
+        ]
+      },
+      {
+        "id": "img-bilha-bilha-ben-david-kuker-2012-gravestone-gravez",
+        "published": true,
+        "sha256": "0bee010e2ee9e8b577f7cd498a27ace5226292f1c4c34aabe69d952af399e865",
+        "filename": "original.jpg",
+        "caption": "מצבת בלהה בן־דוד בהר המנוחות — צילום מ־GraveZ. על האבן: כ״ח בטבת תרפ״ה – ח׳ בכסלו תשע״ג.",
+        "people": [
+          "bilha"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-bilha"
+        ]
+      },
+      {
+        "id": "img-shulamit-shulamit-schleifer-kuker-2013-gravestone-gravez",
+        "published": true,
+        "sha256": "4858bc7e03ed6285da2b15137c30871bd2360270d810707c845a42b1c4b0e428",
+        "filename": "original.jpg",
+        "caption": "מצבת שולמית שלייפר בהר המנוחות — צילום מ־GraveZ. על האבן: בת רבקה חיה וחיים דן, א׳ סיון תרפ״ט – ד׳ סיון תשע״ג.",
+        "people": [
+          "shulamit"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-shulamit"
+        ]
+      },
+      {
+        "id": "img-berla-dov-schleifer-1991-gravestone-gravez",
+        "published": true,
+        "sha256": "00013e4600d5bd94906be44c18993a814e4b67a9ddc71759a5b9dae8c73c30d7",
+        "filename": "original.jpg",
+        "caption": "מצבת דב (ברלה) שלייפר בהר המנוחות — צילום מ־GraveZ. על האבן: בן משה חיים, א׳ אלול תרפ״ג – י״ג סיון תשנ״א.",
+        "people": [
+          "berla"
+        ],
+        "kind": "photo",
+        "sources": [
+          "GraveZ-berla"
         ]
       }
     ],
@@ -39240,6 +39758,91 @@
         "url": "https://gravez.me/en/deceased/223290B7-A90F-4528-8098-F23069442B0C",
         "repository": "GraveZ",
         "kind": "cemetery"
+      },
+      {
+        "id": "src-wiki-hanbav",
+        "published": true,
+        "title": "ויקיפדיה העברית — חנה בבלי",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%A0%D7%94_%D7%91%D7%91%D7%9C%D7%99",
+        "repository": "ויקיפדיה"
+      },
+      {
+        "id": "GraveZ-hanbav",
+        "published": true,
+        "title": "GraveZ, מצבת חנה בבלי, טרומפלדור",
+        "url": "https://gravez.me/en/deceased/453C5C8C-45C6-483F-AED6-F6C6920AFADC",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-eliebav",
+        "published": true,
+        "title": "GraveZ, מצבת אליעזר בבלי, פינסקר הרצליה",
+        "url": "https://gravez.me/en/deceased/56615EDC-27EC-4D2C-AA7E-F9101249CA68",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-fannybav",
+        "published": true,
+        "title": "GraveZ, מצבת פייגלה (פני) בבלי, פינסקר הרצליה",
+        "url": "https://gravez.me/en/deceased/7E193376-6AB3-4013-A9AF-78B9EA50E1C5",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "src-wiki-danbav",
+        "published": true,
+        "title": "ויקיפדיה העברית — דן בבלי",
+        "url": "https://he.wikipedia.org/wiki/%D7%93%D7%9F_%D7%91%D7%91%D7%9C%D7%99",
+        "repository": "ויקיפדיה"
+      },
+      {
+        "id": "GraveZ-amnonmich",
+        "published": true,
+        "title": "GraveZ, מצבת אמנון מיכלין, ירקון",
+        "url": "https://gravez.me/en/deceased/71F7AC1A-1370-4E23-9F59-FC72D19BEB60",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "src-yomyom-yairmich",
+        "published": true,
+        "title": "יום יום אילת — בית מרקחת מיכלין",
+        "url": "https://www.yomyom.net/article.asp?id=18017",
+        "repository": "יום יום אילת"
+      },
+      {
+        "id": "GraveZ-bilha",
+        "published": true,
+        "title": "GraveZ, מצבת בלהה בן־דוד, הר המנוחות",
+        "url": "https://gravez.me/en/deceased/EB515B67-1498-46E9-9491-1D71ABB27C01",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-israelbd",
+        "published": true,
+        "title": "GraveZ, מצבת ד״ר ישראל בן־דוד, הר המנוחות",
+        "url": "https://gravez.me/en/deceased/C778F96D-3570-45E9-BAA6-3A80D165D7A6",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-shulamit",
+        "published": true,
+        "title": "GraveZ, מצבת שולמית שלייפר, הר המנוחות",
+        "url": "https://gravez.me/en/deceased/F1187775-FA5C-4A13-8A3F-B4E0D7815A81",
+        "repository": "GraveZ",
+        "kind": "cemetery"
+      },
+      {
+        "id": "GraveZ-berla",
+        "published": true,
+        "title": "GraveZ, מצבת דב (ברלה) שלייפר, הר המנוחות",
+        "url": "https://gravez.me/en/deceased/374389FD-8061-420B-9A82-6A5F250795D5",
+        "repository": "GraveZ",
+        "kind": "cemetery"
       }
     ],
     "notes": [
@@ -40450,7 +41053,12 @@
     "img-mosherab-moshe-rabinowitz-1983-gravestone-gravez",
     "img-yonatova-yona-tova-rabinowitz-1994-gravestone-gravez",
     "img-miriamziv-miriam-ziv-rabinowitz-1975-gravestone-gravez",
-    "img-mosheziv-moshe-yitzchak-ziv-1994-gravestone-gravez"
+    "img-mosheziv-moshe-yitzchak-ziv-1994-gravestone-gravez",
+    "img-hanbav-hanna-bavly-1993-gravestone-gravez",
+    "img-amnonmich-amnon-michlin-2010-gravestone-gravez",
+    "img-bilha-bilha-ben-david-kuker-2012-gravestone-gravez",
+    "img-shulamit-shulamit-schleifer-kuker-2013-gravestone-gravez",
+    "img-berla-dov-schleifer-1991-gravestone-gravez"
   ],
   "site": {
     "start": "Tree",
