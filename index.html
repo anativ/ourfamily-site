@@ -18,6 +18,38 @@
     <link rel="stylesheet" crossorigin href="./assets/index-CnbkCv5a.css">
   </head>
   <body>
+    <a class="questions-home-link" href="./questions/">שאלות פתוחות</a>
     <div id="root"></div>
+    <style>
+      .questions-home-link {
+        position: fixed;
+        z-index: 40;
+        inset-inline-start: max(12px, env(safe-area-inset-left));
+        bottom: max(12px, env(safe-area-inset-bottom));
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 16px;
+        border-radius: 12px;
+        border: 1px solid #20483d24;
+        background: #fffefa;
+        color: #356952;
+        font: 650 15px/1 "Noto Sans Hebrew Variable", "Inter Variable", sans-serif;
+        text-decoration: none;
+        box-shadow: 0 10px 28px #35695214;
+      }
+      .questions-home-link:hover {
+        background: color-mix(in srgb, #356952 7%, #f7f7f2);
+        color: #775735;
+      }
+      @media (min-width: 900px) {
+        .questions-home-link {
+          inset-inline-start: auto;
+          inset-inline-end: max(20px, env(safe-area-inset-right));
+          bottom: max(20px, env(safe-area-inset-bottom));
+        }
+      }
+    </style>
   </body>
 </html>
+
