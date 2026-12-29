@@ -18,38 +18,57 @@
     <link rel="stylesheet" crossorigin href="./assets/index-CnbkCv5a.css">
   </head>
   <body>
-    <a class="questions-home-link" href="./questions/">שאלות פתוחות</a>
     <div id="root"></div>
     <style>
-      .questions-home-link {
-        position: fixed;
-        z-index: 40;
-        inset-inline-start: max(12px, env(safe-area-inset-left));
-        bottom: max(12px, env(safe-area-inset-bottom));
+      /* Sit in the SPA view nav next to עץ / ציר זמן / מפה / מקורות */
+      nav[aria-label="תצוגה"] a.questions-nav-link {
         display: inline-flex;
         align-items: center;
-        min-height: 44px;
-        padding: 0 16px;
-        border-radius: 12px;
-        border: 1px solid #20483d24;
-        background: #fffefa;
-        color: #356952;
-        font: 650 15px/1 "Noto Sans Hebrew Variable", "Inter Variable", sans-serif;
+        justify-content: center;
+        height: 100%;
+        min-height: 38px;
+        padding-inline: 14px;
+        border-radius: 0;
+        color: var(--faded, #62665f);
+        font: 500 0.99rem/1 inherit;
         text-decoration: none;
-        box-shadow: 0 10px 28px #35695214;
+        white-space: nowrap;
+        box-sizing: border-box;
       }
-      .questions-home-link:hover {
-        background: color-mix(in srgb, #356952 7%, #f7f7f2);
-        color: #775735;
+      nav[aria-label="תצוגה"] a.questions-nav-link:hover {
+        color: var(--ink, #222a26);
       }
-      @media (min-width: 900px) {
-        .questions-home-link {
-          inset-inline-start: auto;
-          inset-inline-end: max(20px, env(safe-area-inset-right));
-          bottom: max(20px, env(safe-area-inset-bottom));
+      @media (max-width: 740px) {
+        nav[aria-label="תצוגה"] a.questions-nav-link {
+          height: 44px;
+          padding-inline: 8px;
+          font-size: 0.94rem;
         }
       }
     </style>
+    <script>
+      (() => {
+        const HREF = "./questions/";
+        const LABEL = "שאלות פתוחות";
+        const mount = () => {
+          const nav = document.querySelector('nav[aria-label="תצוגה"]');
+          if (!nav) return false;
+          if (nav.querySelector("a.questions-nav-link")) return true;
+          const link = document.createElement("a");
+          link.className = "questions-nav-link";
+          link.href = HREF;
+          link.textContent = LABEL;
+          link.setAttribute("data-questions-entry", "1");
+          nav.appendChild(link);
+          return true;
+        };
+        // Re-attach if React re-renders the view nav and drops the link.
+        const obs = new MutationObserver(() => { mount(); });
+        obs.observe(document.documentElement, { childList: true, subtree: true });
+        mount();
+      })();
+    </script>
   </body>
 </html>
+
 
