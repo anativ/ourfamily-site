@@ -19,5 +19,56 @@
   </head>
   <body>
     <div id="root"></div>
+    <style>
+      /* Sit in the SPA view nav next to עץ / ציר זמן / מפה / מקורות */
+      nav[aria-label="תצוגה"] a.questions-nav-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        min-height: 38px;
+        padding-inline: 14px;
+        border-radius: 0;
+        color: var(--faded, #62665f);
+        font: 500 0.99rem/1 inherit;
+        text-decoration: none;
+        white-space: nowrap;
+        box-sizing: border-box;
+      }
+      nav[aria-label="תצוגה"] a.questions-nav-link:hover {
+        color: var(--ink, #222a26);
+      }
+      @media (max-width: 740px) {
+        nav[aria-label="תצוגה"] a.questions-nav-link {
+          height: 44px;
+          padding-inline: 8px;
+          font-size: 0.94rem;
+        }
+      }
+    </style>
+    <script>
+      (() => {
+        const HREF = "./questions/";
+        const LABEL = "שאלות פתוחות";
+        const mount = () => {
+          const nav = document.querySelector('nav[aria-label="תצוגה"]');
+          if (!nav) return false;
+          if (nav.querySelector("a.questions-nav-link")) return true;
+          const link = document.createElement("a");
+          link.className = "questions-nav-link";
+          link.href = HREF;
+          link.textContent = LABEL;
+          link.setAttribute("data-questions-entry", "1");
+          nav.appendChild(link);
+          return true;
+        };
+        // Re-attach if React re-renders the view nav and drops the link.
+        const obs = new MutationObserver(() => { mount(); });
+        obs.observe(document.documentElement, { childList: true, subtree: true });
+        mount();
+      })();
+    </script>
   </body>
 </html>
+
+

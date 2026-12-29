@@ -1,0 +1,1452 @@
+{
+  "updated": "2026-12-29",
+  "groups": [
+    {
+      "id": "dain",
+      "family": "דאין",
+      "side": "הצד של דינה, מצד אמה לאה",
+      "questions": [
+        {
+          "id": "dain-natalia",
+          "question": "מי הייתה נטליה דאין, ומי הייתה אמה?",
+          "context": "נטליה, בתו של יחזקאל (אוסקר) דאין, נפטרה ב־4 בנובמבר 1950 בקישינב מדלקת ריאות, כשישה חודשים אחרי נישואיו של אוסקר לפייגה. בתעודת הפטירה לא נרשמו תאריך לידתה ושם אמה. ייתכן שהייתה תינוקת של אוסקר ופייגה, וייתכן שהייתה בת של אוסקר מקשר קודם; נשמח לכל זיכרון, תמונה או מסמך.",
+          "people": [
+            {
+              "id": "natalia_dain",
+              "name": "נטליה יחזקאלבנה דאין",
+              "href": "../person/natalia_dain/"
+            },
+            {
+              "id": "oscar",
+              "name": "יחזקאל (אוסקר) דאין",
+              "href": "../person/oscar/"
+            },
+            {
+              "id": "feiga",
+              "name": "פייגה קוגן-דאין",
+              "href": "../person/feiga/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/img-dk-natalia-death-1950-chisinau/preview.webp",
+              "alt": "תעודת הפטירה של נטליה יחזקאלבנה דאין, קישינב 1950",
+              "credit": "האוסף המשפחתי",
+              "full": "../files/img-dk-natalia-death-1950-chisinau/original.jpg"
+            }
+          ],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "dain-garden-photos",
+          "question": "מי הם הילדים והאחרים בתצלומי הגינה של משפחת דאין, ומתי צולמו התמונות — ב־1952 או בסביבות 1955–1956?",
+          "context": "אחת התמונות מסומנת כ״אוסקר ומשפחתו, 1952״, ונראה בה פעוט. בתמונה השנייה, שצולמה באותה גינה, נראים מאיר וחווה דאין עם פעוט ועם ילד מבוגר יותר; בשתי התמונות הפעוט לובש אפוד דומה עם כוכבים. לאה נולדה במרץ 1955, ולכן ייתכן ששתי התמונות צולמו ב־1955–1956.",
+          "people": [
+            {
+              "id": "dk-meir",
+              "name": "מאיר דאין",
+              "href": "../person/dk-meir/"
+            },
+            {
+              "id": "dk-hava",
+              "name": "חווה דאין",
+              "href": "../person/dk-hava/"
+            },
+            {
+              "id": "oscar",
+              "name": "יחזקאל (אוסקר) דאין",
+              "href": "../person/oscar/"
+            },
+            {
+              "id": "feiga",
+              "name": "פייגה קוגן-דאין",
+              "href": "../person/feiga/"
+            },
+            {
+              "id": "alexd",
+              "name": "אלכסנדר דאין",
+              "href": "../person/alexd/"
+            },
+            {
+              "id": "leahd",
+              "name": "לאה פיגיס-דאין",
+              "href": "../person/leahd/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/img-dk-family-1952/preview.webp",
+              "alt": "תצלום משפחה בגינה, המסומן כאוסקר ומשפחתו, 1952",
+              "credit": "מתוך ״הדרך היצירתית״, תוכנית הקשר הרב־דורי",
+              "full": "../files/img-dk-family-1952/original.jpg"
+            },
+            {
+              "file": "../files/img-dk-meir-hava-grandchildren/preview.webp",
+              "alt": "מאיר וחווה דאין עם שני ילדים בגינה",
+              "credit": "האוסף המשפחתי",
+              "full": "../files/img-dk-meir-hava-grandchildren/original.jpg"
+            }
+          ],
+          "sources": [
+            {
+              "title": "״הדרך היצירתית״, הקשר הרב־דורי",
+              "url": "https://www.ravdori.co.il/stories/%D7%94%D7%93%D7%A8%D7%9A-%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%AA%D7%99%D7%AA/"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "dain-boris",
+          "question": "מי הייתה אשתו של בוריס (ברוך) דאין, האם היו לו ילדים, ומה עלה בגורלו אחרי 1961?",
+          "context": "בוריס היה אחיו של אוסקר ובנם של מאיר וחווה דאין; יש שכינו אותו ״בוריה״. נוסח האבל על מצבתה של חווה מיולי 1961 מזכיר בנים, כלות ונכדים, ומלמד שבוריס היה אז בחיים ונשוי.",
+          "people": [
+            {
+              "id": "boris",
+              "name": "בוריס (ברוך) דאין",
+              "href": "../person/boris/"
+            },
+            {
+              "id": "oscar",
+              "name": "יחזקאל (אוסקר) דאין",
+              "href": "../person/oscar/"
+            },
+            {
+              "id": "dk-meir",
+              "name": "מאיר דאין",
+              "href": "../person/dk-meir/"
+            },
+            {
+              "id": "dk-hava",
+              "name": "חווה דאין",
+              "href": "../person/dk-hava/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/img-dk-hava-grave-chisinau/preview.webp",
+              "alt": "מצבת חווה דאין לבית חרץ בקישינב, ועליה שמות קרובים שנרצחו בשואה",
+              "credit": "JewishGen JOWBR / Bessarabia SIG",
+              "full": "../files/img-dk-hava-grave-chisinau/original.jpg"
+            }
+          ],
+          "sources": [
+            {
+              "title": "JewishGen — מצבת חווה דאין לבית חרץ בקישינב",
+              "url": "https://www.jewishgen.org/databases/cemetery/jowbr_2.php?rec=J_BESSARAB_0058707"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "dain-oscar-archive",
+          "question": "האם נשמרו במשפחה מכתביו של אוסקר דאין, תצלומים מהארכיון הביתי שלו או צילום של מצבתו?",
+          "context": "אוסקר היה כנר ומורה לכינור בקישינב, ונפטר שם ב־16 בספטמבר 1984. לפי סיפורי המשפחה הוא התכתב עם הפנטומימאי מרסל מרסו, ובבית נשמרו גם תצלומים מוקדשים ממוזיקאים.",
+          "people": [
+            {
+              "id": "oscar",
+              "name": "יחזקאל (אוסקר) דאין",
+              "href": "../person/oscar/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "dain-early-family",
+          "question": "האם מישהו זוכר סיפורים על הוריו של מאיר דאין, יענקל־קופל וחיה־טובה, או על אחים ואחיות של מאיר?",
+          "context": "מאיר דאין נולד בבלצי ב־1882 ליענקל־קופל דאין, בן יודקו (יהודה), ולחיה־טובה בת איצקו (יצחק). בעץ אין לנו מידע נוסף על המשפחה הזו בדורות ההם.",
+          "people": [
+            {
+              "id": "dk-meir",
+              "name": "מאיר דאין",
+              "href": "../person/dk-meir/"
+            },
+            {
+              "id": "koppel",
+              "name": "יענקל-קופל דאין",
+              "href": "../person/koppel/"
+            },
+            {
+              "id": "chayat",
+              "name": "חיה-טובה דאין",
+              "href": "../person/chayat/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/img-dk-meer-birth-1882-balti/preview.webp",
+              "alt": "תעודת הלידה של מאיר דאין, בלצי 1882",
+              "credit": "האוסף המשפחתי",
+              "full": "../files/img-dk-meer-birth-1882-balti/original.jpg"
+            }
+          ],
+          "sources": [],
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "charats",
+      "family": "חרץ וקארק",
+      "side": "הצד של דינה, משפחת סבתא־רבתא שלה חווה",
+      "questions": [
+        {
+          "id": "charats-holocaust-relatives",
+          "question": "מי היו הוריהם של האחיינים ממשפחות חרץ וקארק שנרצחו בשואה, והיכן חיו?",
+          "context": "על מצבת חווה דאין לבית חרץ מונצחים אחיה יפים ואחותה נסטיה, וכן סיומה, מירון ואוסיה חרץ, ואידה, מירון וקלרה קארק. במצבה כתוב קארק (КАРК), ובתעתיק האנגלי שבידי המשפחה נכתב Karż. איננו יודעים מי היו הורי כל אחד מהם.",
+          "people": [
+            {
+              "id": "dk-hava",
+              "name": "חווה דאין",
+              "href": "../person/dk-hava/"
+            },
+            {
+              "id": "jefim_charats",
+              "name": "יפים חרץ",
+              "href": "../person/jefim_charats/"
+            },
+            {
+              "id": "nastia_charats",
+              "name": "נסטיה חרץ",
+              "href": "../person/nastia_charats/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/img-dk-hava-grave-chisinau/preview.webp",
+              "alt": "מצבת חווה דאין לבית חרץ בקישינב, ועליה שמות קרובים שנרצחו בשואה",
+              "credit": "JewishGen JOWBR / Bessarabia SIG",
+              "full": "../files/img-dk-hava-grave-chisinau/original.jpg"
+            }
+          ],
+          "sources": [
+            {
+              "title": "JewishGen — מצבת חווה דאין לבית חרץ בקישינב",
+              "url": "https://www.jewishgen.org/databases/cemetery/jowbr_2.php?rec=J_BESSARAB_0058707"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "charats-hava-parents",
+          "question": "באיזה שם הכירה המשפחה את אביה של חווה דאין לבית חרץ, ומי הייתה אמה?",
+          "context": "בשני מסמכים נרשם אביה של חווה בשם חסקל, ומקורות אחרים מזכירים את השמות חיים ויצחק. על מצבתה היא רשומה כאווה חריטונובנה חרץ.",
+          "people": [
+            {
+              "id": "dk-hava",
+              "name": "חווה דאין",
+              "href": "../person/dk-hava/"
+            },
+            {
+              "id": "haim",
+              "name": "חסקל (יחזקאל) חרץ",
+              "href": "../person/haim/"
+            }
+          ],
+          "images": [],
+          "sources": [
+            {
+              "title": "יד ושם, כרטיס פינוי: חווה דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259885"
+            },
+            {
+              "title": "JewishGen — מצבת חווה דאין לבית חרץ בקישינב",
+              "url": "https://www.jewishgen.org/databases/cemetery/jowbr_2.php?rec=J_BESSARAB_0058707"
+            }
+          ],
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "kogan",
+      "family": "קוגן",
+      "side": "הצד של דינה, משפחת סבתה פייגה",
+      "questions": [
+        {
+          "id": "kogan-train-family",
+          "question": "האם פייגה סיפרה פעם על אחיה ואחיותיה, ועל המקום והזמן שבהם הופצצה רכבת הפליטים?",
+          "context": "פייגה קוגן נולדה ב־1912 בבלצי לשולים ולאה קוגן. לפי סיפור המשפחה, במלחמה הופצצה רכבת הפליטים שבה נסעו, ופייגה ניצלה ואיבדה את כל משפחתה. נשמח לדעת את שמות בני המשפחה שנספו.",
+          "people": [
+            {
+              "id": "feiga",
+              "name": "פייגה קוגן-דאין",
+              "href": "../person/feiga/"
+            },
+            {
+              "id": "shulk",
+              "name": "שולים קוגן",
+              "href": "../person/shulk/"
+            },
+            {
+              "id": "leahk",
+              "name": "לאה קוגן",
+              "href": "../person/leahk/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/img-dk-feiga-birth-1912-balti/preview.webp",
+              "alt": "תעודת הלידה של פייגה קוגן, בלצי 1912",
+              "credit": "האוסף המשפחתי",
+              "full": "../files/img-dk-feiga-birth-1912-balti/original.jpg"
+            }
+          ],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "kogan-leah-maiden-name",
+          "question": "מה היה שם נעוריה של לאה קוגן, אמה של פייגה, ומה ידוע על חסקל קוגן, סבה של פייגה?",
+          "context": "על סבה של פייגה מצד אביה, חסקל (יחזקאל) קוגן, ידוע לנו רק שמו, שנלמד מתעודת הלידה של פייגה. בתעודה זו לא נרשם שם נעוריה של לאה.",
+          "people": [
+            {
+              "id": "leahk",
+              "name": "לאה קוגן",
+              "href": "../person/leahk/"
+            },
+            {
+              "id": "shulk",
+              "name": "שולים קוגן",
+              "href": "../person/shulk/"
+            },
+            {
+              "id": "chaskelk",
+              "name": "חסקל (יחזקאל) קוגן",
+              "href": "../person/chaskelk/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "feigis",
+      "family": "פיגיס",
+      "side": "הצד של דינה, מצד אביה שולים",
+      "questions": [
+        {
+          "id": "feigis-leonid-grave",
+          "question": "האם זה הקבר של ליאוניד (לייב) פיגיס, סבה של דינה מצד אביה?",
+          "context": "בבית העלמין היהודי בפלורשטי, בחלקה 710, קבור ליאוניד מויסייביץ׳ פיגיס, לייב בן משה (22.12.1923–30.8.1965); המצבה הוקמה בידי אמו, אשתו, ילדיו ואחיותיו. ידוע לנו ששמו היהודי של סבה של דינה היה לייב, וכי בנו שולים ולאה נישאו בפלורשטי. הזיהוי אפשרי בלבד ועדיין לא אושר — האם אתם מזהים את הדיוקן שעל המצבה?",
+          "people": [
+            {
+              "id": "leonid",
+              "name": "ליאוניד פיגיס",
+              "href": "../person/leonid/"
+            },
+            {
+              "id": "rahel",
+              "name": "רחל פיגיס",
+              "href": "../person/rahel/"
+            },
+            {
+              "id": "shulp",
+              "name": "שולים פיגיס",
+              "href": "../person/shulp/"
+            }
+          ],
+          "images": [
+            {
+              "file": "img/leonid-feigis-grave-floresti.jpg",
+              "alt": "מצבת ליאוניד מויסייביץ׳ פיגיס בבית העלמין היהודי בפלורשטי, עם דיוקן",
+              "credit": "JewishGen JOWBR / Bessarabia SIG",
+              "full": "img/leonid-feigis-grave-floresti.jpg"
+            }
+          ],
+          "sources": [
+            {
+              "title": "JewishGen — מצבת ליאוניד פיגיס בפלורשטי",
+              "url": "https://www.jewishgen.org/databases/cemetery/jowbr_2.php?rec=J_BESSARAB_0020227"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "feigis-origins",
+          "question": "מהיכן הגיעו ליאוניד ורחל פיגיס, ומה היה שם משפחתה של רחל לפני נישואיה?",
+          "context": "ליאוניד ורחל היו הוריהם של שולים, מיכאל, ברכה ואנה. שולים נולד ב־1948 בוורטיוז׳ני, מושבה חקלאית יהודית בבסרביה, אך איננו יודעים הרבה על הוריו ועל משפחותיהם.",
+          "people": [
+            {
+              "id": "leonid",
+              "name": "ליאוניד פיגיס",
+              "href": "../person/leonid/"
+            },
+            {
+              "id": "rahel",
+              "name": "רחל פיגיס",
+              "href": "../person/rahel/"
+            },
+            {
+              "id": "shulp",
+              "name": "שולים פיגיס",
+              "href": "../person/shulp/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "feigis-daughters-surnames",
+          "question": "מהם שמות המשפחה של ברכה ושל אנה, בנותיהם של ליאוניד ורחל פיגיס?",
+          "context": "בעץ המשפחה שבכתב יד לא מופיע שם המשפחה של ברכה. אצל אנה אפשר לקרוא בכתב היד פלנסקי או פולנסקי.",
+          "people": [
+            {
+              "id": "bracha",
+              "name": "ברכה",
+              "href": "../person/bracha/"
+            },
+            {
+              "id": "anna",
+              "name": "אנה פלנסקי",
+              "href": "../person/anna/"
+            },
+            {
+              "id": "rahel",
+              "name": "רחל פיגיס",
+              "href": "../person/rahel/"
+            },
+            {
+              "id": "leonid",
+              "name": "ליאוניד פיגיס",
+              "href": "../person/leonid/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "bromberg",
+      "family": "ברומברג ומשפחות טרספול ובריסק",
+      "side": "הצד של זהבה, מצד אביה אהרון לייב",
+      "questions": [
+        {
+          "id": "bromberg-ida",
+          "question": "האם דף העד ביד ושם על אידה ברומברג לבית ליכטנברג מתאר את אידה של המשפחה שלנו?",
+          "context": "אידה שלנו הייתה ילידת 1899, אשתו של אברהם ברומברג מקוטנו ואמה של אנה, ונספתה בוורשה. את דף העד ביד ושם הגישה ב־1999 חנה אינטרטור לבית זילברינג, שהציגה את עצמה כאחייניתה של אידה, אך שנת הלידה ושם הבעל לא מולאו בו. אולי מישהו מכיר את משפחת זילברינג או אינטרטור?",
+          "people": [
+            {
+              "id": "idaavr",
+              "name": "אידה ברומברג לבית ליכטנברג",
+              "href": "../person/idaavr/"
+            },
+            {
+              "id": "avrjak",
+              "name": "אברהם ברומברג",
+              "href": "../person/avrjak/"
+            },
+            {
+              "id": "anaavr",
+              "name": "אנה (אנקה) ברומברג",
+              "href": "../person/anaavr/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/yv-pot-968019/preview.webp",
+              "alt": "דף העד ביד ושם על אידה ברומברג לבית ליכטנברג, 1999",
+              "credit": "יד ושם, דף עד שהגישה חנה אינטרטור לבית זילברינג",
+              "full": "../files/yv-pot-968019/original.jpg"
+            }
+          ],
+          "sources": [
+            {
+              "title": "יד ושם, דף העד על אידה ברומברג",
+              "url": "https://collections.yadvashem.org/en/names/968019"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "bromberg-eliyahu-parents",
+          "question": "האם במשפחה נשמרו מסמכים או סיפורים שמחברים את אליהו אליעזר ברומברג מטרספול למשפחת ברומברג מאוסטרוב?",
+          "context": "על מצבתו של אליהו אליעזר, שנפטר בוורשה ב־1930, כתוב שהיה בנו של אברהם יצחק. החיבור לאברהם יצחק ברומברג מאוסטרוב עדיין אינו מוכח, ולא ברור אם אמו של אליהו אליעזר הייתה פייגה זיסל או רבקה לאה.",
+          "people": [
+            {
+              "id": "ee",
+              "name": "אליהו אליעזר ברומברג הלוי",
+              "href": "../person/ee/"
+            },
+            {
+              "id": "ay0",
+              "name": "הרב אברהם יצחק (Abram Icek) ברומברג הלוי",
+              "href": "../person/ay0/"
+            },
+            {
+              "id": "fz",
+              "name": "פייגה (Paiga) זיסל ברומברג לבית ויינברג",
+              "href": "../person/fz/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/s6-ee/preview.webp",
+              "alt": "מצבת אליהו אליעזר ברומברג בבית העלמין אוקופובה בוורשה",
+              "credit": "בית העלמין היהודי אוקופובה, ורשה",
+              "full": "../files/s6-ee/original.jpg"
+            }
+          ],
+          "sources": [
+            {
+              "title": "מאגר בית העלמין היהודי באוקופובה: אליהו אליעזר ברומברג",
+              "url": "https://cemetery.jewish.org.pl/id_53385/info/"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "bromberg-aharon-recording",
+          "question": "האם נשמרה ההקלטה שבה רינת ראיינה את אהרון לייב ברומברג לפרויקט שורשים בבית הספר?",
+          "context": "אהרון לייב ושרה הם הוריהם של זהבה ואברהם. אברהם מזכיר בזיכרונותיו את הריאיון הזה, וייתכן שאהרון סיפר בו על הדורות הקודמים של המשפחה.",
+          "people": [
+            {
+              "id": "al",
+              "name": "אהרון לייב ברומברג",
+              "href": "../person/al/"
+            },
+            {
+              "id": "sarh",
+              "name": "שרה ברומברג לבית חלפין",
+              "href": "../person/sarh/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "bromberg-berel-leah-son",
+          "question": "מה היה שמו של בנם של בערל ברומברג ולאה לבית פינקלשטיין, ומה עלה בגורלו?",
+          "context": "בנם היחיד נולד ב־1938 והיה כבן שנה בפרוץ המלחמה. לאה נספתה בשואה, אך שמו של הילד וגורלו אינם מופיעים במסמכים שבידינו.",
+          "people": [
+            {
+              "id": "lbs",
+              "name": "בנם של בערל ולאה",
+              "href": "../person/lbs/"
+            },
+            {
+              "id": "berl",
+              "name": "בערל ברומברג",
+              "href": "../person/berl/"
+            },
+            {
+              "id": "lea",
+              "name": "לאה ברומברג לבית פינקלשטיין",
+              "href": "../person/lea/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "bromberg-kantor",
+          "question": "האם ידוע מה עלה בגורלם של ביילה־פריידלה קנטור ובנה חנוך, ומה היו שמות שתי בנותיהם של יוסל ופסיה קנטור?",
+          "context": "רובין־דוד קנטור נספה בשואה עם שפרה ורפאל־פישל, וגורל אשתו ביילה־פריידלה ובנו חנוך אינו ידוע. ליוסל, אחיו של רובין־דוד, ולאשתו פסיה היו שתי בנות שנספו, אך שמותיהן לא נשמרו אצלנו.",
+          "people": [
+            {
+              "id": "rdk",
+              "name": "רובין־דוד קנטור",
+              "href": "../person/rdk/"
+            },
+            {
+              "id": "bfr",
+              "name": "ביילה־פריידלה לבית זוסמן",
+              "href": "../person/bfr/"
+            },
+            {
+              "id": "hen",
+              "name": "חנוך קנטור",
+              "href": "../person/hen/"
+            },
+            {
+              "id": "josk",
+              "name": "יוסל קנטור",
+              "href": "../person/josk/"
+            },
+            {
+              "id": "twod",
+              "name": "שתי בנות",
+              "href": "../person/twod/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "bromberg-memorial-plaque",
+          "question": "מי הם האנשים הנזכרים בלוח הזיכרון שעל מצבתו של הירש (הרשל צבי) ברומברג?",
+          "context": "בתחתית מצבתו של הרשל צבי בוורשה יש לוח זיכרון בפולנית מ־1956. נוסחו: ״לאמא היקרה ולמדז׳יה, מגוטה, שרה, החתנים והנכדים״. לא ברור לנו כיצד הם קשורים אליו.",
+          "people": [
+            {
+              "id": "her",
+              "name": "הירש גרשל / הרשל צבי ברומברג",
+              "href": "../person/her/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/s6-her/preview.webp",
+              "alt": "מצבת צבי (הרשל) ברומברג בוורשה",
+              "credit": "מאגר בית העלמין היהודי ברחוב אוקופובה בוורשה",
+              "full": "../files/s6-her/original.jpg"
+            }
+          ],
+          "sources": [
+            {
+              "title": "מאגר בית העלמין היהודי באוקופובה: צבי ברומברג",
+              "url": "https://cemetery.jewish.org.pl/id_55009/info/"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "bromberg-brisk-photo",
+          "question": "האם מישהו מזהה את אברהם ברומברג או קרובים אחרים בתמונת האזכרה ליהודי בריסק?",
+          "context": "אברהם ברומברג כתב בזיכרונותיו שהשתתף באזכרה לזכר יהודי בריסק בשצ׳צ׳ין. בתמונה מהאזכרה ב־26 באוקטובר 1947 אף אחד מהמצולמים אינו מזוהה בשמו.",
+          "people": [
+            {
+              "id": "avr",
+              "name": "אברהם ברומברג",
+              "href": "../person/avr/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/finding-img-brisk-memorial-1947/preview.webp",
+              "alt": "תצלום קבוצתי של יוצאי בריסק באזכרה בשצ׳צ׳ין, 1947",
+              "credit": "אנציקלופדיה של גלויות, כרך ״בריסק דליטא״, 1954",
+              "full": "../files/finding-img-brisk-memorial-1947/original.jpg"
+            }
+          ],
+          "sources": [
+            {
+              "title": "אנציקלופדיה של גלויות, כרך ״בריסק דליטא״, עמ׳ 594",
+              "url": "https://archive.org/details/nybc314173/page/n302/mode/1up"
+            }
+          ],
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "halpin-bauman",
+      "family": "חלפין–באומן",
+      "side": "הצד של זהבה, מצד אמה שרה",
+      "questions": [
+        {
+          "id": "halpin-mexico",
+          "question": "האם מישהו שמע על צאצאי הדודות מניה בורנשטיין ושרה גורובינסקה, שחיו במקסיקו?",
+          "context": "מניה ושרה היו אחיותיה של רבקה חלפין לבית באומן, ושרה ברומברג רשמה אותן כדודותיה במקסיקו ב־1946. בעץ מופיעים למניה הילדים קיקי, סידניי ופפה, ולשרה בת בשם רייזלה. כל מכתב או תמונה ישמחו אותנו.",
+          "people": [
+            {
+              "id": "man",
+              "name": "מניה בורנשטיין",
+              "href": "../person/man/"
+            },
+            {
+              "id": "sarb",
+              "name": "שרה גורובינסקה",
+              "href": "../person/sarb/"
+            },
+            {
+              "id": "riv",
+              "name": "רבקה חלפין לבית באומן",
+              "href": "../person/riv/"
+            },
+            {
+              "id": "kiki",
+              "name": "קיקי",
+              "href": "../person/kiki/"
+            },
+            {
+              "id": "syd",
+              "name": "סידניי",
+              "href": "../person/syd/"
+            },
+            {
+              "id": "pepe",
+              "name": "פפה",
+              "href": "../person/pepe/"
+            },
+            {
+              "id": "reiz",
+              "name": "רייזלה",
+              "href": "../person/reiz/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "halpin-england",
+          "question": "מי היו הקרובים באנגליה, צביה מרקוביץ׳ ואיצק חלביץ׳ (Chałwicz), והאם יש קשר עם צאצאיהם?",
+          "context": "בכרטיס הרישום של שרה ברומברג מ־1946 נזכרים באנגליה דודתה מרקוביץ׳ ואיצק חלביץ׳. צביה מרקוביץ׳ הייתה בתו של אליעזר חלפין. ייתכן שאיצק הוא אחיה איצקו חלפין, אך הדבר לא אומת.",
+          "people": [
+            {
+              "id": "tzvm",
+              "name": "צביה מרקוביץ׳",
+              "href": "../person/tzvm/"
+            },
+            {
+              "id": "itzh",
+              "name": "איצקו חלפין",
+              "href": "../person/itzh/"
+            },
+            {
+              "id": "elh",
+              "name": "אליעזר (לייזר) חלפין־משלשצ׳ינר",
+              "href": "../person/elh/"
+            },
+            {
+              "id": "sarh",
+              "name": "שרה ברומברג לבית חלפין",
+              "href": "../person/sarh/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "halpin-geller",
+          "question": "מה ידוע על גורלם של הנריק גלר, בעלה של פלה, ושל הילד או הילדה שלהם, רומק?",
+          "context": "פלה, אחותה של שרה, הייתה נשואה להנריק גלר. בזיכרונות המשפחה מוזכר שבתחילת המלחמה היה לפלה ולהנריק ״רומק בת השלוש״. רומק הוא בדרך כלל שם של בן, ולכן איננו יודעים אם רומק היה בן או בת.",
+          "people": [
+            {
+              "id": "fela",
+              "name": "פלה (פייגה) גלר",
+              "href": "../person/fela/"
+            },
+            {
+              "id": "heg",
+              "name": "הנריק גלר",
+              "href": "../person/heg/"
+            },
+            {
+              "id": "rom",
+              "name": "רומק גלר",
+              "href": "../person/rom/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/img-sarh-m02/preview.webp",
+              "alt": "האחיות שרה ופלה בוורשה לפני המלחמה",
+              "credit": "מתוך ״שנים ראשונות״ מאת אברהם ברומברג",
+              "full": "../files/img-sarh-m02/original.jpg"
+            }
+          ],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "halpin-max-letter",
+          "question": "האם המכתב שמקס חלפין שלח מוורשה בדצמבר 1940, או הנספח ״דודי מקס״ מזיכרונותיו של אברהם, עדיין שמורים אצל מישהו?",
+          "context": "מקס חזר לוורשה כדי לדאוג לאמו רבקה ולאחותו פלה. מכתבו מדצמבר 1940 היה אות החיים האחרון מהם, ושרה שמרה אותו כל חייה.",
+          "people": [
+            {
+              "id": "max",
+              "name": "מקסימיליאן (מקס) חלפין",
+              "href": "../person/max/"
+            },
+            {
+              "id": "riv",
+              "name": "רבקה חלפין לבית באומן",
+              "href": "../person/riv/"
+            },
+            {
+              "id": "sarh",
+              "name": "שרה ברומברג לבית חלפין",
+              "href": "../person/sarh/"
+            },
+            {
+              "id": "avr",
+              "name": "אברהם ברומברג",
+              "href": "../person/avr/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "halpin-gutsche",
+          "question": "מה היה שם משפחתם של גוצ׳ה ואדק, ומה ידוע על ילדיהם?",
+          "context": "גוצ׳ה הייתה אחותה של רבקה חלפין לבית באומן. היא ובעלה אדק ניהלו מפעל ממתקים קטן בוורשה, שבו עבדה שרה. ילדיהם נזכרים במכתב מדצמבר 1940 בלי שמות.",
+          "people": [
+            {
+              "id": "gut",
+              "name": "גוטשה",
+              "href": "../person/gut/"
+            },
+            {
+              "id": "edk",
+              "name": "אדק",
+              "href": "../person/edk/"
+            },
+            {
+              "id": "sarh",
+              "name": "שרה ברומברג לבית חלפין",
+              "href": "../person/sarh/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/img-sarh-m01/preview.webp",
+              "alt": "שרה עם דודתה גוצ׳ה ובעלה אדק במפעל הממתקים בוורשה",
+              "credit": "מתוך ״שנים ראשונות״ מאת אברהם ברומברג",
+              "full": "../files/img-sarh-m01/original.jpg"
+            }
+          ],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "halpin-shmuel-siblings",
+          "question": "האם מישהו זוכר את אחיו ואחיותיו של שמואל חלפין או את צאצאיהם?",
+          "context": "שמואל חלפין, אביה של שרה, היה אחד מילדים רבים של אליעזר חלפין־משלשצ׳ינר, שחיו בין היתר בפלוצק. על רוב אחיו ואחיותיו יש לנו רק את רישומי הלידה.",
+          "people": [
+            {
+              "id": "shm",
+              "name": "שמואל חלפין",
+              "href": "../person/shm/"
+            },
+            {
+              "id": "elh",
+              "name": "אליעזר (לייזר) חלפין־משלשצ׳ינר",
+              "href": "../person/elh/"
+            },
+            {
+              "id": "daw",
+              "name": "דוד־אייזיק חלפין",
+              "href": "../person/daw/"
+            },
+            {
+              "id": "bash",
+              "name": "באשה חלפין",
+              "href": "../person/bash/"
+            },
+            {
+              "id": "esthal",
+              "name": "אסתר חלפין",
+              "href": "../person/esthal/"
+            },
+            {
+              "id": "gers",
+              "name": "גרשון־משה חלפין־מסלשצ׳ינר",
+              "href": "../person/gers/"
+            },
+            {
+              "id": "isrh",
+              "name": "ישראל חלפין",
+              "href": "../person/isrh/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/img-elh-plock-residents-book-halfin/preview.webp",
+              "alt": "רישומי משפחת חלפין־משלשצ׳ינר מספר התושבים של פלוצק",
+              "credit": "JRI-Poland / ארכיון המדינה",
+              "full": "../files/img-elh-plock-residents-book-halfin/original.png"
+            }
+          ],
+          "sources": [],
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "nativ-halevi",
+      "family": "נתיב–הלוי",
+      "side": "הצד של פנינה, אמו של חגי",
+      "questions": [
+        {
+          "id": "levi-pnina-aliyah",
+          "question": "האם פנינה עלתה לארץ עם אביה ב־1932, או עם אמה ב־1935?",
+          "context": "לפי עבודת השורשים של יצחק (איציק) נתיב, חיים נתן עלה לבדו ב־1932, ופנינה הגיעה עם צילה ושאר הילדים באפריל 1935. לפי זיכרון המשפחה שמסר חגי נתיב, פנינה הגיעה עם אביה ב־1932, וצילה באה אחריהם עם ששת הילדים הנותרים. תמונה של חותמות בדרכונים או מסמך אחר מהעלייה יעזרו להכריע בין שתי הגרסאות.",
+          "people": [
+            {
+              "id": "pnina",
+              "name": "פנינה טובה נתיב",
+              "href": "../person/pnina/"
+            },
+            {
+              "id": "hn",
+              "name": "חיים נתן לוי",
+              "href": "../person/hn/"
+            },
+            {
+              "id": "zila",
+              "name": "צילה (צירל) לוי",
+              "href": "../person/zila/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "levi-tzila-family",
+          "question": "מה היה שם משפחתה של צילה לפני נישואיה, והאם גרשון ויונה היו אחים או אותו אדם?",
+          "context": "צילה, אמה של פנינה, הייתה בתם של יצחק מאיר ושינדל; ייתכן ששם משפחתם היה נטרמן או נתנזון. לפי יצחק נתיב, אחיה גרשון היה נשוי לאחות של רוחל רוזן, וביד ושם מופיע יונה נטרמן כבעלה של פייגה, אף היא אחות של רוחל.",
+          "people": [
+            {
+              "id": "zila",
+              "name": "צילה (צירל) לוי",
+              "href": "../person/zila/"
+            },
+            {
+              "id": "ymeir",
+              "name": "יצחק מאיר",
+              "href": "../person/ymeir/"
+            },
+            {
+              "id": "shindel",
+              "name": "שינדל",
+              "href": "../person/shindel/"
+            },
+            {
+              "id": "gershon",
+              "name": "גרשון",
+              "href": "../person/gershon/"
+            },
+            {
+              "id": "nh-yona",
+              "name": "יונה נטרמן",
+              "href": "../person/nh-yona/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "levi-deceased-sons",
+          "question": "איך קראו לשני הבנים של חיים נתן וצילה שנפטרו?",
+          "context": "לצילה ולחיים נתן נולדו תשעה ילדים. הבן הראשון, שנולד לפני פנינה, והילד הרביעי, שנולד בין רחל לחוה, נפטרו, ושמותיהם אינם ידועים לנו. אם מישהו זוכר משהו עליהם, נשמח לשמוע כדי שנוכל להנציח אותם בשמותיהם.",
+          "people": [
+            {
+              "id": "b1",
+              "name": "בן שנפטר",
+              "href": "../person/b1/"
+            },
+            {
+              "id": "b2",
+              "name": "בן שנפטר",
+              "href": "../person/b2/"
+            },
+            {
+              "id": "hn",
+              "name": "חיים נתן לוי",
+              "href": "../person/hn/"
+            },
+            {
+              "id": "zila",
+              "name": "צילה (צירל) לוי",
+              "href": "../person/zila/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "levi-pnina-siblings",
+          "question": "למי נישאו חנה, חיה ומרדכי, ילדיהם של חיים נתן וצילה, ומה היו שמות המשפחה של בעלי רחל וחוה?",
+          "context": "פנינה, רחל, חוה, מנוחה, מרדכי, חנה וחיה הם הילדים שגדלו במשפחה. רחל נישאה לשרגא, שייתכן ששם משפחתו היה קורמן, וחוה נישאה לשמואל, ששם משפחתו חסר. נשמח גם לדעת על הילדים של כל אחת ואחד מהם.",
+          "people": [
+            {
+              "id": "nh-rachel",
+              "name": "רחל",
+              "href": "../person/nh-rachel/"
+            },
+            {
+              "id": "shraga",
+              "name": "שרגא",
+              "href": "../person/shraga/"
+            },
+            {
+              "id": "nh-hava",
+              "name": "חוה",
+              "href": "../person/nh-hava/"
+            },
+            {
+              "id": "shmuel",
+              "name": "שמואל",
+              "href": "../person/shmuel/"
+            },
+            {
+              "id": "mordechai",
+              "name": "מרדכי מיכאל לוי",
+              "href": "../person/mordechai/"
+            },
+            {
+              "id": "hana",
+              "name": "חנה",
+              "href": "../person/hana/"
+            },
+            {
+              "id": "haya",
+              "name": "חיה",
+              "href": "../person/haya/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "levi-yakir-family",
+          "question": "האם ליקיר לוי הייתה יותר מאישה אחת, ומי הייתה אמה של גיטל קליין?",
+          "context": "לפי עבודת השורשים של יצחק נתיב, אמו של אליעזר דב לוי, בן יקיר, הייתה חוה. בדף העד על גיטל, אחותו של אליעזר דב, שם האם הוא שרה. ייתכן שהיו ליקיר שתי נשים, וייתכן שיש טעות באחד הרישומים.",
+          "people": [
+            {
+              "id": "nh-yakir",
+              "name": "יקיר לוי",
+              "href": "../person/nh-yakir/"
+            },
+            {
+              "id": "havay",
+              "name": "חוה לוי",
+              "href": "../person/havay/"
+            },
+            {
+              "id": "edov",
+              "name": "אליעזר דב לוי",
+              "href": "../person/edov/"
+            },
+            {
+              "id": "gitel",
+              "name": "גיטל טובה קליין",
+              "href": "../person/gitel/"
+            }
+          ],
+          "images": [],
+          "sources": [
+            {
+              "title": "יד ושם, דף העד על גיטל קליין",
+              "url": "https://collections.yadvashem.org/he/names/3975680"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "levi-botzen",
+          "question": "מאיזה צד הייתה חיה (פרידה) בוצן לבית עורב בת דודתו של חיים נתן לוי?",
+          "context": "חיה פרידה ויוסף בוצן היו הוריו של אברהם בוצר. ידוע שחיה פרידה הייתה בת דודתו של חיים נתן, אביה של פנינה, אבל לא דרך מי מההורים.",
+          "people": [
+            {
+              "id": "nh-frida",
+              "name": "חיה (פרידה) בוצן",
+              "href": "../person/nh-frida/"
+            },
+            {
+              "id": "ybotz",
+              "name": "יוסף בוצן",
+              "href": "../person/ybotz/"
+            },
+            {
+              "id": "hn",
+              "name": "חיים נתן לוי",
+              "href": "../person/hn/"
+            },
+            {
+              "id": "botzer",
+              "name": "אברהם בוצר",
+              "href": "../person/botzer/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "levi-goldblum",
+          "question": "מה זכור במשפחה על מותה של מלה גולדבלום, ומדוע חלק מבנותיה נרשמו גם בשם מלינובסקי?",
+          "context": "יצחק נתיב שמע שמלה ואחת מבנותיה נהרגו מכבל חשמל שקרס בשלג; בתה רוחל כתבה בדף עד שמלה נספתה בשואה. פייגה, פרל ושינדל, בנותיה של מלה, מופיעות בדפי העד גם בשם מלינובסקי, ואיננו יודעים למה.",
+          "people": [
+            {
+              "id": "mela",
+              "name": "מלה גולדבלום",
+              "href": "../person/mela/"
+            },
+            {
+              "id": "izik",
+              "name": "איזיק (יצחק שלמה) גולדבלום",
+              "href": "../person/izik/"
+            },
+            {
+              "id": "ruchel",
+              "name": "רוחל רוזן",
+              "href": "../person/ruchel/"
+            },
+            {
+              "id": "gfeige",
+              "name": "פייגה נטרמן",
+              "href": "../person/gfeige/"
+            },
+            {
+              "id": "gperl",
+              "name": "פרל גולדבלום",
+              "href": "../person/gperl/"
+            },
+            {
+              "id": "gshein",
+              "name": "שינדל מלינובסקי",
+              "href": "../person/gshein/"
+            }
+          ],
+          "images": [],
+          "sources": [
+            {
+              "title": "יד ושם, דף העד על מלה גולדבלום",
+              "url": "https://collections.yadvashem.org/he/names/3969908"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "levi-other-family-trees",
+          "question": "האם אפשר לשתף את עצי המשפחה הנוספים של משפחות בלומנקרנץ, פישמן, באום ובוצן?",
+          "context": "לפי עבודת השורשים, יצחק נתיב שומר אצלו עץ של משפחת בלומנקרנץ מ־2006, עץ של משפחות פישמן ובאום, וגם עץ חלקי ותמונות של משפחת בוצן. הם עדיין לא נכללים באתר.",
+          "people": [
+            {
+              "id": "itzik",
+              "name": "יצחק (איציק) נתיב",
+              "href": "../person/itzik/"
+            },
+            {
+              "id": "nh-asher",
+              "name": "אשר ניסן בלומנקרנץ",
+              "href": "../person/nh-asher/"
+            },
+            {
+              "id": "rivka",
+              "name": "רבקה אסתר בלומנקרנץ",
+              "href": "../person/rivka/"
+            },
+            {
+              "id": "pbaum",
+              "name": "פנינה באום",
+              "href": "../person/pbaum/"
+            },
+            {
+              "id": "sfish",
+              "name": "שרה (מרישה) פישמן",
+              "href": "../person/sfish/"
+            },
+            {
+              "id": "nh-frida",
+              "name": "חיה (פרידה) בוצן",
+              "href": "../person/nh-frida/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "kuker",
+      "family": "קוקר וסגל",
+      "side": "הצד של חגי, מצד אביו אברהם צבי נתיב (קוקר)",
+      "questions": [
+        {
+          "id": "kuker-full-report",
+          "question": "האם בידי יצחק נתיב הדוח המשפחתי המלא, כולל עמוד 11 החסר, והאם נוכל לקבל עותק שלו ושל מסמך הנתינות של חיים דן מ־1930?",
+          "context": "בעותק שבידינו של הדוח על משפחת קוקר, שערך יצחק נתיב במאי 2017, חסר עמוד 11, שבא אחרי שמעון חיים קוקר. כמו כן, בעץ רשום שהמסמך המקורי של בקשת הנתינות של חיים דן קוקר מ־1930 שמור אצל יצחק נתיב; ייתכן שיש בו פרטים נוספים על המשפחה.",
+          "people": [
+            {
+              "id": "itzik",
+              "name": "יצחק נתיב",
+              "href": "../person/itzik/"
+            },
+            {
+              "id": "shimon",
+              "name": "שמעון חיים קוקר",
+              "href": "../person/shimon/"
+            },
+            {
+              "id": "nechama",
+              "name": "נחמה קוקר לבית בור",
+              "href": "../person/nechama/"
+            },
+            {
+              "id": "hd",
+              "name": "חיים דן קוקר",
+              "href": "../person/hd/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "kuker-descendants",
+          "question": "מי היו ילדיהם של שאר נכדי אברהם צבי קוקר, שעליהם לא פורט בדוח המשפחתי?",
+          "context": "הדוח המשפחתי מפרט את הדורות הצעירים בעיקר בענף של חיים דן. כמעט אין לנו מידע על ילדיהם של חיים מרדכי, אליהו, איילה, חיה דינה, ישראל מרדכי, ניסן ועליזה. למשל, לפרומה, אשתו של ישראל מרדכי, נולדה בת ב־1925, ופרומה נפטרה בלידתה; איננו יודעים את שם הבת.",
+          "people": [
+            {
+              "id": "hmz",
+              "name": "חיים מרדכי זאב קוקר",
+              "href": "../person/hmz/"
+            },
+            {
+              "id": "ea",
+              "name": "אליהו אשר קוקר",
+              "href": "../person/ea/"
+            },
+            {
+              "id": "ayala",
+              "name": "איילה רבינוביץ לבית קוקר",
+              "href": "../person/ayala/"
+            },
+            {
+              "id": "hdina",
+              "name": "חיה דינה (אידה) זומר לבית קוקר",
+              "href": "../person/hdina/"
+            },
+            {
+              "id": "ku-im",
+              "name": "ישראל מרדכי קוקר",
+              "href": "../person/ku-im/"
+            },
+            {
+              "id": "fruma",
+              "name": "פרומה קוקר לבית אלתר",
+              "href": "../person/fruma/"
+            },
+            {
+              "id": "nisan",
+              "name": "ניסן (דניאל) קוקר",
+              "href": "../person/nisan/"
+            },
+            {
+              "id": "aliza",
+              "name": "עליזה פרידל עזרי לבית קוקר",
+              "href": "../person/aliza/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "kuker-nechama",
+          "question": "מי היו הוריה של רחל קופילביץ, נכדתה של נחמה קוקר, ואיך הייתה נחמה קשורה לרב קוק?",
+          "context": "בדוח המשפחתי נכתב שנחמה קוקר לבית בור הייתה בת דודתו של הרב קוק. רחל קופילביץ סיפרה על נחמה, אך אינה מופיעה בדוח; ייתכן שהייתה בתה של חוה גרינגלז, הבת היחידה של נחמה שנזכרת בו.",
+          "people": [
+            {
+              "id": "nechama",
+              "name": "נחמה קוקר לבית בור",
+              "href": "../person/nechama/"
+            },
+            {
+              "id": "shimon",
+              "name": "שמעון חיים קוקר",
+              "href": "../person/shimon/"
+            },
+            {
+              "id": "ku-chava",
+              "name": "חוה גרינגלז לבית קוקר",
+              "href": "../person/ku-chava/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "kuker-shlomo-moshe",
+          "question": "היכן נולד שלמה קוקר, והיכן טבע בנו משה?",
+          "context": "לפי הדוח שלמה נולד בחברון, אבל הוריו עלו לארץ רק ב־1874, ובנו חיים דן נולד ב־1888, כך שייתכן שאחד הפרטים אינו מדויק. על משה ידוע שהיה עם אביו בארצות הברית, שאליה יצא שלמה ב־1914, ושטבע בגיל צעיר.",
+          "people": [
+            {
+              "id": "shlomo",
+              "name": "שלמה קוקר",
+              "href": "../person/shlomo/"
+            },
+            {
+              "id": "moshey",
+              "name": "משה קוקר",
+              "href": "../person/moshey/"
+            },
+            {
+              "id": "avz",
+              "name": "אברהם צבי קוקר",
+              "href": "../person/avz/"
+            },
+            {
+              "id": "hd",
+              "name": "חיים דן קוקר",
+              "href": "../person/hd/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "kuker-avraham-tzvi",
+          "question": "האם יש במשפחה סיפורים על אשתו של אברהם צבי קוקר, על ילדיהם או על קרובים שנשארו בדלטין?",
+          "context": "משפחת קוקר הגיעה מדלטין שבגליציה ב־1874. במפקד מונטיפיורי מ־1875 נרשם ״ר׳ אברהם צבי״ מדלטין עם אישה בשם דינה ובנים בשם משה ומנחם, ואילו בדוח המשפחתי אשתו של אברהם צבי היא רחל לבית לב. לא ידוע אם מדובר באותו אדם.",
+          "people": [
+            {
+              "id": "avz",
+              "name": "אברהם צבי קוקר",
+              "href": "../person/avz/"
+            },
+            {
+              "id": "rachel",
+              "name": "רחל קוקר לבית לב",
+              "href": "../person/rachel/"
+            },
+            {
+              "id": "moshe",
+              "name": "משה קוקר",
+              "href": "../person/moshe/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "diskin-janower",
+      "family": "דיסקין־ינובר",
+      "side": "הצד של חגי, משפחת חנה בריינה קוקר לבית דיסקין",
+      "questions": [
+        {
+          "id": "diskin-frida",
+          "question": "למי הייתה נשואה פרידה דיסקין, בת משה יהושע, והאם אברהם דיסקין היה בנה?",
+          "context": "על מצבת פרידה דיסקין (1869–1954) בסנהדריה נכתב ״אמנו היקרה״, בלי לציין בעל או ילדים. באנציקלופדיה של תדהר נכתב שאברהם דיסקין היה בנם של יעקב בן ר׳ שמחה יאנובר ושל פרידה בת ר׳ משה יאנובר, ואולי מדובר באותה פרידה.",
+          "people": [
+            {
+              "id": "kfrd",
+              "name": "פרידה דיסקין",
+              "href": "../person/kfrd/"
+            },
+            {
+              "id": "kmyd",
+              "name": "משה יהושע יאניווער דיסקין",
+              "href": "../person/kmyd/"
+            },
+            {
+              "id": "kyyd",
+              "name": "יצחק יעקב יאניווער דיסקין",
+              "href": "../person/kyyd/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/img-kfrd-frida-diskin-1869-1954-gravestone-gravez/preview.webp",
+              "alt": "מצבת פרידה דיסקין בסנהדריה, ירושלים",
+              "credit": "GraveZ",
+              "full": "../files/img-kfrd-frida-diskin-1869-1954-gravestone-gravez/original.jpg"
+            }
+          ],
+          "sources": [],
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "caspi",
+      "family": "כספי (זילברמן)",
+      "side": "ענף קרובים מצד משפחת דיסקין־ינובר, הצד של חגי",
+      "questions": [
+        {
+          "id": "caspi-less-known-siblings",
+          "question": "מה ידוע על ישראל, צביה, אריה, משה יהושע ואלחנן כספי, ועל אחותם חיה שרה?",
+          "context": "הם היו מילדיהם של אברהם חיים ונחמה רבקה זילברמן (כספי). ידוע רק שישראל חי בארצות הברית, ושחיה שרה הייתה נשואה לאורי גודשטין; על רובם אין לנו כמעט פרטים נוספים.",
+          "people": [
+            {
+              "id": "kacz",
+              "name": "אברהם חיים זילברמן (כספי)",
+              "href": "../person/kacz/"
+            },
+            {
+              "id": "knrz",
+              "name": "נחמה רבקה זילברמן לבית יאנובר־דיסקין",
+              "href": "../person/knrz/"
+            },
+            {
+              "id": "kisc",
+              "name": "ישראל כספי (זילברמן)",
+              "href": "../person/kisc/"
+            },
+            {
+              "id": "ktzc",
+              "name": "צביה כספי (זילברמן)",
+              "href": "../person/ktzc/"
+            },
+            {
+              "id": "karyc",
+              "name": "אריה כספי (זילברמן)",
+              "href": "../person/karyc/"
+            },
+            {
+              "id": "kmsc",
+              "name": "משה יהושע כספי (זילברמן)",
+              "href": "../person/kmsc/"
+            },
+            {
+              "id": "kelc",
+              "name": "אלחנן כספי (זילברמן)",
+              "href": "../person/kelc/"
+            },
+            {
+              "id": "kcsag",
+              "name": "חיה שרה גודשטין לבית זילברמן",
+              "href": "../person/kcsag/"
+            }
+          ],
+          "images": [],
+          "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "caspi-family-papers",
+          "question": "האם נשמרו במשפחת כספי תצלומים, מכתבים או עץ משפחה, למשל מהענף של חנה גודמן בניו יורק?",
+          "context": "אברהם חיים זילברמן הדפיס את ״התקווה״ לנפתלי הרץ אימבר, ומצאצאיו נוצרה משפחת כספי. בתו חנה נישאה בניו יורק ב־1932 לרב שרגא פיבל (פיליפ) גודמן, ונולדו להם אברהם ויהודית.",
+          "people": [
+            {
+              "id": "kacz",
+              "name": "אברהם חיים זילברמן (כספי)",
+              "href": "../person/kacz/"
+            },
+            {
+              "id": "kchg",
+              "name": "חנה גודמן לבית זילברמן/כספי",
+              "href": "../person/kchg/"
+            }
+          ],
+          "images": [
+            {
+              "file": "../files/img-kacz-avraham-chaim-zilberman-portrait-tidhar/preview.webp",
+              "alt": "דיוקנו של אברהם חיים זילברמן (כספי)",
+              "credit": "אנציקלופדיה של תדהר",
+              "full": "../files/img-kacz-avraham-chaim-zilberman-portrait-tidhar/original.jpg"
+            }
+          ],
+          "sources": [],
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}
