@@ -397,6 +397,7 @@ a {
 
 .people-row,
 .sources-block,
+.answer-block,
 .images-grid {
   display: grid;
   gap: 8px;
@@ -404,11 +405,20 @@ a {
 
 .people-row h4,
 .sources-block h4,
+.answer-block h4,
 .images-grid h4 {
   margin: 0;
   font-size: 14px;
   font-weight: 750;
   color: var(--foil);
+}
+
+.question-card .answer {
+  margin: 0;
+  max-width: 72ch;
+  line-height: 1.6;
+  color: var(--ink);
+  white-space: pre-wrap;
 }
 
 .people-list,
